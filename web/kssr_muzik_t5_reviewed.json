@@ -1,0 +1,638 @@
+{
+  "edition": "muzik-sk-t5-kssr-2027-v1",
+  "batches": {
+    "01": {
+      "bytes": 293041,
+      "sha256": "ca0cf36dbe8cebdf48668f4f19db2bc5b4e2fc5169d78d9f3bc0e2985924c37c"
+    },
+    "02": {
+      "bytes": 293208,
+      "sha256": "92d3023c7103b8d5404f9ff4cc9e59c7c9522bba2cc1932d30e40066e985b632"
+    },
+    "03": {
+      "bytes": 292988,
+      "sha256": "536c775366366a2d66d439ea6b80b447bd079f99f86625c9b0eb62720b522c06"
+    },
+    "04": {
+      "bytes": 292867,
+      "sha256": "0885b92a505ff235894f4a2f982cb2926461f63b706ffd8bfbc2c7f770f534f4"
+    },
+    "05": {
+      "bytes": 292724,
+      "sha256": "31a6dfc1cd04b1c247b08ad1fe91372a6564c3da8ab90afb2a4458540188f7d2"
+    },
+    "06": {
+      "bytes": 293058,
+      "sha256": "c38a415e09bea436b4f7a8aed1b5dcfdbcf8f24313b080515480a98f4122c9f9"
+    },
+    "07": {
+      "bytes": 292884,
+      "sha256": "723b0bb3387f1733a1ff0b1b90a29bdd925824219c5bc7af987d221c20f9420b"
+    },
+    "08": {
+      "bytes": 292866,
+      "sha256": "eb3b6d78b7d6e061269e0d8b7fd9fa3a4994ea62101fa0c6163d59cff2296667"
+    },
+    "09": {
+      "bytes": 219592,
+      "sha256": "accf09a9573ec53a976488adf0f4a161cb7fff3757b3ab7b825111a42f254629"
+    }
+  },
+  "lessons": [
+    {
+      "no": "001",
+      "unit": "u01",
+      "unit_label": "Unit 1: WASPADA SELALU",
+      "title": "Pic dan dinamik nyanyian",
+      "assets": {
+        "docx": {
+          "bytes": 38179,
+          "sha256": "5b95a411ffeba2d86127c6f4c877bf16361ffabb5abc43a9faa44951c6f0ab9d"
+        },
+        "pdf": {
+          "bytes": 45115,
+          "sha256": "0a050c184dbe1fb286c64f50875850fcc4f499821e0856382c1a114b818cd10c"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "002",
+      "unit": "u01",
+      "unit_label": "Unit 1: WASPADA SELALU",
+      "title": "Skor perkusi dengan tanda rehat",
+      "assets": {
+        "docx": {
+          "bytes": 38082,
+          "sha256": "82b1ab40f735d0485284c5d0719f4c2abe8405bea4563e7a7282c76ff894e3cd"
+        },
+        "pdf": {
+          "bytes": 45072,
+          "sha256": "42859040174266904925f4339291003232b47839df8522c4181308c5c188e3e6"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "003",
+      "unit": "u01",
+      "unit_label": "Unit 1: WASPADA SELALU",
+      "title": "Dinamik perkusi dalam ensembel",
+      "assets": {
+        "docx": {
+          "bytes": 38214,
+          "sha256": "56538b8f57b903942e36e00841cd64c0b556dfe615f4e75d57c4dde349061595"
+        },
+        "pdf": {
+          "bytes": 45240,
+          "sha256": "32f7a5ee1e1edee1934151f0f03594eea800b4d980091ac9059ffc01b15b8002"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "004",
+      "unit": "u02",
+      "unit_label": "Unit 2: SANTUN DI JALAN RAYA",
+      "title": "Nyanyian dan pelan gerak bertanda meter",
+      "assets": {
+        "docx": {
+          "bytes": 38178,
+          "sha256": "e0ba6f2be3bd0ad33987c8c54a74ff022f99158a58750cafbc7014688b36c68f"
+        },
+        "pdf": {
+          "bytes": 45317,
+          "sha256": "5027a8f22e99161f29f59f284c9fb505ec3ec60cd1dfe674f3e20042e4d38cd3"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "005",
+      "unit": "u02",
+      "unit_label": "Unit 2: SANTUN DI JALAN RAYA",
+      "title": "Tulis p dan f, kemudian nyanyikan",
+      "assets": {
+        "docx": {
+          "bytes": 38188,
+          "sha256": "ae828ab75250568e72a2dac3bdd69c6737defe4f3a7213b5cbe513a5067e4342"
+        },
+        "pdf": {
+          "bytes": 45221,
+          "sha256": "cae7129e9b138500f899b3df190894f973af3c604afc58882f64058ffc4b795c"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "006",
+      "unit": "u02",
+      "unit_label": "Unit 2: SANTUN DI JALAN RAYA",
+      "title": "Pelan formasi tiga detik",
+      "assets": {
+        "docx": {
+          "bytes": 38094,
+          "sha256": "252b8c6dbd75b26a5fe78a6410ae65474beed8e3b60bbe4321e87c832d74df52"
+        },
+        "pdf": {
+          "bytes": 45054,
+          "sha256": "8fc2e8ede3cb29f9561ad0be03755f8a6cd8ba9bf3cd6fd5734e71ec5d638189"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "007",
+      "unit": "u03",
+      "unit_label": "Unit 3: BUSAK PAKUI",
+      "title": "Nyanyian dan skor iringan Busak Pakui",
+      "assets": {
+        "docx": {
+          "bytes": 38195,
+          "sha256": "190f9b8f6020de88027c9e7535938d921f764ee0798ded34fed0cccec13aa03c"
+        },
+        "pdf": {
+          "bytes": 45366,
+          "sha256": "30bc70ae99dbff6740429bc33539c29e01c765b93b0d2c293fa5d5bd72e94445"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "008",
+      "unit": "u03",
+      "unit_label": "Unit 3: BUSAK PAKUI",
+      "title": "Rekoder: ton stabil pada satu frasa",
+      "assets": {
+        "docx": {
+          "bytes": 38211,
+          "sha256": "5bcb50a47586e7e97bea78ffe538d3c2a247b35f28e0b4a8729e6be97b9e91e1"
+        },
+        "pdf": {
+          "bytes": 45217,
+          "sha256": "c30fa60ad61470b9e1069bed9c2850820e5d49e6fcfa2017069f7da6e7d57bf4"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "009",
+      "unit": "u03",
+      "unit_label": "Unit 3: BUSAK PAKUI",
+      "title": "Cipta melodi nama dengan rehat",
+      "assets": {
+        "docx": {
+          "bytes": 38079,
+          "sha256": "d237917a570052d906af10925576ea409f003bcc54423a5f475b147c6a571f0f"
+        },
+        "pdf": {
+          "bytes": 45001,
+          "sha256": "daf7aa697e776d62e60e6e47c7aa786d8705a366906222dd3be61ea1ee0948db"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "010",
+      "unit": "u04",
+      "unit_label": "Unit 4: SERUPA TETAPI TIDAK SAMA",
+      "title": "Lagu berkembar dan tempo",
+      "assets": {
+        "docx": {
+          "bytes": 38175,
+          "sha256": "01231404ee789cf8ba87e960e07e154f669714ecdf124410c2876ca0ab15df06"
+        },
+        "pdf": {
+          "bytes": 45181,
+          "sha256": "76f97f1ae82fabffdad15b5984c317dce5264ad53120a6849d184492c15a20be"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "011",
+      "unit": "u04",
+      "unit_label": "Unit 4: SERUPA TETAPI TIDAK SAMA",
+      "title": "Not pada baluk dan melodi ciptaan",
+      "assets": {
+        "docx": {
+          "bytes": 38173,
+          "sha256": "df0031c1b72644a3872d43eb80e025447ee85f77641cf6f225b265ceabe1d8d8"
+        },
+        "pdf": {
+          "bytes": 45233,
+          "sha256": "c68ce39f2cee1eda54d30241c9e8468fe1e49af887753c36ea373bb993380edd"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "012",
+      "unit": "u04",
+      "unit_label": "Unit 4: SERUPA TETAPI TIDAK SAMA",
+      "title": "Apresiasi zaman Baroque",
+      "assets": {
+        "docx": {
+          "bytes": 38214,
+          "sha256": "6e9a88afecdbd00208b328eedbeb25ff0e7f63a526290a2333809994bb8c11df"
+        },
+        "pdf": {
+          "bytes": 45283,
+          "sha256": "f448f42f8bb3f7d65ca7482e4a00e7cb9e6552c0fe711632fd27a036712cb767"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "013",
+      "unit": "u05",
+      "unit_label": "Unit 5: RAJA DI LAUTAN",
+      "title": "Nyanyian frasa dan detik konsisten",
+      "assets": {
+        "docx": {
+          "bytes": 38154,
+          "sha256": "3b1d1d6a1842929e56d3b5f5aac28ea1abbe4edba54a72e1650e397b0dfe74b9"
+        },
+        "pdf": {
+          "bytes": 45120,
+          "sha256": "09ef25d7178cddcbe928c89e55fad313c335918f1562680154cb5d01448f1f7d"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "014",
+      "unit": "u05",
+      "unit_label": "Unit 5: RAJA DI LAUTAN",
+      "title": "Rekoder E/F dan melodi kaunter",
+      "assets": {
+        "docx": {
+          "bytes": 38237,
+          "sha256": "e81478b631f55f5b327a4693f3fbc110fc02bcde6ad53595211470d3522a39b2"
+        },
+        "pdf": {
+          "bytes": 45379,
+          "sha256": "efea22885cce9e265d8646aef85b980b74dfd4736546f646fb2daeb38cdc4c3a"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "015",
+      "unit": "xb013a5467a67",
+      "unit_label": "Projek Seni Muzik 1 — Perancangan",
+      "title": "Rancang dan sediakan Projek Seni Muzik 1",
+      "assets": {
+        "docx": {
+          "bytes": 38129,
+          "sha256": "992f0ae8d85ecb1fff519a800455828b00ca7e7ae92efe16e5f5ab6c808bf73b"
+        },
+        "pdf": {
+          "bytes": 45051,
+          "sha256": "c82e5ce59566a211a9315670d0383b1908668f6b0706c6e35d6ac53805e8bb33"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "016",
+      "unit": "xcd3d92a921db",
+      "unit_label": "Projek Seni Muzik 1 — Persembahan",
+      "title": "Persembahan Projek Seni Muzik 1",
+      "assets": {
+        "docx": {
+          "bytes": 38120,
+          "sha256": "ae7a2842e0f37a91812920b85318d983fdc6b9e96523f6da4fe469b277b9e889"
+        },
+        "pdf": {
+          "bytes": 45045,
+          "sha256": "b8267403d249c31ac6770410fc9b6ef3e42db0cc8a1f2a0784e122f919ffc632"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "017",
+      "unit": "u05",
+      "unit_label": "Unit 5: RAJA DI LAUTAN",
+      "title": "Rekoder E, F dan G mengikut tempo",
+      "assets": {
+        "docx": {
+          "bytes": 38187,
+          "sha256": "420a79cd2aa8858ec7c7f335fe08225a0ec15039867193f6b60a4a81afbc2655"
+        },
+        "pdf": {
+          "bytes": 45185,
+          "sha256": "de5bd0ccdfbe30dde4db546e322edaa43533a82b94ccf165c756398d646d9396"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "018",
+      "unit": "u06",
+      "unit_label": "Unit 6: SILAP MATA",
+      "title": "Pic dan tempo motif Silap Mata",
+      "assets": {
+        "docx": {
+          "bytes": 38099,
+          "sha256": "b841d361cb1f7db6f69b2f13dd333e0ec0cfb961c3ce05301fff0e0175b4a4e0"
+        },
+        "pdf": {
+          "bytes": 45065,
+          "sha256": "12763a7d025a7111deacbc1df5c41bcb32850aa51297f9ab836d1bc0d785cf4c"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "019",
+      "unit": "u06",
+      "unit_label": "Unit 6: SILAP MATA",
+      "title": "Rekoder pada C’ dan D’",
+      "assets": {
+        "docx": {
+          "bytes": 38204,
+          "sha256": "4960d2b62efe671c1ed4ed04cfcde7bdbf9f59b12fa9f60479fc3af694abef7a"
+        },
+        "pdf": {
+          "bytes": 45194,
+          "sha256": "6680b9d5dd193983a50ee8c2d3c7dc9f829a4a41689c8ae48c86aba87e3abe70"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "020",
+      "unit": "u06",
+      "unit_label": "Unit 6: SILAP MATA",
+      "title": "Pergerakan meter 2/4 dan tempo",
+      "assets": {
+        "docx": {
+          "bytes": 38101,
+          "sha256": "ef875b8fe12c26a7c3e6b66397ec873078cf61b1f4d6ac23ab74ebb0775340c5"
+        },
+        "pdf": {
+          "bytes": 45059,
+          "sha256": "ed655f9f890c09dfbfca0ae379250b6795d5244df75b35eeaecfb0716c2fd6bd"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "021",
+      "unit": "u07",
+      "unit_label": "Unit 7: BURUJ",
+      "title": "Nyanyi dan baca not pada baluk",
+      "assets": {
+        "docx": {
+          "bytes": 38233,
+          "sha256": "8b6cd38ae3184a5c8362e7cae9d8d856fdbe9d3a8261dc40cad6cb3a26fe1090"
+        },
+        "pdf": {
+          "bytes": 45420,
+          "sha256": "2930c4ce499c328ae47756ebe8abc7a16e5d09e27556712fb832dfda83f1a272"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "022",
+      "unit": "u07",
+      "unit_label": "Unit 7: BURUJ",
+      "title": "Perkusi dan tanda rehat berturutan",
+      "assets": {
+        "docx": {
+          "bytes": 38117,
+          "sha256": "4027cbfe4db857ee02551ebdb887524ea21d78c006b93ded03a02b24a554f4bb"
+        },
+        "pdf": {
+          "bytes": 45098,
+          "sha256": "f4fcd9533848fb5d0050a8db374a55e79a21ea43347f6e843a2573659faa2a46"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "023",
+      "unit": "u07",
+      "unit_label": "Unit 7: BURUJ",
+      "title": "Ensembel perkusi ikut skor sendiri",
+      "assets": {
+        "docx": {
+          "bytes": 38134,
+          "sha256": "3d7fac4173ead1e9ad1edd8383b77de9efc7af3e802046bfb025aee58a0385e8"
+        },
+        "pdf": {
+          "bytes": 45146,
+          "sha256": "5e0299c78a266f9d3dc0bbf36520bccdc1eef861825e2b92f7eb9c8ef3731eac"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "024",
+      "unit": "u08",
+      "unit_label": "Unit 8: TIP TAP TIP TAP",
+      "title": "Nyanyian Tip Tap: pic pada detik tepat",
+      "assets": {
+        "docx": {
+          "bytes": 38146,
+          "sha256": "3d28ae1917b0374451ce3377b655e2a1ce8398c1be166ac5ba14a311dfe77a74"
+        },
+        "pdf": {
+          "bytes": 45143,
+          "sha256": "7f93743c851a373c11f32325de5330ee69bc812edcce0f1df34f207fe8154fcf"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "025",
+      "unit": "u08",
+      "unit_label": "Unit 8: TIP TAP TIP TAP",
+      "title": "Baca artikulasi dan rancang gerak",
+      "assets": {
+        "docx": {
+          "bytes": 38213,
+          "sha256": "3b57cc49f1767a29b3a1c4f3ee695123345dce40199c3ee4cecb57ae724d4983"
+        },
+        "pdf": {
+          "bytes": 45319,
+          "sha256": "e8587a69b31576ca2b31ec3569db3919d48df42973a91ae249cf6d702016cb57"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "026",
+      "unit": "u08",
+      "unit_label": "Unit 8: TIP TAP TIP TAP",
+      "title": "Cipta dan persembah jawapan melodi",
+      "assets": {
+        "docx": {
+          "bytes": 38119,
+          "sha256": "a1eb24ace6a3ee3760ca1b13645838aa3b9fea39fdfefac99635baab79d59350"
+        },
+        "pdf": {
+          "bytes": 45083,
+          "sha256": "4f126daa8f649086ef170213994b599b822d6e9daf64b6b5d4060d09a02bfc17"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "027",
+      "unit": "u09",
+      "unit_label": "Unit 9: ADIWIRA",
+      "title": "Nyanyian Adiwira: kekalkan pic pada dua tempo",
+      "assets": {
+        "docx": {
+          "bytes": 38161,
+          "sha256": "ecc60988e4a318a27321b14c6aacfd38df69170fbfd48ead7f2433b3aaf73874"
+        },
+        "pdf": {
+          "bytes": 45131,
+          "sha256": "7251906b63c35403295eb44aac4cd09905f0e3bffd9a61485bfad735fb2b7ff2"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "028",
+      "unit": "u09",
+      "unit_label": "Unit 9: ADIWIRA",
+      "title": "Iringan perkusi daripada skor yang didengar",
+      "assets": {
+        "docx": {
+          "bytes": 38124,
+          "sha256": "6b4f25bae916684e688c37833a944e9546a24d10296f8bfa3921e29e5aa3037c"
+        },
+        "pdf": {
+          "bytes": 45108,
+          "sha256": "b48f9c01e1f249cae6a9f063ddd13378bcae08954e304fe7ab03d826008a4883"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "029",
+      "unit": "u09",
+      "unit_label": "Unit 9: ADIWIRA",
+      "title": "Rancang dan lakukan formasi adiwira",
+      "assets": {
+        "docx": {
+          "bytes": 38102,
+          "sha256": "fc31f74b3ecdc7dbe238ee1c34e1b00436757703063f8c1e629ac58f13d41d3f"
+        },
+        "pdf": {
+          "bytes": 45078,
+          "sha256": "349b3b0f59a46a93b0550ea26bd844e2a37134b6d84cd762f4cc57205acc3f4c"
+        }
+      },
+      "batch": "08"
+    },
+    {
+      "no": "030",
+      "unit": "u10",
+      "unit_label": "Unit 10: JOGET KHATULISTIWA",
+      "title": "Nyanyian motif Joget: pic dan tempo",
+      "assets": {
+        "docx": {
+          "bytes": 38167,
+          "sha256": "6a503ee1a2c22024f32ca374081d6773b686601ea08e11b3c16b9e222ff146ea"
+        },
+        "pdf": {
+          "bytes": 45138,
+          "sha256": "867de1d9feec143d9380842775473df0b299f1718a08409a57063e776d0469b6"
+        }
+      },
+      "batch": "08"
+    },
+    {
+      "no": "031",
+      "unit": "u10",
+      "unit_label": "Unit 10: JOGET KHATULISTIWA",
+      "title": "Rekoder F dan E: penjarian serta tempo",
+      "assets": {
+        "docx": {
+          "bytes": 38208,
+          "sha256": "f63115d1aaeecd89fd2c448ae294dc8d138305e9c7bb953649ec6d55c57c3410"
+        },
+        "pdf": {
+          "bytes": 45220,
+          "sha256": "ad5e8270d17f576e62def8b5d7de736576a5f75456636bc46a8b3ed6a792384f"
+        }
+      },
+      "batch": "08"
+    },
+    {
+      "no": "032",
+      "unit": "u10",
+      "unit_label": "Unit 10: JOGET KHATULISTIWA",
+      "title": "Melodi kaunter daripada skor ensembel",
+      "assets": {
+        "docx": {
+          "bytes": 38145,
+          "sha256": "66722d999898723541b8668bd473b0124d7921150906a777fe47db07ee4c60d0"
+        },
+        "pdf": {
+          "bytes": 45194,
+          "sha256": "4fafa2cb0b9b8c270d62c7fa0dc95c519bbebc05c89fa468a77be93dde177c7b"
+        }
+      },
+      "batch": "08"
+    },
+    {
+      "no": "033",
+      "unit": "u10",
+      "unit_label": "Unit 10: JOGET KHATULISTIWA",
+      "title": "Perkusi p/f dan tanda rehat",
+      "assets": {
+        "docx": {
+          "bytes": 38188,
+          "sha256": "cdc4d33222e1c4ba76d3a92844cdb2fb137f580c7b6ead15e7179c86a20e18e8"
+        },
+        "pdf": {
+          "bytes": 45260,
+          "sha256": "0a58572b57bf94e6d3a08401141d59f98b7addea8a5be6cfb90f96c2be5746f5"
+        }
+      },
+      "batch": "09"
+    },
+    {
+      "no": "034",
+      "unit": "x383ba5cd626a",
+      "unit_label": "Projek Seni Muzik 2 — Perancangan",
+      "title": "Rancang dan sediakan Projek Seni Muzik 2",
+      "assets": {
+        "docx": {
+          "bytes": 38137,
+          "sha256": "c8ce922c1520e4611212e8477ed9fcb99e7707ef9b09822e995ca7069787a89b"
+        },
+        "pdf": {
+          "bytes": 45126,
+          "sha256": "a1bcbefd7e9eb91b450c04241116a7212c74a20ec62720a250440f60d7f9680b"
+        }
+      },
+      "batch": "09"
+    },
+    {
+      "no": "035",
+      "unit": "x1a0b9981da4b",
+      "unit_label": "Projek Seni Muzik 2 — Persembahan",
+      "title": "Persembahan Projek Seni Muzik 2",
+      "assets": {
+        "docx": {
+          "bytes": 38126,
+          "sha256": "c0dd3eb9c15bd131ab17b4dd756cba0fbd23253237976045075a67bec0ae651d"
+        },
+        "pdf": {
+          "bytes": 45049,
+          "sha256": "54aa9e38fed88f29dd5deca7526c39334e9f76238fa5e2ebde878aa68f75343e"
+        }
+      },
+      "batch": "09"
+    }
+  ]
+}

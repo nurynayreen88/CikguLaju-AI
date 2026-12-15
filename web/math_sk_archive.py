@@ -7,8 +7,6 @@ from urllib.request import Request, urlopen
 from zipfile import ZipFile
 import re
 
-from web_v1_telegram_auth_routes import _config
-from web.pi_696_private_bundle import _settings
 from web.rph_teacher_reflection import clean_reflection
 
 DIGEST = "e3326ac0566fbc6ef355ea88f559e0790f1eae17f762a2400f67ac7cd2ec6a12"
@@ -18,6 +16,8 @@ LABELS = ("Kelas", "Tarikh", "Hari", "Masa", "Bilangan Murid")
 
 @lru_cache(maxsize=1)
 def archive_bytes():
+    from web_v1_telegram_auth_routes import _config
+    from web.pi_696_private_bundle import _settings
     base, key = _settings(_config())
     headers = {"apikey": key}
     if not key.startswith("sb_secret_"):
@@ -34,6 +34,16 @@ def render(lesson, fmt, teacher):
     match = re.fullmatch(r"MT3-PDP-(\d{3})", lesson)
     if not match or not 1 <= int(match[1]) <= 111:
         raise ValueError("Invalid Mathematics Year 3 lesson")
+    if fmt == "pdf":
+        try:
+            from web.rpt_word_master_remote import convert
+            pdf = convert(render(lesson, "word", teacher).getvalue(), 1)
+            if not isinstance(pdf, bytes) or not pdf.startswith(b"%PDF-"):
+                raise ValueError("Invalid converted Mathematics PDF")
+            return BytesIO(pdf)
+        except Exception:
+            import logging
+            logging.getLogger(__name__).warning("Reviewed Mathematics Year 3 PDF converter unavailable; retain approved PDF")
     folder, ext = ("PDF", "pdf") if fmt == "pdf" else ("Word", "docx")
     with ZipFile(BytesIO(archive_bytes())) as archive:
         raw = archive.read(f"{folder}/Y3_{match[1]}.{ext}")
@@ -46,7 +56,7 @@ def render(lesson, fmt, teacher):
             pass
     values = tuple(str(v or "") for v in (teacher["class"], when, day, teacher["time"], teacher["students"]))
     reflection = clean_reflection(teacher.get("reflection") or "")
-    if not any(values) and not reflection:
+    if not any(values) and not reflection and fmt != "word":
         return BytesIO(raw)
     if fmt == "word":
         from docx import Document
@@ -62,6 +72,8 @@ def render(lesson, fmt, teacher):
                 raise ValueError("Unexpected reflection panel")
             paragraph = row.cells[-1].paragraphs[0]
             paragraph.runs[0].text = reflection
+        from web.math_sk_house_header import align_reviewed_math_header
+        align_reviewed_math_header(doc, 3)
         stream = BytesIO()
         doc.save(stream)
         stream.seek(0)

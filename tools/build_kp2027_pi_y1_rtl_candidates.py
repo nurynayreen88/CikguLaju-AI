@@ -1,4 +1,5 @@
 """Private Jawi-only RTL Word master; no delivery or access changes."""
+from copy import deepcopy
 import hashlib
 import json
 import subprocess
@@ -6,7 +7,7 @@ import tempfile
 from pathlib import Path
 from docx import Document
 from docx.enum.table import WD_TABLE_ALIGNMENT, WD_TABLE_DIRECTION, WD_CELL_VERTICAL_ALIGNMENT
-from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_TAB_ALIGNMENT
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Mm, Pt, RGBColor
@@ -52,7 +53,29 @@ def rtl_paragraph(p,value,bold=False,size=12,center=False):
 def shade(cell):
     node=OxmlElement("w:shd");node.set(qn("w:fill"),"E7F1D9");cell._tc.get_or_add_tcPr().append(node)
 
-def render(row,path,teacher=None):
+def _split_house_order(doc, table):
+    """Keep original Jawi rows and RTL table settings in the three house boxes."""
+    rows = tuple(table._tbl.findall(qn("w:tr")))
+    groups = ((0,1,2,3,4,10,11,12,13), (5,6,7), (8,9,14))
+    if len(rows) != 15:
+        raise ValueError("Unexpected Jawi RPH layout")
+    for n, group in enumerate(groups):
+        if n:
+            gap = doc.add_paragraph()
+            fmt = gap.paragraph_format
+            fmt.space_before = fmt.space_after = Pt(0)
+            fmt.line_spacing = Pt(5)
+            table._tbl.addprevious(gap._p)
+        section = deepcopy(table._tbl)
+        for item in list(section.findall(qn("w:tr"))):
+            section.remove(item)
+        for index in group:
+            section.append(deepcopy(rows[index]))
+        table._tbl.addprevious(section)
+    table._tbl.getparent().remove(table._tbl)
+
+
+def render(row,path,teacher=None,*,house_order=False):
     teacher = teacher or {}
     d=Document();d.core_properties.title=row["title"];d.core_properties.subject="Pendidikan Islam KP2027 Y1 private QA HOLD"
     sec=d.sections[0];sec.page_width=Mm(210);sec.page_height=Mm(297);sec.left_margin=sec.right_margin=Mm(14);sec.top_margin=sec.bottom_margin=Mm(12)
@@ -66,8 +89,31 @@ def render(row,path,teacher=None):
     node=OxmlElement("w:shd");node.set(qn("w:fill"),"F4F7FA");left._tc.get_or_add_tcPr().append(node)
     def fill(c,lines):
         for i,(v,b) in enumerate(lines):rtl_paragraph(c.paragraphs[0] if i==0 else c.add_paragraph(),v,b)
-    fill(right,[("ڤنديديقن اسلام",True),("تاهون ١",False),("تاجوق: "+row["title"],False),("کندوڠن: "+row["content_standard"]["text"],False)])
-    fill(left,[("معلومت ڤدڤ",True)]+[(label+": "+(teacher.get(key) or "______________"),False) for label,key in (("کلس","Kelas:"),("تاريخ","Tarikh:"),("ماس","Masa:"),("بيلڠن موريد","Bil. Murid:"))])
+    def meta(cell,label,value="", *, first=False, stop=65):
+        p=cell.paragraphs[0] if first else cell.add_paragraph()
+        rtl_paragraph(p,label+"\t:"+("\t"+value if value else ""),False,size=10)
+        p.paragraph_format.tab_stops.add_tab_stop(Pt(stop),WD_TAB_ALIGNMENT.RIGHT)
+        p.paragraph_format.tab_stops.add_tab_stop(Pt(stop+13),WD_TAB_ALIGNMENT.RIGHT)
+        p.paragraph_format.line_spacing=1.10
+        p.paragraph_format.space_after=Pt(1)
+    meta(right,"ماتا ڤلاجرن","ڤنديديقن اسلام",first=True)
+    meta(right,"تاهون","١")
+    meta(right,"تاجوق",row["title"])
+    meta(right,"کندوڠن",row["content_standard"]["text"])
+    h=left.paragraphs[0]
+    rtl_paragraph(h,"معلومت کلس",True,size=10)
+    h.paragraph_format.space_after=Pt(1)
+    day=""
+    if teacher.get("Tarikh:"):
+        from datetime import datetime
+        try:
+            index=datetime.strptime(teacher["Tarikh:"],"%d/%m/%Y").weekday()
+            day=("ايسنين","سلاسا","رابو","خميس","جمعة","سبتو","احد")[index]
+        except ValueError:
+            pass
+    for label,value in (("کلس",teacher.get("Kelas:")),("تاريخ",teacher.get("Tarikh:")),
+                        ("هاري",day),("ماس",teacher.get("Masa:")),("بيلڠن موريد",teacher.get("Bil. Murid:"))):
+        meta(left,label,value or "",stop=72)
     def add(label,lines):
         cells=t.add_row().cells
         for c,w in zip(cells,widths):c.width=Mm(w)
@@ -84,10 +130,18 @@ def render(row,path,teacher=None):
     add("اکتيۏيتي اوتام",lines)
     add("ڤنوتوڤ",[("١. "+row["closure"],False)])
     for label,k in (("ڤموليهن","remedial"),("ڤڠاياءن","enrichment"),("نيلاي مورني","cross_curricular_element"),("ڤمبلاجرن ابد ک٢١","pak21"),("باهن بنتو مڠاجر","materials"),("ڤنتکسيرن","assessment"),("ريفليکسي","reflection")):
-        add(label,[((teacher.get("_reflection") or row[k]) if k=="reflection" else row[k],False)])
+        value = row[k]
+        if k == "reflection":
+            manual = teacher.get("_reflection")
+            criterion = " ".join(row["success_criteria"].split())
+            value = manual or (criterion + "\nبيلڠن موريد مڠواساءي: "
+                              "\nبيلڠن موريد بلوم مڠواساءي:     تيندقن سوسولن: بيمبيڠن مڠيکوت اکتيۏيتي ڤموليهن.")
+        add(label,[(value,False)])
     for tr in t.rows:
         tr._tr.get_or_add_trPr().append(OxmlElement("w:cantSplit"))
         for cell in tr.cells:cell.vertical_alignment=WD_CELL_VERTICAL_ALIGNMENT.CENTER
+    if house_order:
+        _split_house_order(d, t)
     d.save(path)
 
 def main():

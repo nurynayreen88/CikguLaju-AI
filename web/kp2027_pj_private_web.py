@@ -20,6 +20,8 @@ import os, json, re
 
 ORIGIN="https://cikgulaju-web.onrender.com"
 FEATURE_FLAG="CIKGULAJU_KP2027_PJ_PRIVATE_ENABLED"
+ORDER_FLAG="CIKGULAJU_RPH_ORDER_KP2027_PJ_SK"
+BM_LAYOUT_FLAG="CIKGULAJU_RPH_BM_LAYOUT_KP2027_PJ_SK"
 FORMATS={"word":("docx","application/vnd.openxmlformats-officedocument.wordprocessingml.document"),
          "pdf":("pdf","application/pdf")}
 CATALOG=json.loads(Path(__file__).with_name('kp2027_pj_t1_catalog.json').read_text(encoding='utf-8'))
@@ -93,7 +95,7 @@ def approved_inventory(config,opener=None):
                 if item['no'] in permitted[g]] for g in groups}
     return groups,entries
 
-def private_document(config,group,lesson,fmt,opener=None):
+def private_document(config,group,lesson,fmt,opener=None,*,require_pdf_pair=False):
     group,lesson,fmt,batch=select_group(group,lesson,fmt)
     rows=_get_rows(config,{'select':'group_code,batch_index,first_pdp,last_pdp,archive_bytes,archive_sha256,archive_name,approval_status,archive_b64',
                            'group_code':'eq.'+group,'batch_index':'eq.'+str(batch),
@@ -128,6 +130,15 @@ def private_document(config,group,lesson,fmt,opener=None):
             if not isinstance(meta,dict) or not 20000<meta.get('bytes',0)<250000:
                 raise PrivateRphUnavailable('Private file not listed')
             file_bytes=archive.read(entry)
+            if require_pdf_pair and fmt=='word':
+                pdf_entry=f'PDF/CIKGULAJU_RPH_KP2027_PJ_T1_{group}_PDP{lesson:03d}.pdf'
+                pdf_meta=manifest['files'].get(pdf_entry)
+                if not isinstance(pdf_meta,dict) or not 20000<pdf_meta.get('bytes',0)<250000:
+                    raise PrivateRphUnavailable('Private approved PDF counterpart not listed')
+                paired_pdf=archive.read(pdf_entry)
+                if (len(paired_pdf)!=pdf_meta['bytes'] or sha256(paired_pdf).hexdigest()!=pdf_meta['sha256']
+                        or not paired_pdf.startswith(b'%PDF-')):
+                    raise PrivateRphUnavailable('Private PDF counterpart failed verification')
     except (BadZipFile,KeyError,ValueError,TypeError) as exc:
         raise PrivateRphUnavailable('Private RPH archive unreadable') from exc
     if len(file_bytes)!=meta['bytes'] or sha256(file_bytes).hexdigest()!=meta['sha256']:
@@ -379,7 +390,27 @@ def create_blueprint():
         if not paid and account['free_remaining']==0:
             return denied('10 janaan percuma telah habis. Aktifkan langganan.',403,'FREE_TRIAL_EXHAUSTED')
         try:
-            doc=private_document(config,group,lesson,fmt)
+            bm_layout=variant is None and os.environ.get(BM_LAYOUT_FLAG)=='1'
+            reordered=variant is None and os.environ.get(ORDER_FLAG)=='1'
+            if bm_layout:
+                from web.kp2027_pj_bm_layout import render
+                master=private_document(config,group,lesson,'word',require_pdf_pair=True)
+                try:
+                    doc=render(master,fmt,{key:data[key] for key in EXTRA_FIELDS if key in data})
+                except TeacherFieldError:
+                    raise
+                except (RuntimeError,ValueError,OSError,TypeError) as exc:
+                    raise PrivateRphUnavailable('Cannot verify the BM layout for PJ') from exc
+            elif reordered:
+                from web.kp2027_pj_house_order import format_bytes
+                master=private_document(config,group,lesson,'word',require_pdf_pair=True)
+                master=personalize_pj(master,'word',{key:data[key] for key in EXTRA_FIELDS if key in data})
+                try:
+                    doc=format_bytes(master,fmt)
+                except (RuntimeError,ValueError,OSError,TypeError) as exc:
+                    raise PrivateRphUnavailable('Cannot verify the new PJ layout') from exc
+            else:
+                doc=private_document(config,group,lesson,fmt)
             if variant=='V2_DARAT':
                 from web.kp2027_pilot_teacher_fields import parse_teacher_fields
                 fields=parse_teacher_fields({key:data[key] for key in EXTRA_FIELDS if key in data})
@@ -387,7 +418,7 @@ def create_blueprint():
                          'time':fields['Masa:'],'students':fields['Bil. Murid:'],
                          'reflection':fields['_reflection']}
                 doc=request_document(1,source_id,fmt,teacher).getvalue()
-            else:
+            elif not reordered and not bm_layout:
                 doc=personalize_pj(doc,fmt,{key:data[key] for key in EXTRA_FIELDS if key in data})
         except (PrivateRphUnavailable,NativeRPHUnavailable):return denied('RPH PJ masih disemak atau belum tersedia.',503,'PJ_ASSET_UNAVAILABLE')
         except TeacherFieldError as exc:return denied(str(exc),400,'INVALID_TEACHER_FIELDS')
@@ -405,4 +436,59 @@ def create_blueprint():
         if remaining is not None:response.headers['X-RPH-Trial-Remaining']=str(remaining)
         return response
 
+
+    @bp.get('/api/kp2027/sk/tahun-1/pendidikan-jasmani/lesson-30/available')
+    def available_30():
+        from web import kp2027_pj_30_single as single
+        if os.environ.get(FEATURE_FLAG)!='1':return denied('Bahan PJ belum tersedia.',503,'PJ_DISABLED')
+        config,account,error=account_for_request()
+        if error is not None:return error
+        if not single.ready(config):
+            return denied('Senarai 30 minit belum diluluskan.',503,'PJ30_NOT_READY')
+        return jsonify(single.catalogue())
+
+    @bp.post('/api/kp2027/sk/tahun-1/pendidikan-jasmani/lesson-30/download')
+    def download_30():
+        from web import kp2027_pj_30_single as single
+        if os.environ.get(FEATURE_FLAG)!='1':return denied('Bahan PJ belum tersedia.',503,'PJ_DISABLED')
+        if request.headers.get('Origin')!=ORIGIN:return denied('Permintaan perlu dibuat dari Web CikguLaju.',403,'ORIGIN_REQUIRED')
+        if not request.is_json or not 0<(request.content_length or 0)<=1400:
+            return denied('Pilihan PdP tidak sah.',400,'INVALID_REQUEST')
+        data=request.get_json(silent=True)
+        if (not isinstance(data,dict) or not {'lesson_id','format'}.issubset(data)
+            or set(data)-{'lesson_id','format'}-EXTRA_FIELDS):
+            return denied('Pilih satu lesson dan satu format.',400,'INVALID_SELECTION')
+        try: it=single.selection(data['lesson_id'],data['format'])
+        except single.Unavailable:return denied('Lesson PJ belum tersedia.',404,'LESSON_NOT_AVAILABLE')
+        config,account,error=account_for_request()
+        if error is not None:return error
+        if not single.ready(config):
+            return denied('Senarai 30 minit belum diluluskan.',503,'PJ30_NOT_READY')
+        paid=has_active_paid_access(account)
+        if not paid:
+            free=account.get('free_remaining')
+            if type(free) is not int or not 0<=free<=10:
+                return denied('Baki janaan percuma tidak dapat disahkan.',503,'TRIAL_UNVERIFIED')
+            if free==0:return denied('10 janaan percuma telah habis.',403,'FREE_TRIAL_EXHAUSTED')
+        fmt=data['format']
+        try:
+            word,pdf=single.private_pair(config,it['id'],fmt)
+            doc=single.render_pair(word,pdf,fmt,{k:data[k] for k in EXTRA_FIELDS if k in data})
+        except TeacherFieldError as exc:return denied(str(exc),400,'INVALID_TEACHER_FIELDS')
+        except single.Unavailable:return denied('Fail PJ belum dapat disahkan.',503,'PJ_ASSET_UNAVAILABLE')
+        remaining=None
+        if not paid:
+            try:
+                result=authorize_rendered_document(account,account['telegram_user_id'],doc,
+                    config['supabase_url'],config['supabase_key'],debit=debit_shared_trial)
+            except Exception:return denied('Semakan kuota tidak dapat dipastikan; sila semak baki.',503,'TRIAL_CHARGE_UNCONFIRMED')
+            if not result['allowed']:return denied('Kuota RPH percuma telah habis.',403,'FREE_TRIAL_EXHAUSTED')
+            remaining=result['remaining']
+        ext,mime=single.FORMATS[fmt]
+        response=send_file(BytesIO(doc),mimetype=mime,as_attachment=True,
+                           download_name=it['id']+'.'+ext,conditional=False)
+        if remaining is not None:response.headers['X-RPH-Trial-Remaining']=str(remaining)
+        return response
+
     return bp
+

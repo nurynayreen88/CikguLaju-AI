@@ -1,0 +1,22 @@
+name: CikguLaju compact admin navigation QA
+on:
+  pull_request:
+    branches: [production/cikgulaju-web-20261105]
+    paths:
+      - 'web_v1_static_preview/index.html'
+      - 'web_v1_static_preview/admin-usage.js'
+      - 'web_v1_static_preview/web-admin-chat.js'
+      - 'tests/test-admin-menu-20261214.cjs'
+      - '.github/workflows/admin-menu-20261214.yml'
+permissions:
+  contents: read
+jobs:
+  admin-navigation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check web_v1_static_preview/admin-usage.js && node --check web_v1_static_preview/web-admin-chat.js
+      - run: node tests/test-admin-menu-20261214.cjs && node tests/test-transisi-notification.cjs

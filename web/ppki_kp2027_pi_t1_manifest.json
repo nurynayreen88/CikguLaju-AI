@@ -1,0 +1,549 @@
+{
+  "edition": "kp2027-ppki-pi-y1-jawi-r2",
+  "academic_status": "Draf berasaskan penataran",
+  "archive": {
+    "bytes": 2754125,
+    "sha256": "7ea399890f91a6912d8885d389de8b648f2d93623f47f786fdbd2bc75e376b64"
+  },
+  "items": [
+    {
+      "id": 1,
+      "sp": "1.1.1",
+      "field": "Al-Quran",
+      "title": "Huruf hijaiyah tunggal",
+      "suggested_week": 5
+    },
+    {
+      "id": 2,
+      "sp": "1.1.2",
+      "field": "Al-Quran",
+      "title": "Kedudukan baris",
+      "suggested_week": 8
+    },
+    {
+      "id": 3,
+      "sp": "1.1.3",
+      "field": "Al-Quran",
+      "title": "Bacaan huruf berbaris",
+      "suggested_week": 10
+    },
+    {
+      "id": 4,
+      "sp": "1.2.1",
+      "field": "Al-Quran",
+      "title": "Kalimah al-Fatihah",
+      "suggested_week": 13
+    },
+    {
+      "id": 5,
+      "sp": "1.2.2",
+      "field": "Al-Quran",
+      "title": "Potongan ayat al-Fatihah",
+      "suggested_week": 14
+    },
+    {
+      "id": 6,
+      "sp": "1.2.3",
+      "field": "Al-Quran",
+      "title": "Bacaan penuh al-Fatihah",
+      "suggested_week": 15
+    },
+    {
+      "id": 7,
+      "sp": "1.2.4",
+      "field": "Al-Quran",
+      "title": "Hafazan al-Fatihah",
+      "suggested_week": 15
+    },
+    {
+      "id": 8,
+      "sp": "2.1.1",
+      "field": "Akidah",
+      "title": "Enam rukun iman",
+      "suggested_week": 16
+    },
+    {
+      "id": 9,
+      "sp": "2.1.2",
+      "field": "Akidah",
+      "title": "Faham rukun iman",
+      "suggested_week": 17
+    },
+    {
+      "id": 10,
+      "sp": "2.1.3",
+      "field": "Akidah",
+      "title": "Amalan berkaitan iman",
+      "suggested_week": 20
+    },
+    {
+      "id": 11,
+      "sp": "2.2.1",
+      "field": "Akidah",
+      "title": "Lima rukun Islam",
+      "suggested_week": 21
+    },
+    {
+      "id": 12,
+      "sp": "2.2.2",
+      "field": "Akidah",
+      "title": "Faham rukun Islam",
+      "suggested_week": 22
+    },
+    {
+      "id": 13,
+      "sp": "2.2.3",
+      "field": "Akidah",
+      "title": "Amalan berkaitan rukun Islam",
+      "suggested_week": 23
+    },
+    {
+      "id": 14,
+      "sp": "3.1.1",
+      "field": "Fiqah",
+      "title": "Hukum bersuci",
+      "suggested_week": 24
+    },
+    {
+      "id": 15,
+      "sp": "3.1.2",
+      "field": "Fiqah",
+      "title": "Contoh air mutlak",
+      "suggested_week": 25
+    },
+    {
+      "id": 16,
+      "sp": "3.1.3",
+      "field": "Fiqah",
+      "title": "Bersuci dengan air mutlak",
+      "suggested_week": 26
+    },
+    {
+      "id": 17,
+      "sp": "3.1.4",
+      "field": "Fiqah",
+      "title": "Alat istinjak",
+      "suggested_week": 27
+    },
+    {
+      "id": 18,
+      "sp": "3.1.5",
+      "field": "Fiqah",
+      "title": "Cara menggunakan alat istinjak",
+      "suggested_week": 27
+    },
+    {
+      "id": 19,
+      "sp": "3.1.6",
+      "field": "Fiqah",
+      "title": "Simulasi istinjak",
+      "suggested_week": 28
+    },
+    {
+      "id": 20,
+      "sp": "3.1.7",
+      "field": "Fiqah",
+      "title": "Rukun wuduk",
+      "suggested_week": 29
+    },
+    {
+      "id": 21,
+      "sp": "3.1.8",
+      "field": "Fiqah",
+      "title": "Anggota wuduk",
+      "suggested_week": 29
+    },
+    {
+      "id": 22,
+      "sp": "3.1.9",
+      "field": "Fiqah",
+      "title": "Amali wuduk",
+      "suggested_week": 30
+    },
+    {
+      "id": 23,
+      "sp": "4.1.1",
+      "field": "Akhlak dan Tasawuf",
+      "title": "Adab rutin harian",
+      "suggested_week": 31
+    },
+    {
+      "id": 24,
+      "sp": "4.1.2",
+      "field": "Akhlak dan Tasawuf",
+      "title": "Sebab menjaga adab",
+      "suggested_week": 32
+    },
+    {
+      "id": 25,
+      "sp": "4.1.3",
+      "field": "Akhlak dan Tasawuf",
+      "title": "Amali adab sunnah",
+      "suggested_week": 33
+    },
+    {
+      "id": 26,
+      "sp": "5.1.1",
+      "field": "Sirah",
+      "title": "Kelahiran Rasulullah",
+      "suggested_week": 34
+    },
+    {
+      "id": 27,
+      "sp": "5.1.2",
+      "field": "Sirah",
+      "title": "Salasilah keluarga Rasulullah",
+      "suggested_week": 35
+    },
+    {
+      "id": 28,
+      "sp": "5.1.3",
+      "field": "Sirah",
+      "title": "Selawat sebagai amalan",
+      "suggested_week": 36
+    },
+    {
+      "id": 29,
+      "sp": "6.1.1",
+      "field": "Jawi",
+      "title": "Kenal bentuk huruf",
+      "suggested_week": 37
+    },
+    {
+      "id": 30,
+      "sp": "6.1.2",
+      "field": "Jawi",
+      "title": "Sebut huruf Jawi",
+      "suggested_week": 38
+    },
+    {
+      "id": 31,
+      "sp": "6.1.3",
+      "field": "Jawi",
+      "title": "Tulis huruf Jawi",
+      "suggested_week": 40
+    }
+  ],
+  "files": {
+    "RPH/PDF/RPH-PI-PPKI-T1-01-SP-1.1.1.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-01-SP-1.1.1.pdf",
+      "sha256": "4d56acb39d3acd78b78114191a623757f338ea8a1a67f80614d6a149e67e2d79",
+      "bytes": 73806
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-02-SP-1.1.2.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-02-SP-1.1.2.pdf",
+      "sha256": "98a73b7f20b231b98daf363051622f25e9e7ec3452e44f3553e0d719fb6bbadb",
+      "bytes": 72626
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-03-SP-1.1.3.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-03-SP-1.1.3.pdf",
+      "sha256": "60818d1d4f72a86fcd030acaaad42f1e180f1947511db71d09711f5a6b972e37",
+      "bytes": 74848
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-04-SP-1.2.1.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-04-SP-1.2.1.pdf",
+      "sha256": "b3d62777b3ed87ab5631dc2ead5a86c771296978f6fa02bfed696476266012b5",
+      "bytes": 73858
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-05-SP-1.2.2.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-05-SP-1.2.2.pdf",
+      "sha256": "4fd5ae71d885fea9d77e9525a04b5b64a416f853878890ff0b327a1453e382e4",
+      "bytes": 73472
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-06-SP-1.2.3.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-06-SP-1.2.3.pdf",
+      "sha256": "d3a88e162b94e4c0d7b71a1d69b93a4aff011e41ff67f5a29c6b7ba96b101d51",
+      "bytes": 72550
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-07-SP-1.2.4.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-07-SP-1.2.4.pdf",
+      "sha256": "77543146f7d18e13e284d35a6c19ae840b403075871ab9cb71522658988f50c4",
+      "bytes": 73818
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-08-SP-2.1.1.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-08-SP-2.1.1.pdf",
+      "sha256": "8705513d087eb93a7e8cdf15a163e4bf124aec3f1e6e78ed74a695a2f5220ef2",
+      "bytes": 72348
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-09-SP-2.1.2.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-09-SP-2.1.2.pdf",
+      "sha256": "f205eb2a7c72c96a396964344138043cd0f610fdf7ba33883b583fbe9fd7687d",
+      "bytes": 72436
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-10-SP-2.1.3.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-10-SP-2.1.3.pdf",
+      "sha256": "759841908f6589221adf7df6d2ea38e397d32d5d5bf56f0be8fe6830281e16e8",
+      "bytes": 73818
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-11-SP-2.2.1.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-11-SP-2.2.1.pdf",
+      "sha256": "3ebdc5f04b7a14f6e0d1b2e296e6b2ed369aaf38283d3ef30c6590cf48874b25",
+      "bytes": 72685
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-12-SP-2.2.2.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-12-SP-2.2.2.pdf",
+      "sha256": "4fc9b4990897aa30b50a30e38745f5e6440ea3fa83ec22f0cac179420bdeda46",
+      "bytes": 72954
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-13-SP-2.2.3.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-13-SP-2.2.3.pdf",
+      "sha256": "601e9454b4d07a38fd1afc419214c5bafbe3099ba428946faabf76cc86ae39b3",
+      "bytes": 73744
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-14-SP-3.1.1.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-14-SP-3.1.1.pdf",
+      "sha256": "d08a2720323b1d12afa71b57ff8035bf4886007a96a933b42cd86756473873c7",
+      "bytes": 73009
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-15-SP-3.1.2.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-15-SP-3.1.2.pdf",
+      "sha256": "b4a83970402f59816d7d019909519a095880884942fd8bbf30229e3d0ae13c33",
+      "bytes": 72444
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-16-SP-3.1.3.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-16-SP-3.1.3.pdf",
+      "sha256": "2e149e040504d7edbcc3852ad2cc3e1b350cd1c9f7817e7b674f79aab5091b99",
+      "bytes": 74176
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-17-SP-3.1.4.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-17-SP-3.1.4.pdf",
+      "sha256": "0ff69ddad7f9bc543eed94fc6d32fee9fe6ddfcf5b7c0e9205b808575ad867af",
+      "bytes": 72893
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-18-SP-3.1.5.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-18-SP-3.1.5.pdf",
+      "sha256": "75518408ede1cf698f550c7d1715769ea6d6eecc9303bca93145220e372ca5eb",
+      "bytes": 74226
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-19-SP-3.1.6.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-19-SP-3.1.6.pdf",
+      "sha256": "12e6a272a3f07ccf2879fac520a664501eaee127f73cd8ae972659ff620a7226",
+      "bytes": 74336
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-20-SP-3.1.7.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-20-SP-3.1.7.pdf",
+      "sha256": "2fc872a911a1924012514eda572a2108d6cda42488ead0bb4b5620077125ec21",
+      "bytes": 73118
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-21-SP-3.1.8.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-21-SP-3.1.8.pdf",
+      "sha256": "ba14b3eed98b830e3873b6699e08f8d00bfb935904e497fda728cc848ae2036a",
+      "bytes": 73154
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-22-SP-3.1.9.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-22-SP-3.1.9.pdf",
+      "sha256": "3005c9b1cc9c9fa97c84610e5b038ee2d96fef690bc1439b31987aa761d28183",
+      "bytes": 73980
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-23-SP-4.1.1.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-23-SP-4.1.1.pdf",
+      "sha256": "de2d041a5d0a32b7ae1b854d2d1f6aed63fa72266af782bc62de564740918b51",
+      "bytes": 71895
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-24-SP-4.1.2.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-24-SP-4.1.2.pdf",
+      "sha256": "f683bf58e568a6412d45453622f6396e403213bd8314cf17107da21d6a839314",
+      "bytes": 72705
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-25-SP-4.1.3.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-25-SP-4.1.3.pdf",
+      "sha256": "1b85655475185f6aa2fbde60a5ebe2c5c622348c3c1042971fc64b9d2749cb5d",
+      "bytes": 74208
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-26-SP-5.1.1.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-26-SP-5.1.1.pdf",
+      "sha256": "265b664ffc2b5d4501543d5a807f9aa343ced57bdcf0b45687d55204e3749002",
+      "bytes": 75332
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-27-SP-5.1.2.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-27-SP-5.1.2.pdf",
+      "sha256": "2f72f12e8521912331732594f8c3b5cab77503ea325a1bc8844c497e7c285fd8",
+      "bytes": 73580
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-28-SP-5.1.3.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-28-SP-5.1.3.pdf",
+      "sha256": "197c00ffee7d8321c54bcdc82cbb305d04c1377bd1e2c173ac8f2e93aed1e0bf",
+      "bytes": 73412
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-29-SP-6.1.1.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-29-SP-6.1.1.pdf",
+      "sha256": "b8b210a323deac3c4eba5f019e0d294e59db0a27b7c529081780b391a34298a0",
+      "bytes": 73912
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-30-SP-6.1.2.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-30-SP-6.1.2.pdf",
+      "sha256": "1a4b437645f13d1230d9e5dcedd08909b0e8e123f3c3357867e91a0e53f9c67b",
+      "bytes": 74003
+    },
+    "RPH/PDF/RPH-PI-PPKI-T1-31-SP-6.1.3.pdf": {
+      "path": "RPH/PDF/RPH-PI-PPKI-T1-31-SP-6.1.3.pdf",
+      "sha256": "09854d1f4bda53b636fdd1b1cd5da576c19819d94cf663b249b24d45ff7b01c0",
+      "bytes": 73026
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-01-SP-1.1.1.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-01-SP-1.1.1.docx",
+      "sha256": "35f27785c1a010b6f6d1d400bcf58dfa42cb10fbfc32615212d62b0c00c8e732",
+      "bytes": 38501
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-02-SP-1.1.2.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-02-SP-1.1.2.docx",
+      "sha256": "5e8fe64a93aa9b76d6991fe272154160aa63f8e7ca54dbe09d2e8190c06ea222",
+      "bytes": 38506
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-03-SP-1.1.3.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-03-SP-1.1.3.docx",
+      "sha256": "b215d772e0f492dd88b38f990d6b5fb6c9c807ac856dce535458c4bf153e0fb0",
+      "bytes": 38514
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-04-SP-1.2.1.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-04-SP-1.2.1.docx",
+      "sha256": "5c5bd1e78de32ce835f4ca5bfef6f865f571fa689525a3fb38c1678add866853",
+      "bytes": 38469
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-05-SP-1.2.2.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-05-SP-1.2.2.docx",
+      "sha256": "2e65961c5b0437b401f5698e7113633686e207b37b0d97f935b6d474d7de3563",
+      "bytes": 38505
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-06-SP-1.2.3.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-06-SP-1.2.3.docx",
+      "sha256": "6de3ff049475de5502727bd4ee4a405ba2ea28db0a328aba6d0d143ab7c65575",
+      "bytes": 38496
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-07-SP-1.2.4.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-07-SP-1.2.4.docx",
+      "sha256": "5eca3a70ddf28d734aa255aff9deebbbf157c9cae68cd2c51e80a3e59bfba653",
+      "bytes": 38520
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-08-SP-2.1.1.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-08-SP-2.1.1.docx",
+      "sha256": "3594dc2947172cda9e228a823cd9c9bdba413d50bb77067830c7e499426d1469",
+      "bytes": 38459
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-09-SP-2.1.2.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-09-SP-2.1.2.docx",
+      "sha256": "81001017c206f286adf546f0a1330052049f4faf9e1404d615b8a70fa43e0905",
+      "bytes": 38464
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-10-SP-2.1.3.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-10-SP-2.1.3.docx",
+      "sha256": "7d0eedcd9dd63e8952de0f2e0d836256172bbdf1f13cbd5673353975367e14f6",
+      "bytes": 38505
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-11-SP-2.2.1.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-11-SP-2.2.1.docx",
+      "sha256": "dea99611c6b1ad7a040cb9f959a198e804de8acf83b25d5ffefdd58795716319",
+      "bytes": 38454
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-12-SP-2.2.2.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-12-SP-2.2.2.docx",
+      "sha256": "e1167edb11cb2eebf73d3254c7ccdb935a327544c956bd28fc3bedd01eb2d759",
+      "bytes": 38458
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-13-SP-2.2.3.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-13-SP-2.2.3.docx",
+      "sha256": "f68a2c0bdcdc68c2abc8dc5fc1a8e75d587e307dfa63bd0439992d0c93b5cd35",
+      "bytes": 38532
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-14-SP-3.1.1.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-14-SP-3.1.1.docx",
+      "sha256": "a11efd2c8ca000529f9bba5f0a9df02d5af897fc556b9d7f60f5c5f37d1eb050",
+      "bytes": 38496
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-15-SP-3.1.2.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-15-SP-3.1.2.docx",
+      "sha256": "27ad364802e8a78dd1f131b79e6e56fdaf0ae5499125df6a89de77c036605b4f",
+      "bytes": 38451
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-16-SP-3.1.3.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-16-SP-3.1.3.docx",
+      "sha256": "3f79103732564d8e1f327c19417ec0d5aabcb92c3ae187f0c3aefad31fa1886e",
+      "bytes": 38503
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-17-SP-3.1.4.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-17-SP-3.1.4.docx",
+      "sha256": "e59af3ff4ae2af41406d4dd0c72f2e003190ae2c1331a6ad2e84b1972373611f",
+      "bytes": 38505
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-18-SP-3.1.5.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-18-SP-3.1.5.docx",
+      "sha256": "bab87af27ad2e7f581c38444d345928979c5baa32cc70d17188aa493a84b210a",
+      "bytes": 38549
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-19-SP-3.1.6.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-19-SP-3.1.6.docx",
+      "sha256": "6ad4f974fdaa649dff4ab579b3bf5d95fa5c3357208601f31dc2b343b51469a0",
+      "bytes": 38476
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-20-SP-3.1.7.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-20-SP-3.1.7.docx",
+      "sha256": "39c89b1286797eaef5b89a175d3b885f2d07c3d6def7dd93424afaf732c7a4c5",
+      "bytes": 38491
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-21-SP-3.1.8.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-21-SP-3.1.8.docx",
+      "sha256": "99711cab003885c19cb6d4a8dc32cb0bda833c8775e00adbc837d8dab75a6993",
+      "bytes": 38450
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-22-SP-3.1.9.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-22-SP-3.1.9.docx",
+      "sha256": "4e5cc9ae566668c427ea937fe30b291b842edab80460f51fb5f8e0d60a107e10",
+      "bytes": 38518
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-23-SP-4.1.1.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-23-SP-4.1.1.docx",
+      "sha256": "fe9a5755fa1e6f23276f377aad61aaf92ef0be6a61966295fec57b15baf69f03",
+      "bytes": 38461
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-24-SP-4.1.2.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-24-SP-4.1.2.docx",
+      "sha256": "ba867cf9f35e26212d9aef1f701f6dcb26f1d7c12d7a1eabb863bbfbb4297f3a",
+      "bytes": 38497
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-25-SP-4.1.3.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-25-SP-4.1.3.docx",
+      "sha256": "5ba81c5226679946061327d141813f5f58923e45061d7de168d4a20a3b7abf5b",
+      "bytes": 38510
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-26-SP-5.1.1.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-26-SP-5.1.1.docx",
+      "sha256": "c7fec6214accc087e0f030ef9cedae9d38fcee8f9fc1bb622d05d32f887ad90c",
+      "bytes": 38531
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-27-SP-5.1.2.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-27-SP-5.1.2.docx",
+      "sha256": "cb98d87e1634c72fa802ee9d4e2757b50b8cbe7dd460df892dfd1f72de7a829f",
+      "bytes": 38484
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-28-SP-5.1.3.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-28-SP-5.1.3.docx",
+      "sha256": "ebcd6faeab6ed4d6867cda6cc2dc78222a1e368c3bd520ce3318639cb81bafd8",
+      "bytes": 38473
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-29-SP-6.1.1.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-29-SP-6.1.1.docx",
+      "sha256": "93fc264057ef78042de4c4ad4eb6b4fc73fff85e1678bda38fb584ee8dce86c0",
+      "bytes": 38479
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-30-SP-6.1.2.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-30-SP-6.1.2.docx",
+      "sha256": "7095491fd8e84e7a3d48eb0c57beae17552547ec5ee42810566960f7b9fd1d2d",
+      "bytes": 38506
+    },
+    "RPH/Word/RPH-PI-PPKI-T1-31-SP-6.1.3.docx": {
+      "path": "RPH/Word/RPH-PI-PPKI-T1-31-SP-6.1.3.docx",
+      "sha256": "b9378d11777c363fe3351b4b2860e06119459ba231b494f9c69503785f2a741f",
+      "bytes": 38479
+    },
+    "RPT/RPT-Pendidikan-Islam-PPKI-Tahun-1-KP2027.docx": {
+      "path": "RPT/RPT-Pendidikan-Islam-PPKI-Tahun-1-KP2027.docx",
+      "sha256": "b25813b8bd73cea9ec97b7aa8cc65d652dc2010a58a538ddcea810177d990bf1",
+      "bytes": 44047
+    },
+    "RPT/RPT-Pendidikan-Islam-PPKI-Tahun-1-KP2027.pdf": {
+      "path": "RPT/RPT-Pendidikan-Islam-PPKI-Tahun-1-KP2027.pdf",
+      "sha256": "2d455254aa1ff9061ecea513dc3856f6fadb2cef0c1e0240d9659c6de4f40a27",
+      "bytes": 234269
+    }
+  }
+}

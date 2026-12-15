@@ -1,0 +1,583 @@
+{
+  "edition": "rbt-sk-t4-kssr-2027-v1",
+  "batches": {
+    "01": {
+      "bytes": 284188,
+      "sha256": "ffec8de0611893498cd34c37f108595b349818e1f7424bf5d5c0828ef73aa55d"
+    },
+    "02": {
+      "bytes": 284660,
+      "sha256": "aec195f645010e34075e87abb2aea8b1cc44540a3d727982815c0c3455b7b989"
+    },
+    "03": {
+      "bytes": 284499,
+      "sha256": "7f818b4810a695ba36b17a9cf4213a630bbb55e8b646255ddcf83e399249c561"
+    },
+    "04": {
+      "bytes": 284240,
+      "sha256": "d069e00fe8079db872f17171f95aa12e152366ea45343abf3be5e2b6fc924610"
+    },
+    "05": {
+      "bytes": 284201,
+      "sha256": "4e27e28d5a410d4023c7602164b06d3ed29032024718549a0111908af58f1cfa"
+    },
+    "06": {
+      "bytes": 284806,
+      "sha256": "bc2e733abd7c66917e09d073d554028cc6454082355bfaa5ebf6b6d55a843456"
+    },
+    "07": {
+      "bytes": 285059,
+      "sha256": "dbf866508c5f07fe53eb825ea2309ac06f1e9ef98f3f21c84304b9e982decad4"
+    },
+    "08": {
+      "bytes": 285466,
+      "sha256": "26fc5b4a683534b7841d937ee9b05b7ae72b0cbf210f575e2b6359d23dd48698"
+    }
+  },
+  "lessons": [
+    {
+      "no": "001",
+      "unit": "u01",
+      "unit_label": "Unit 1: Keselamatan Bengkel",
+      "title": "Menyatakan peraturan keselamatan diri, bengkel, peralatan dan bahan",
+      "assets": {
+        "docx": {
+          "bytes": 38116,
+          "sha256": "23bb5f0a0d640cd4337946f4ca62887c3eb9860d99854f89cab4680153cb8794"
+        },
+        "pdf": {
+          "bytes": 56499,
+          "sha256": "d5bb8fa1fe7fd2f6ee5fcbb870b88ba27834bed52cdb58ecd4ad138643c8b49c"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "002",
+      "unit": "u01",
+      "unit_label": "Unit 1: Keselamatan Bengkel",
+      "title": "Mengaplikasikan langkah-langkah yang perlu diambil sekiranya berlaku kemalangan di bengkel",
+      "assets": {
+        "docx": {
+          "bytes": 38220,
+          "sha256": "7421d7291b29f72339bf0e89f82f57d557cb9dad1dc42c21adb4d2ad4587d153"
+        },
+        "pdf": {
+          "bytes": 57227,
+          "sha256": "fc5116908ce15cfbbb0a2face33abbf51307c05ca0dd7d205c87cbb6478ad2a7"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "003",
+      "unit": "u01",
+      "unit_label": "Unit 1: Keselamatan Bengkel",
+      "title": "Amalan keselamatan bengkel dan kesan mengabaikannya",
+      "assets": {
+        "docx": {
+          "bytes": 38205,
+          "sha256": "d42aafc617a1ee2a7a5eb93d1551ee5a8b630df2530f251ed4511e9a013b1dc7"
+        },
+        "pdf": {
+          "bytes": 56913,
+          "sha256": "f3987b36b61a327645ef6099a48ad35ccb654750ea193e7a0a38344770d48774"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "004",
+      "unit": "u02",
+      "unit_label": "Unit 2: Pengenalan kepada Reka Bentuk",
+      "title": "Menerangkan maksud reka bentuk berdasarkan contoh produk sedia ada",
+      "assets": {
+        "docx": {
+          "bytes": 38152,
+          "sha256": "c25b83aee2ffc8d4b987dc12f6be80c1736e455e688c2d8462d68b954f452b87"
+        },
+        "pdf": {
+          "bytes": 56809,
+          "sha256": "b15537207a62e1fa899a94f5cf52adfecd7b05cbc535553656ff457f0da068f8"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "005",
+      "unit": "u02",
+      "unit_label": "Unit 2: Pengenalan kepada Reka Bentuk",
+      "title": "Membincangkan laluan kerjaya dan pekerjaan dalam reka bentuk",
+      "assets": {
+        "docx": {
+          "bytes": 38259,
+          "sha256": "17af9519658c504c87716719ebffcebac4b85a4036d1c9299ad02f656f1f0fca"
+        },
+        "pdf": {
+          "bytes": 58277,
+          "sha256": "6f2072cbe93cdfbbd9c203185da00c788719a2b4194b80c49b80dcb21b58d09f"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "006",
+      "unit": "u02",
+      "unit_label": "Unit 2: Pengenalan kepada Reka Bentuk",
+      "title": "Mengenal pasti jenis garisan dalam lakaran reka bentuk",
+      "assets": {
+        "docx": {
+          "bytes": 38132,
+          "sha256": "b6861e5fc5de47fc369213c02fc0e7168ad6472ff15ee802b1efce7fd5c8fc48"
+        },
+        "pdf": {
+          "bytes": 56637,
+          "sha256": "5f4bb28c4f80bcb1a5bf297a73ef3b8534d2502bd935f084a59c5ecff6313795"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "007",
+      "unit": "u02",
+      "unit_label": "Unit 2: Pengenalan kepada Reka Bentuk",
+      "title": "Menjana idea bagi menghasilkan lakaran dengan menggunakan garisan dan gabungan bentuk asas",
+      "assets": {
+        "docx": {
+          "bytes": 38166,
+          "sha256": "125272dca88f687642239e18841996f8913d30a181e860ce20fd5afdf9a2d951"
+        },
+        "pdf": {
+          "bytes": 57080,
+          "sha256": "153dc047cde49c9d08b4e1cc7833cf8c5788258288d6595bf2237b2928bbca77"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "008",
+      "unit": "u02",
+      "unit_label": "Unit 2: Pengenalan kepada Reka Bentuk",
+      "title": "Menganalisis lakaran reka bentuk produk bertema yang dihasilkan",
+      "assets": {
+        "docx": {
+          "bytes": 38113,
+          "sha256": "59f43aeab4054c40117dbb50218b79a403bbf697dd43a856229ed0d1200dc0ba"
+        },
+        "pdf": {
+          "bytes": 56337,
+          "sha256": "824af86248061f4744d3690303c5b572e006a0826a9364feb49c12d1b6c21aac"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "009",
+      "unit": "u02",
+      "unit_label": "Unit 2: Pengenalan kepada Reka Bentuk",
+      "title": "Menilai lakaran yang dihasilkan dan membuat penambahbaikan",
+      "assets": {
+        "docx": {
+          "bytes": 38190,
+          "sha256": "6789443022d351233822879c5fa1b647dc2f444b26c8becc16dc49ccd4b01c11"
+        },
+        "pdf": {
+          "bytes": 57036,
+          "sha256": "a8063c5f3cc2467832b6f4008d780f7f7f45078d46e36ee0f26efee1570270dc"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "010",
+      "unit": "u02",
+      "unit_label": "Unit 2: Pengenalan kepada Reka Bentuk",
+      "title": "Membuat persembahan reka bentuk produk bertema yang telah dihasilkan",
+      "assets": {
+        "docx": {
+          "bytes": 38141,
+          "sha256": "2829275c37ce6e4dfa67fe446251ebd851feb581bd51b76ab8b2ec2e1fbb6a51"
+        },
+        "pdf": {
+          "bytes": 56702,
+          "sha256": "ec19b172e61ed2306c95301d3d6036a8d6ffd24ff7db3f66e0d2ae3526662c25"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "011",
+      "unit": "u03",
+      "unit_label": "Unit 3: Pengenalan kepada Teknologi",
+      "title": "Menerangkan teknologi dan kepentingannya kepada kehidupan manusia",
+      "assets": {
+        "docx": {
+          "bytes": 38166,
+          "sha256": "a807c4a275d0eec3211a8fe1fb145147931f36256b2892d5a78bee9120e32ab2"
+        },
+        "pdf": {
+          "bytes": 56844,
+          "sha256": "0ecde982ce6eda62695fbb3197c7ad9608cc42735a62ead16106e0ac2af5bda6"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "012",
+      "unit": "u03",
+      "unit_label": "Unit 3: Pengenalan kepada Teknologi",
+      "title": "Menjana idea bagi menghasilkan lakaran bermaklumat produk yang akan dihasilkan",
+      "assets": {
+        "docx": {
+          "bytes": 38178,
+          "sha256": "8d3f4d0f497010d3f5e2aeafbd1491f35dc3138d8280e719aa5e18a0c9d00008"
+        },
+        "pdf": {
+          "bytes": 57110,
+          "sha256": "d9a86b6312b4c1e84f48f4762a8d16c3a838e8a1bc75b683124792923247011a"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "013",
+      "unit": "u03",
+      "unit_label": "Unit 3: Pengenalan kepada Teknologi",
+      "title": "Menilai maklumat pada lakaran dan membuat penambahbaikan",
+      "assets": {
+        "docx": {
+          "bytes": 38168,
+          "sha256": "a270cf8a43209d850364483781e76f6f5bf9557d62a295854b47d7aeca8cefda"
+        },
+        "pdf": {
+          "bytes": 56796,
+          "sha256": "fd2899567d7e98d463d9e48251e2d47cf6a1554a91c8d4dbc6d1fe1e0f40c945"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "014",
+      "unit": "u03",
+      "unit_label": "Unit 3: Pengenalan kepada Teknologi",
+      "title": "Menghasilkan produk dengan menggunakan teknologi yang dipilih",
+      "assets": {
+        "docx": {
+          "bytes": 38147,
+          "sha256": "cbf3c3f4c840135fd33fc8ecd76784c79a448a8586226b9e52c94ba716808aa4"
+        },
+        "pdf": {
+          "bytes": 57137,
+          "sha256": "3d208665b95109d76f2443de6deda001761222c3dbb1bce61559bc17f479a36b"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "015",
+      "unit": "u04",
+      "unit_label": "Unit 4: Reka Bentuk Pembungkusan",
+      "title": "Menghubung kait pembungkusan sedia ada dengan reka bentuk pembungkusan",
+      "assets": {
+        "docx": {
+          "bytes": 38135,
+          "sha256": "ea645a0dc50067f373b37fc00d89bb9f19c75924ea3893be6727c31c534f405a"
+        },
+        "pdf": {
+          "bytes": 56643,
+          "sha256": "0892ac48526d778debdf1aba010a9aae2535e365e773b9c991fc9b7796349cca"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "016",
+      "unit": "u04",
+      "unit_label": "Unit 4: Reka Bentuk Pembungkusan",
+      "title": "Menerangkan kepentingan reka bentuk pembungkusan produk",
+      "assets": {
+        "docx": {
+          "bytes": 38157,
+          "sha256": "d6419d81276f8a6c84d4434d1f1b09aa3ed5185a32dfcf33d123e10a0855eaaa"
+        },
+        "pdf": {
+          "bytes": 57013,
+          "sha256": "0b88982fd1b88bfb821f6b02e9c6f01715b70011021477138a89f621ff4d2f07"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "017",
+      "unit": "u04",
+      "unit_label": "Unit 4: Reka Bentuk Pembungkusan",
+      "title": "Melakar dan menghuraikan reka bentuk pembungkusan",
+      "assets": {
+        "docx": {
+          "bytes": 38164,
+          "sha256": "42067f212c1a6dacf2af82dcecd088a96810cb9822374de76013b0feadaba157"
+        },
+        "pdf": {
+          "bytes": 57124,
+          "sha256": "7025a872334c1df2bf7924133fc8aaa3dfd229f24b268d2b3ac2cf67dc1abb2a"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "018",
+      "unit": "u04",
+      "unit_label": "Unit 4: Reka Bentuk Pembungkusan",
+      "title": "Menilai lakaran dan membuat penambahbaikan",
+      "assets": {
+        "docx": {
+          "bytes": 38135,
+          "sha256": "385c78e7df14d74c208167a8a8332559d408fd4536e121b0779f601b6e23bdb7"
+        },
+        "pdf": {
+          "bytes": 56592,
+          "sha256": "c4b420683708e8e04f57ed2a893c39da674318f623da6a3b5ced5cb7ebb1406a"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "019",
+      "unit": "u04",
+      "unit_label": "Unit 4: Reka Bentuk Pembungkusan",
+      "title": "Menghasilkan dan membentangkan pembungkusan",
+      "assets": {
+        "docx": {
+          "bytes": 38186,
+          "sha256": "65364dd1cdf9030341f3dbb4b7064862b3aa0e8fe1c60c8d1c7e89fd72fe5d41"
+        },
+        "pdf": {
+          "bytes": 57025,
+          "sha256": "6ec4cf9ecaa7a63429a80d47a7feeb923b8443ab7be68d82c07443b2a3133e5a"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "020",
+      "unit": "u05",
+      "unit_label": "Unit 5: Reka Bentuk Makanan",
+      "title": "Mengenal pasti reka bentuk yang sesuai pada jenis makanan yang dipilih",
+      "assets": {
+        "docx": {
+          "bytes": 38123,
+          "sha256": "97981975f930967689fffc24ad3d6047025e15a2a8bcd9095edce69988ae9b26"
+        },
+        "pdf": {
+          "bytes": 56687,
+          "sha256": "62ce32265d1dfa3554510efc3a44df1f50ad1c18c690db2da819bd84a925daf7"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "021",
+      "unit": "u05",
+      "unit_label": "Unit 5: Reka Bentuk Makanan",
+      "title": "Menjana idea dan melakar reka bentuk makanan",
+      "assets": {
+        "docx": {
+          "bytes": 38119,
+          "sha256": "acff9ef20302be370d9255dd466fce7cbfa933ebab065c5ea2ddae3c463bbbda"
+        },
+        "pdf": {
+          "bytes": 57009,
+          "sha256": "894ea9ed4b82a28869162250904a40d3a5dae0ec09aa5c184b18d199b9443425"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "022",
+      "unit": "u05",
+      "unit_label": "Unit 5: Reka Bentuk Makanan",
+      "title": "Menghuraikan lakaran bermaklumat reka bentuk makanan yang akan dihasilkan",
+      "assets": {
+        "docx": {
+          "bytes": 38200,
+          "sha256": "af87a389a95c8f870442c66eb99c2d6203b12d6046aed5cd0ad6da9d5410e3c6"
+        },
+        "pdf": {
+          "bytes": 57209,
+          "sha256": "59f2428ca2c7f65f740510946cfbade0d0ddca51d52aaa97634d2c52b58f883d"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "023",
+      "unit": "u05",
+      "unit_label": "Unit 5: Reka Bentuk Makanan",
+      "title": "Mengira kos bahan bagi reka bentuk makanan yang akan dihasilkan",
+      "assets": {
+        "docx": {
+          "bytes": 38214,
+          "sha256": "5c68c71e88fe7314aa05a2a434131882ffc39ed64929bb08fdca75654bb904aa"
+        },
+        "pdf": {
+          "bytes": 57220,
+          "sha256": "333233529a014eeb31e8f26c76d2e3349e79865f1369ad2f5de8288760660eca"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "024",
+      "unit": "u05",
+      "unit_label": "Unit 5: Reka Bentuk Makanan",
+      "title": "Membentangkan produk yang dihasilkan dengan menggunakan pelbagai media",
+      "assets": {
+        "docx": {
+          "bytes": 38114,
+          "sha256": "234cdad71ee1320057cf174e5bbd0126b232df2327140ff2a1477abc018b0734"
+        },
+        "pdf": {
+          "bytes": 56715,
+          "sha256": "be949fcf45023c91dd1819d31c6117ae4e3b0e94fc8e5d3c8175a7dec0c2b301"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "025",
+      "unit": "u06",
+      "unit_label": "Unit 6: Reka Bentuk Pengaturcaraan",
+      "title": "Menyatakan maksud pengaturcaraan dan kegunaan atur cara dalam perkakasan harian",
+      "assets": {
+        "docx": {
+          "bytes": 38179,
+          "sha256": "b67888429dea936d4e22f26c0748ff2d410f08291d0b6cf9a023473dc6d8c923"
+        },
+        "pdf": {
+          "bytes": 57532,
+          "sha256": "23308dac4c692045804edc1b58a845ca84125c195f3207863999dbac8fac93c3"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "026",
+      "unit": "u06",
+      "unit_label": "Unit 6: Reka Bentuk Pengaturcaraan",
+      "title": "Menulis pseudokod dan melukis carta alir struktur kawalan jujukan dalam situasi ringkas",
+      "assets": {
+        "docx": {
+          "bytes": 38157,
+          "sha256": "21be633007bce504fb6a96284f91492fc8cff9ca9d71141c847d166e0fb712aa"
+        },
+        "pdf": {
+          "bytes": 57359,
+          "sha256": "b30c1977fc462bbc0ab8c4078faa609881482dfc523167a28f56e288a65ab916"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "027",
+      "unit": "u06",
+      "unit_label": "Unit 6: Reka Bentuk Pengaturcaraan",
+      "title": "Menghuraikan satu masalah menggunakan pseudokod dan carta alir",
+      "assets": {
+        "docx": {
+          "bytes": 38176,
+          "sha256": "939bec7a42a42eee42376021afa68bd6ef2cca440677a936a24bc2fb6d11a6ac"
+        },
+        "pdf": {
+          "bytes": 56698,
+          "sha256": "edeb9c65e8c3a5f1de8a98709d12f8bf2f232cefcebf1b43605bc821767aa36e"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "028",
+      "unit": "u06",
+      "unit_label": "Unit 6: Reka Bentuk Pengaturcaraan",
+      "title": "Merumuskan pseudokod dan carta alir yang telah dihasilkan. Pseudokod ialah satu set pernya",
+      "assets": {
+        "docx": {
+          "bytes": 38150,
+          "sha256": "a715e67097b708aeea6cfb5afccc8ce0f0fe0870bae3676b9ed095cd0602719a"
+        },
+        "pdf": {
+          "bytes": 56968,
+          "sha256": "d00787f848842ea4be1f822a2a9baea136f0fd504b562dcdf33227e83dc4c55b"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "029",
+      "unit": "u06",
+      "unit_label": "Unit 6: Reka Bentuk Pengaturcaraan",
+      "title": "Mengenal pasti fitur-fitur pada antara muka perisian pengaturcaraan",
+      "assets": {
+        "docx": {
+          "bytes": 38134,
+          "sha256": "b279a90d9d923588d39eff2cc5d506d9a2db9a6cc5ed23236eafe346f9adb635"
+        },
+        "pdf": {
+          "bytes": 56838,
+          "sha256": "439581af7040d125b68725f2274241c6cbdfc65b77728051ce5ff8f6a99ef469"
+        }
+      },
+      "batch": "08"
+    },
+    {
+      "no": "030",
+      "unit": "u06",
+      "unit_label": "Unit 6: Reka Bentuk Pengaturcaraan",
+      "title": "Membina jujukan dengan gerakan, dialog dan bunyi",
+      "assets": {
+        "docx": {
+          "bytes": 38270,
+          "sha256": "7e753643ac7ca07b7e0ec641448f7d6ff27e469b0d8448dc4422d7effd44e498"
+        },
+        "pdf": {
+          "bytes": 57568,
+          "sha256": "a46211629590ead8c2e37140014790425148005a6572402cbf8b5acb702fb526"
+        }
+      },
+      "batch": "08"
+    },
+    {
+      "no": "031",
+      "unit": "u06",
+      "unit_label": "Unit 6: Reka Bentuk Pengaturcaraan",
+      "title": "Menjalankan atur cara yang dibina dan membaiki ralat sekiranya ada",
+      "assets": {
+        "docx": {
+          "bytes": 38208,
+          "sha256": "51a86853c23b8dfd79c31ecef709303a6e5282e3f56178ae062d4eee2e08f535"
+        },
+        "pdf": {
+          "bytes": 57422,
+          "sha256": "761a4afe139e5d7d7ffba58b78666ec105636c683bf7e003ed5e0c836bc15114"
+        }
+      },
+      "batch": "08"
+    },
+    {
+      "no": "032",
+      "unit": "u06",
+      "unit_label": "Unit 6: Reka Bentuk Pengaturcaraan",
+      "title": "Membentangkan secara lisan penghasilan atur cara baharu dalam perisian pengaturcaraan",
+      "assets": {
+        "docx": {
+          "bytes": 38157,
+          "sha256": "f044143c696edccaef88e5177a90ca11aa814c489f9d4a3e7c805aed5c44064b"
+        },
+        "pdf": {
+          "bytes": 56899,
+          "sha256": "bbc935e7b2e0a43c0f7cddb5f11ccdddc9788aef1597914daef3a2439efae60c"
+        }
+      },
+      "batch": "08"
+    }
+  ]
+}

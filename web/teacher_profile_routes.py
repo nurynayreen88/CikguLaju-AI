@@ -325,12 +325,16 @@ def teacher_school_logo_put():
     if len(uploads) != 1 or len(request.files) != 1:
         return jsonify({"error": "Sila pilih satu logo sekolah"}), 400
     from web.school_logo_candidate import CODE
-    from web.school_logo_store import MAX_INPUT, save_logo_png
-    if (set(request.form) - {"school_code", "automatic"}
+    from web.school_logo_store import MANUAL_LOGO_SCOPE, MAX_INPUT, save_logo_png
+    if (set(request.form) - {"school_code", "automatic", "manual_profile_version"}
             or any(len(request.form.getlist(key)) != 1 for key in request.form)):
         return jsonify({"error": "Pilihan logo tidak sah"}), 400
     expected_code = request.form.get("school_code")
     automatic = request.form.get("automatic")
+    manual_version = request.form.get("manual_profile_version")
+    if (manual_version is not None and
+            (expected_code != "" or automatic or not 0 < len(manual_version) <= 50)):
+        return jsonify({"error": "Pilihan logo manual tidak sah"}), 400
     if ((expected_code and not CODE.fullmatch(expected_code))
             or automatic not in (None, "1") or (automatic and not expected_code)):
         return jsonify({"error": "Pilihan logo tidak sah"}), 400
@@ -340,8 +344,13 @@ def teacher_school_logo_put():
         code = profile["school_code"]
         if expected_code is not None and expected_code != code:
             return jsonify({"error": "Sekolah telah berubah. Muat semula profil dan cuba lagi."}), 409
+        scope = code
+        if manual_version is not None:
+            if code or not profile["school_name"] or profile["version"] != manual_version:
+                return jsonify({"error": "Profil sekolah telah berubah. Muat semula dan cuba lagi."}), 409
+            scope = MANUAL_LOGO_SCOPE
         count = save_logo_png(conf["supabase_url"], conf["supabase_key"],
-                              uid, data, school_code=code, automatic=automatic == "1")
+                              uid, data, school_code=scope, automatic=automatic == "1")
     except (ProfileValidation, ProfileUnavailable) as exc:
         return _failure(exc)
     return jsonify({"saved": True, "bytes": count})

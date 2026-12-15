@@ -4,6 +4,22 @@ Start: gunicorn --bind 0.0.0.0:$PORT tools.run_web_production:app
 Server secrets remain in Render environment variables, never source control.
 """
 import os
+
+# Import the Word renderer on the main thread before background preflights
+# can contend for the same Python import lock as a teacher download.
+# Preserve web boot if the optional dependency is unavailable.
+try:
+    import docx as _startup_word_renderer
+except ImportError:
+    _startup_word_renderer = None
+
+# The PDF validator can be imported by both a startup probe and a served
+# request. Finish importing it before Gunicorn forks or any probes start.
+try:
+    import fitz as _startup_pdf_validator
+except ImportError:
+    _startup_pdf_validator = None
+
 from flask import jsonify
 from tools.run_web_v1_preview import app
 from web_v1_telegram_auth_routes import _config
@@ -32,6 +48,8 @@ if os.environ.get("CIKGULAJU_WORD_MASTER_REMOTE_PROBE")=="1":
 
 from web.rph_hari_ini_web import bp as rph_hari_ini_bp
 app.register_blueprint(rph_hari_ini_bp)
+from web.rph_partner_zip import make_blueprint as make_partner_word_zip
+app.register_blueprint(make_partner_word_zip())
 from web.erph_records_web import bp as erph_records_bp
 app.register_blueprint(erph_records_bp)
 from web.pbd_routes import bp as pbd_bp
@@ -53,6 +71,8 @@ app.register_blueprint(special_activities_bp)
 # Opt-in private review. Release materials stay outside source control.
 from web.transisi_review_web import install as install_transisi_review
 install_transisi_review(app)
+from web.transisi_zip_sales import bp as transisi_zip_sales_bp
+app.register_blueprint(transisi_zip_sales_bp)
 from web.admin_usage_web import bp as admin_usage_bp
 app.register_blueprint(admin_usage_bp)
 from web.admin_users_web import bp as admin_users_bp
@@ -108,15 +128,34 @@ app.register_blueprint(create_kp2027_moral_rph(sjkc=True))
 app.register_blueprint(create_kp2027_moral_rph(pj_sjkc=True))
 app.register_blueprint(create_kp2027_moral_rph(math_sjkc=True))
 app.register_blueprint(create_kp2027_moral_rph(alam_sjkc=True))
+app.register_blueprint(create_kp2027_moral_rph(bm_sjkc=True))
 from web.kp2027_arabic_y1_rph_web import create_blueprint as create_kp2027_arabic_rph, check_production as check_kp2027_arabic_rph
 app.register_blueprint(create_kp2027_arabic_rph())
 from web.kp2027_pi_y1_rph_web import create_blueprint as create_kp2027_pi_rph, check_production as check_kp2027_pi_rph
 app.register_blueprint(create_kp2027_pi_rph())
+from web.ppki_kp2027_pi_t1_release import create_blueprint as create_ppki_kp2027_pi_t1
+app.register_blueprint(create_ppki_kp2027_pi_t1())
+from web.ppki_kp2027_adm_t1_release import create_blueprint as create_ppki_kp2027_adm_t1
+app.register_blueprint(create_ppki_kp2027_adm_t1())
+from web.ppki_kp2027_reference_v1 import create_blueprint as create_ppki_kp2027_reference_v1
+app.register_blueprint(create_ppki_kp2027_reference_v1())
+from web.ppki_math_t4_release import create_blueprint as create_ppki_math_t4
+app.register_blueprint(create_ppki_math_t4())
+from web.ppki_pi_t3_release import create_blueprint as create_ppki_pi_t3
+app.register_blueprint(create_ppki_pi_t3())
+from web.ppki_pi_t4_release import create_blueprint as create_ppki_pi_t4
+app.register_blueprint(create_ppki_pi_t4())
 # Converter probes are scheduled by the serial coordinator below.
 
 # KP2027 PJ Tahun 1: 127 validated source RPH Word/PDF; privately secured.
 from web.kp2027_pj_private_web import create_blueprint as create_kp2027_pj_private
 app.register_blueprint(create_kp2027_pj_private())
+from web.kp2027_tamil_sk_http import create_blueprint as create_kp2027_tamil_sk_private
+app.register_blueprint(create_kp2027_tamil_sk_private())
+from web.kp2027_iban_sk_http import create_blueprint as create_kp2027_iban_sk_private
+app.register_blueprint(create_kp2027_iban_sk_private())
+from web.kp2027_bc_sjkc_http import create_blueprint as create_kp2027_bc_sjkc_private
+app.register_blueprint(create_kp2027_bc_sjkc_private())
 
 
 
@@ -479,6 +518,9 @@ if os.environ.get("CIKGULAJU_KP2027_ENGLISH_Y1_V2_RPT_PROBE") == "1":
 if os.environ.get("CIKGULAJU_KP2027_ENGLISH_SJK_Y1_QA_PROBE") == "1":
     from web.kp2027_english_sjk_y1_compact import check_production as _english_sjk_probe
     _converter_probes.insert(0, ("english-sjk-real-qa", _english_sjk_probe))
+if os.environ.get("CIKGULAJU_KP2027_BM_SJKC_Y1_KEY"):
+    from web.kp2027_bm_sjkc_y1 import check_production as _bm_sjkc_probe
+    _converter_probes.insert(0, ("bm-sjkc-real-qa", _bm_sjkc_probe))
 if os.environ.get("CIKGULAJU_KP2027_MATH_SJKC_Y1_QA_PROBE") == "1":
     from web.kp2027_math_sjkc_y1 import check_production as _math_sjkc_probe
     _converter_probes.insert(0, ("math-sjkc-real-qa", _math_sjkc_probe))
@@ -541,4 +583,269 @@ elif (not _upper_pilot_requested
         except Exception as exc:
             print("UPPER_5P_STAGE_UNAVAILABLE", type(exc).__name__, flush=True)
     Thread(target=_upper_5p_import, name="upper-math-5p-private-stage", daemon=True).start()
+
+
+
+# Read-only checks of the two new partial-year cohorts. No teacher data or quotas.
+def _reviewed_ppki_smoke():
+    from time import sleep
+    from web import ppki_reviewed_release as reviewed
+    from web.rpt_ppki_reviewed_banks import REVIEWED_RPT_BANKS
+    from zipfile import ZipFile
+    from io import BytesIO
+
+    from web.ppki_release_env import BUNDLE, _bundle
+    bundle_raw = os.environ.get(BUNDLE, "")
+    print(f"PPKI_REVIEW_SMOKE_START bundle_present={bool(bundle_raw)} "
+          f"bundle_entries={len(_bundle(bundle_raw))}", flush=True)
+
+    # Gunicorn boots a worker while this module initializes. Do not launch
+    # the document subprocesses before that initial fork is complete.
+    sleep(15)
+    print("PPKI_REVIEW_SMOKE_PROBES", flush=True)
+
+    # Verify exact RPT and shared BBM byte sources without logging in or charging anyone.
+    for code, bank in REVIEWED_RPT_BANKS.items():
+        for year in bank.rows:
+            if not bank.enabled(year):
+                continue
+            try:
+                print(f"PPKI_RPT_BANK_CHECK {code}/{year}", flush=True)
+                content, _, _, _ = bank.document(year, "docx")
+                with ZipFile(BytesIO(content)) as doc:
+                    if "word/document.xml" not in doc.namelist():
+                        raise ValueError("Invalid RPT Word")
+                content, _, _, _ = bank.document(year, "pdf")
+                if not content.startswith(b"%PDF-"):
+                    raise ValueError("Invalid RPT PDF")
+                bbm_token = "017" if code == "kemahiran_hidup_asas_ppki" and year == 4 else "001"
+                if bank.bbm_available(year, bbm_token):
+                    for fmt, magic in (("docx", b"PK"), ("pdf", b"%PDF-")):
+                        if not bank.bbm_document(year, fmt, bbm_token)[0].startswith(magic):
+                            raise ValueError("Invalid BBM")
+                print(f"PPKI_RPT_BANK_OK {code}/{year}", flush=True)
+            except Exception as exc:
+                print(f"PPKI_RPT_BANK_FAILED {code}/{year} {type(exc).__name__}", flush=True)
+
+    # Let the existing converter preflights finish before joining their queue.
+    # A routine deploy checks all Word samples, but at most one PDF so the
+    # reviewed-bank audit does not occupy the shared teacher converter for minutes.
+    # A full PDF release audit remains explicitly opt-in.
+    sleep(65)
+    full_pdf_audit = os.environ.get("CIKGULAJU_PPKI_REVIEW_FULL_PDF_PREFLIGHT") == "1"
+    pdf_slots = None if full_pdf_audit else 1
+    print(f"PPKI_REVIEW_PDF_MODE {'full' if full_pdf_audit else 'sample'}", flush=True)
+    for code, year, unit, lesson, marker in (
+        ('BAHASA_MELAYU_PPKI', 2, '17', '086', 'PPKI_BM_Y2_SP324'),
+        ('BAHASA_INGGERIS_PPKI', 2, '3', '010', 'PPKI_EN_Y2_SP322'),
+        ('PENDIDIKAN_MORAL_PPKI', 4, '1', '001', 'PPKI_MORAL_Y4'),
+        ('PENDIDIKAN_SAINS_SOSIAL_ALAM_SEKITAR_PPKI', 5, '1', '001', 'PPKI_PSSAS_Y5'),
+        ('PENDIDIKAN_SAINS_SOSIAL_ALAM_SEKITAR_PPKI', 6, '1', '001', 'PPKI_PSSAS_Y6'),
+        ('PENDIDIKAN_MUZIK_PPKI', 5, '1', '001', 'PPKI_MUZ_Y5'),
+        ('PENDIDIKAN_MUZIK_PPKI', 6, '1', '001', 'PPKI_MUZ_Y6'),
+        ('PENDIDIKAN_SENI_VISUAL_PPKI', 5, '1', '001', 'PPKI_PSV_Y5'),
+        ('PENDIDIKAN_SENI_VISUAL_PPKI', 6, '1', '001', 'PPKI_PSV_Y6'),
+        ('PENDIDIKAN_SENI_KREATIF_PPKI', 3, '1', '001', 'PPKI_PSK_Y3'),
+        ('KEMAHIRAN_HIDUP_ASAS_PPKI', 5, '1', '001', 'PPKI_KHA_Y5'),
+        ('KEMAHIRAN_HIDUP_ASAS_PPKI', 6, '1', '001', 'PPKI_KHA_Y6'),
+        ('PENDIDIKAN_MORAL_PPKI', 5, '1', '001', 'PPKI_MORAL_Y5'),
+        ('BAHASA_INGGERIS_PPKI', 3, '1', '001', 'PPKI_EN_Y3'),
+        ('BAHASA_INGGERIS_PPKI', 4, '1', '001', 'PPKI_EN_Y4'),
+        ('BAHASA_INGGERIS_PPKI', 5, '1', '001', 'PPKI_EN_Y5'),
+        ('BAHASA_INGGERIS_PPKI', 6, '1', '001', 'PPKI_EN_Y6'),
+        ('BAHASA_MELAYU_PPKI', 4, '1', '001', 'PPKI_BM_Y4'),
+        ('BAHASA_MELAYU_PPKI', 4, '21', '096', 'PPKI_BM_Y4_LAST'),
+        ('BAHASA_MELAYU_PPKI', 5, '1', '001', 'PPKI_BM_Y5'),
+        ('BAHASA_MELAYU_PPKI', 6, '1', '001', 'PPKI_BM_Y6'),
+        ('BAHASA_MELAYU_PPKI', 6, '18', '141', 'PPKI_BM_Y6_LAST'),
+        ('KEMAHIRAN_HIDUP_ASAS_PPKI', 4, '3', '017', 'PPKI_KHA_Y4'),
+        ('KEMAHIRAN_HIDUP_ASAS_PPKI', 4, '1', '036', 'PPKI_KHA_Y4_SESI_BERSYARAT'),
+        ('PENDIDIKAN_MUZIK_PPKI', 4, '1', '001', 'PPKI_MUZ_Y4'),
+        ('PENDIDIKAN_JASMANI_PPKI', 3, '1', '001', 'PPKI_PJ_Y3'),
+        ('MATEMATIK_PPKI', 3, '1', '001', 'PPKI_MATH_Y3'),
+        ('PENDIDIKAN_ISLAM_PPKI', 2, '1', '001', 'PPKI_PI_Y2'),
+        ('PENDIDIKAN_MORAL_PPKI', 3, '1', '001', 'PPKI_MORAL_Y3'),
+        ('PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI', 5, '1', '001', 'PPKI_PTMK_Y5'),
+        ('PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI', 6, '1', '001', 'PPKI_PTMK_Y6'),
+        ('BAHASA_MELAYU_PPKI', 3, '15', '078', 'PPKI_BM_Y3_U15'),
+        ('BAHASA_MELAYU_PPKI', 3, '16', '083', 'PPKI_BM_Y3_U16'),
+        ('BAHASA_MELAYU_PPKI', 3, '16', '087', 'PPKI_BM_Y3_BUKU_087'),
+        ('BAHASA_MELAYU_PPKI', 3, '17', '092', 'PPKI_BM_Y3_BUKU_092'),
+        ('BAHASA_MELAYU_PPKI', 3, '17', '088', 'PPKI_BM_Y3_U17'),
+        ('BAHASA_MELAYU_PPKI', 3, '18', '093', 'PPKI_BM_Y3_U18'),
+        ('PENDIDIKAN_JASMANI_PPKI', 2, '1', '001', 'PPKI_PJ_Y2'),
+        ('PENDIDIKAN_SENI_KREATIF_PPKI', 2, '1', '001', 'PPKI_PSK_Y2'),
+        ('PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI', 4, '1', '001', 'PPKI_PTMK_Y4'),
+        (reviewed.MALAY_SUBJECT, 3, "14", "073", "PPKI_BM_Y3_U14"),
+        (reviewed.MALAY_SUBJECT, 3, "13", "068", "PPKI_BM_Y3_U13"),
+        (reviewed.MALAY_SUBJECT, 3, "11", "057", "PPKI_BM_Y3_U11"),
+        (reviewed.MALAY_SUBJECT, 3, "12", "063", "PPKI_BM_Y3_U12"),
+        (reviewed.MALAY_SUBJECT, 3, "10", "052", "PPKI_BM_Y3_U10"),
+        (reviewed.MALAY_SUBJECT, 3, "8", "041", "PPKI_BM_Y3_U08"),
+        (reviewed.MALAY_SUBJECT, 3, "9", "048", "PPKI_BM_Y3_U09"),
+        (reviewed.MALAY_SUBJECT, 3, "7", "037", "PPKI_BM_Y3_U07"),
+        (reviewed.MORAL_SUBJECT, 2, "13", "037", "PPKI_MORAL_Y2_U13_14"),
+        (reviewed.MORAL_SUBJECT, 2, "11", "031", "PPKI_MORAL_Y2_U11_12"),
+        (reviewed.MORAL_SUBJECT, 2, "7", "019", "PPKI_MORAL_Y2_EXT"),
+        (reviewed.MALAY_SUBJECT, 3, "5", "022", "PPKI_BM_Y3_EXT"),
+        (reviewed.MORAL_SUBJECT, 2, "1", "001", "PPKI_MORAL_Y2_RPH"),
+        (reviewed.MALAY_SUBJECT, 3, "1", "001", "PPKI_BM_Y3_RPH"),
+    ):
+        selection = {"year": year, "subject": code, "unit": unit, "lesson": lesson,
+                     "teacher": {"class": "Semakan", "date": "2027-01-12",
+                                 "time": "08:00 - 09:00", "students": "12"}}
+        if not reviewed.enabled(selection):
+            continue
+        try:
+            # BM and English Year 2 predate the local-cohort catalogue.
+            # Verify the same lesson and the revised learning standard in its Word output.
+            revision_sp = {"PPKI_BM_Y2_SP324": "3.2.4", "PPKI_EN_Y2_SP322": "3.2.2"}.get(marker)
+            if revision_sp is None:
+                units = reviewed.local_catalog(year, code)
+                if not any(row["value"] == unit and any(x["value"] == lesson for x in row["lessons"]) for row in units):
+                    raise ValueError("Reviewed lesson missing from PPKI options")
+            word = reviewed.document(selection, "word")
+            from web.rph_subject_palette import enabled as palette_enabled, subject_color
+            palette_color = subject_color(code) if palette_enabled() and marker in {
+                "PPKI_BM_Y3_BUKU_087", "PPKI_BM_Y3_BUKU_092",
+                "PPKI_BM_Y4", "PPKI_BM_Y4_LAST", "PPKI_BM_Y5", "PPKI_BM_Y6", "PPKI_BM_Y6_LAST", "PPKI_EN_Y6", "PPKI_PSSAS_Y5",
+                "PPKI_PSV_Y5", "PPKI_MORAL_Y5", "PPKI_PJ_Y3", "PPKI_KHA_Y4",
+            } else None
+            if palette_color:
+                from lxml import etree
+                with ZipFile(BytesIO(word.getvalue())) as source:
+                    xml = etree.fromstring(source.read("word/document.xml"))
+                ns = {"w": "http://schemas.openxmlformats.org/wordprocessingml/2006/main"}
+                fills = xml.xpath("//w:tcPr/w:shd/@w:fill", namespaces=ns)
+                if palette_color not in {val.upper() for val in fills}:
+                    raise ValueError("Unexpected reviewed RPH Word fill")
+            if revision_sp is not None:
+                from docx import Document
+                if revision_sp not in Document(word).tables[1].cell(1, 1).text:
+                    raise ValueError("Wrong revised PPKI learning standard")
+            print(marker + "_WORD_OK", flush=True)
+            if reviewed.bm_bbm_title(year, code, unit, lesson):
+                for fmt in ("word", "pdf"):
+                    reviewed.bm_kesenian_bbm(year, code, unit, lesson, fmt)
+                print(marker + "_BBM_OK", flush=True)
+            if pdf_slots == 0:
+                continue
+            if pdf_slots is not None:
+                pdf_slots -= 1
+            for attempt in range(3 if full_pdf_audit else 1):
+                try:
+                    pdf = reviewed.document(selection, "pdf")
+                    break
+                except TimeoutError:
+                    if not full_pdf_audit or attempt == 2:
+                        raise
+                    sleep(12)
+            if palette_color:
+                import fitz
+                with fitz.open(stream=pdf.getvalue(), filetype="pdf") as pdf_doc:
+                    if len(pdf_doc) != 1:
+                        raise ValueError("Reviewed RPH PDF outside one page")
+                    fills = {"".join(f"{round(255 * c):02X}" for c in shape["fill"])
+                             for shape in pdf_doc[0].get_drawings()
+                             if shape.get("fill") and len(shape["fill"]) == 3}
+                if palette_color not in fills:
+                    raise ValueError("Unexpected reviewed RPH PDF fill")
+                print(marker + "_PALETTE_OK " + palette_color, flush=True)
+            print(marker + "_PDF_OK", flush=True)
+        except Exception as exc:
+            print(marker + "_SMOKE_FAILED", type(exc).__name__, flush=True)
+
+
+def _trace_reviewed_ppki_smoke():
+    try:
+        _reviewed_ppki_smoke()
+        print("PPKI_REVIEW_SMOKE_DONE", flush=True)
+    except Exception as exc:
+        # Log the exception class only, never environment or document data.
+        print(f"PPKI_REVIEW_SMOKE_ABORT {type(exc).__name__}", flush=True)
+
+
+Thread(target=_trace_reviewed_ppki_smoke, name="reviewed-ppki-smoke", daemon=True).start()
+
+
+# Read-only smoke for this exact RPT; does not open a teacher account or issue credits.
+def _ppki_bm_rpt_smoke():
+    from time import sleep
+    from web import rpt_ppki_bm_y2 as rpt
+    if not rpt.enabled():
+        return
+    sleep(12)
+    try:
+        import fitz
+        from io import BytesIO
+        from zipfile import ZipFile
+        docx = rpt.document(2, "docx")[0]
+        with ZipFile(BytesIO(docx)) as z:
+            if z.testzip() or "word/document.xml" not in z.namelist():
+                raise ValueError("RPT Word format")
+        print("PPKI_BM_Y2_RPT_WORD_OK", flush=True)
+        pdf = rpt.document(2, "pdf")[0]
+        with fitz.open(stream=pdf, filetype="pdf") as z:
+            if len(z) != 22 or "Perbezaan rujukan kod" not in z[-1].get_text():
+                raise ValueError("RPT PDF page inventory")
+        print("PPKI_BM_Y2_RPT_PDF_OK", flush=True)
+    except Exception as exc:
+        print("PPKI_BM_Y2_RPT_SMOKE_FAILED", type(exc).__name__, flush=True)
+
+
+Thread(target=_ppki_bm_rpt_smoke, name="ppki-bm-rpt-smoke", daemon=True).start()
+
+# Read-only smoke for this exact RPT; does not open a teacher account or issue credits.
+def _ppki_en_rpt_smoke():
+    from time import sleep
+    from web import rpt_ppki_en_y2 as rpt
+    if not rpt.enabled():
+        return
+    sleep(12)
+    try:
+        import fitz
+        from io import BytesIO
+        from zipfile import ZipFile
+        docx = rpt.document(2, "docx")[0]
+        with ZipFile(BytesIO(docx)) as z:
+            if z.testzip() or "word/document.xml" not in z.namelist():
+                raise ValueError("RPT Word format")
+        print("PPKI_EN_Y2_RPT_WORD_OK", flush=True)
+        pdf = rpt.document(2, "pdf")[0]
+        with fitz.open(stream=pdf, filetype="pdf") as z:
+            if len(z) != 14 or "Teaching References and Implementation" not in z[-1].get_text():
+                raise ValueError("RPT PDF page inventory")
+        print("PPKI_EN_Y2_RPT_PDF_OK", flush=True)
+    except Exception as exc:
+        print("PPKI_EN_Y2_RPT_SMOKE_FAILED", type(exc).__name__, flush=True)
+
+
+Thread(target=_ppki_en_rpt_smoke, name="ppki-en-rpt-smoke", daemon=True).start()
+
+
+def _ppki_math_rpt_smoke():
+    from time import sleep
+    from web import rpt_ppki_math_y2 as rpt
+    if not rpt.enabled():
+        return
+    sleep(12)
+    try:
+        import fitz
+        from io import BytesIO
+        from zipfile import ZipFile
+        docx = rpt.document(2, "docx")[0]
+        with ZipFile(BytesIO(docx)) as z:
+            if z.testzip() or "word/document.xml" not in z.namelist():
+                raise ValueError("RPT Word format")
+        print("PPKI_MATH_Y2_RPT_WORD_OK", flush=True)
+        pdf = rpt.document(2, "pdf")[0]
+        with fitz.open(stream=pdf, filetype="pdf") as z:
+            if len(z) != 12 or "PdP 011 dan 012 belum dimasukkan" not in z[-1].get_text():
+                raise ValueError("RPT PDF page inventory")
+        print("PPKI_MATH_Y2_RPT_PDF_OK", flush=True)
+    except Exception as exc:
+        print("PPKI_MATH_Y2_RPT_SMOKE_FAILED", type(exc).__name__, flush=True)
+
+
+Thread(target=_ppki_math_rpt_smoke, name="ppki-math-rpt-smoke", daemon=True).start()
 

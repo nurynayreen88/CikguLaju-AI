@@ -87,6 +87,18 @@ def render_pair(number, fields, *, converter_timeout=22):
     target = BytesIO()
     render_word(row, target, teacher)
     word = target.getvalue()
+    if os.getenv("CIKGULAJU_RPH_ORDER_KP2027_EN_SK_BASIC") == "1":
+        from web.kp2027_english_sk_basic_house_order import group_word_master
+        word = group_word_master(word)
+    if os.getenv("CIKGULAJU_RPH_BLACK_TYPE_KP2027_BI", "1") == "1":
+        from web.rph_black_type import normalize_word_master
+        word = normalize_word_master(word)
+    if (os.getenv("CIKGULAJU_RPH_LINE_SPACING_KP2027_EN_SK_BASIC") == "1"
+            and os.getenv("CIKGULAJU_RPH_ORDER_KP2027_EN_SK_BASIC") == "1"):
+        from web.rph_table_spacing import apply_rph_line_spacing
+        word = apply_rph_line_spacing(word, line_spacing=1.25)
+    from web.rph_subject_palette import recolor_rph
+    word = recolor_rph(word, "ENGLISH", ("E8F0F8", "E4F0F6"))
     pdf = rpt_word_master_remote.convert(word,1,timeout=converter_timeout)
     with fitz.open(stream=pdf,filetype="pdf") as d:
         page=d[0]
@@ -162,12 +174,13 @@ def create_blueprint(*, v2=False, sjk=False):
         if denied is not None:return denied
         if v2 or sjk:
             try:
-                rows=text_book.inventory(config)
                 if sjk:
+                    rows=text_book.inventory(config)
                     return jsonify({"lessons":sorted(rows),"items":text_book.public_items(rows),
                         "source":"kp2027-english-sjk-y1-bright-minds","label":compact_sjk.LABEL,
                         "academic_status":"SEMAKAN PELAKSANAAN"})
-                return jsonify({"lessons":sorted(rows),"items":text_book.public_items(rows),
+                items=text_book.catalogue(config)
+                return jsonify({"lessons":[row["no"] for row in items],"items":items,
                                 "source":"kp2027-english-y1-text-book-v2","version":text_book.LABEL,
                                 "academic_status":"SEMAKAN PELAKSANAAN"})
             except Exception:
@@ -204,8 +217,12 @@ def create_blueprint(*, v2=False, sjk=False):
             if remaining==0:return error("10 janaan percuma telah habis.",403,"FREE_TRIAL_EXHAUSTED")
         try:
             fields={k:payload[k] for k in EXTRA_FIELDS if k in payload}
-            word,pdf=(compact_sjk.render_pair(number,fields,config) if sjk else text_book.render_pair(number,fields,config) if v2 else render_pair(number,fields))
-            output=word if fmt=="word" else pdf
+            if v2 and fmt=="word":
+                output=text_book.render_word(number,fields,config)
+            else:
+                word,pdf=(compact_sjk.render_pair(number,fields,config) if sjk else
+                          text_book.render_pair(number,fields,config) if v2 else render_pair(number,fields))
+                output=word if fmt=="word" else pdf
         except TeacherFieldError as exc:
             return error(str(exc),400,"INVALID_TEACHER_FIELDS")
         except Exception:

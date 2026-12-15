@@ -18,6 +18,11 @@ from pathlib import Path
 from flask import Blueprint, jsonify, send_file, request
 from primary_language_subjects import PRIMARY_LANGUAGE_SUBJECTS
 from web import native_telegram_ppki_client as ppki
+from web import rpt_ppki_bm_y2 as ppki_bm_rpt
+from web import rpt_ppki_en_y2 as ppki_en_rpt
+from web import rpt_ppki_math_y2 as ppki_math_rpt
+from web import rpt_ppki_math_y4_80h as ppki_math_y4
+from web.rpt_ppki_reviewed_banks import REVIEWED_RPT_BANKS
 from web import kp2027_year1_rpt_bundle as kp_rpt
 from web import kp2027_year1_rpt_combined as kp_ab
 from web import kp2027_year1_rpt_revised_combined as kp_new
@@ -27,6 +32,11 @@ from web import kp2027_moral_sjkc_y1 as moral_sjkc
 from web import kp2027_pj_sjkc_y1 as pj_sjkc
 from web import kp2027_math_sjkc_y1 as math_sjkc
 from web import kp2027_alam_sjkc_y1 as alam_sjkc
+from web import kp2027_bm_sjkc_y1 as bm_sjkc
+from web import rpt_kp2027_pj_sk as pj_sk
+from web import kp2027_tamil_sk_assets as tamil_sk, kp2027_tamil_sk_http as tamil_http
+from web import kp2027_iban_sk_assets as iban_sk, kp2027_iban_sk_http as iban_http
+from web import kp2027_bc_sjkc_assets as bc_sjkc, kp2027_bc_sjkc_http as bc_sjkc_http
 
 # Public English catalog uses its existing code; the QA archive uses its own key.
 KP2027_REVISED_CODES = {'english':'bahasa_inggeris_sk', 'bahasa_arab':'bahasa_arab', 'pendidikan_islam':'pendidikan_islam', 'pendidikan_moral':'pendidikan_moral'}
@@ -34,6 +44,8 @@ from web import rpt_2027_kssr_bm_word as bm_word
 from web import rpt_kssr_bm_private_storage as private_bm_word
 from web import rpt_native_word_batch as native_word
 from web import rpt_compact_pdf as compact_pdf
+from web import rpt_kssr_math_2027_release as math_weekly
+from web import rpt_math_dpk_layout_20261210 as dpk_weekly
 from web import rpt_kssr_unified_private_candidate as unified_private
 from web import rpt_word_master_release_gate as word_master_gate
 from web.english_rpt_2027_http import _account, _has_paid_access, integrated_pdf_path
@@ -46,6 +58,74 @@ from rpt_2027.sjkc.bahasa_melayu import documents as bahasa_melayu_sjk
 from rpt_2027.sjkc.sains import documents as sains_sjkc
 from rpt_2027.sjkc.matematik import documents as matematik_sjkc
 from rpt_2027.sjkt.matematik import documents as matematik_sjkt
+
+PPKI_FIXED_RPT = {**{item.CODE: item for item in (ppki_bm_rpt, ppki_en_rpt, ppki_math_rpt)}, **{code: bank for code, bank in REVIEWED_RPT_BANKS.items()
+                    if code not in {ppki.RPT_CODE, ppki.RPT_MANIPULATIVE_CODE}}}
+
+class _CombinedMathRPT:
+    CODE = ppki_math_rpt.CODE
+
+    def enabled(self, year=None):
+        if year is None:
+            return ppki_math_y4.enabled() or ppki_math_rpt.enabled() or REVIEWED_RPT_BANKS[self.CODE].enabled()
+        return ppki_math_y4.enabled(year) or ppki_math_rpt.enabled(year) or REVIEWED_RPT_BANKS[self.CODE].enabled(year)
+
+    def catalog_entry(self, paid):
+        new = REVIEWED_RPT_BANKS[self.CODE].catalog_entry(paid)
+        if ppki_math_rpt.enabled():
+            new["years"] = ppki_math_rpt.catalog_entry(paid)["years"] + new["years"]
+        if ppki_math_y4.enabled():
+            new["years"] = [r for r in new["years"] if r["year"] != ppki_math_y4.YEAR]
+            new["years"].append(ppki_math_y4.catalog_year(paid))
+            new["years"].sort(key=lambda r: r["year"])
+        return new
+
+    def document(self, year, fmt):
+        if ppki_math_y4.enabled(year):
+            return ppki_math_y4.document(year, fmt)
+        if year == ppki_math_rpt.YEAR:
+            return ppki_math_rpt.document(year, fmt)
+        return REVIEWED_RPT_BANKS[self.CODE].document(year, fmt)
+
+
+PPKI_FIXED_RPT[ppki_math_rpt.CODE] = _CombinedMathRPT()
+
+class _RevisionRPT:
+    def __init__(self, legacy):
+        self.CODE = legacy.CODE
+        self.legacy = legacy
+
+    def _selected(self, year=2):
+        newer = REVIEWED_RPT_BANKS[self.CODE]
+        return newer if newer.enabled(year) else self.legacy
+
+    def enabled(self, year=2):
+        return self._selected(year).enabled(year)
+
+    def catalog_entry(self, paid):
+        return self._selected().catalog_entry(paid)
+
+    def document(self, year, fmt):
+        return self._selected(year).document(year, fmt)
+
+
+for _legacy in (ppki_bm_rpt, ppki_en_rpt):
+    PPKI_FIXED_RPT[_legacy.CODE] = _RevisionRPT(_legacy)
+
+
+def _editable_pk_bank(code, year):
+    if code not in {ppki.RPT_CODE, ppki.RPT_MANIPULATIVE_CODE}:
+        return None
+    bank = REVIEWED_RPT_BANKS.get(code)
+    return bank if bank and bank.enabled(year) else None
+
+
+def _editable_pk_catalog_record(code, year, legacy, paid):
+    bank = _editable_pk_bank(code, year)
+    if bank is None:
+        return legacy
+    fields = next(row for row in bank.catalog_entry(paid)["years"] if row["year"] == year)
+    return {**legacy, **fields}
 
 ROOT = Path(__file__).resolve().parents[1] / "rpt_2027"
 YEARS = tuple(range(2,7))
@@ -355,7 +435,7 @@ def catalog_data(*,root=ROOT, allowed=True, personalization_allowed=False):
                                 "download_enabled": bool(ready and allowed), "is_draft": False,
                                 "docx_ready":approved_word,"word_paid_only":True,
                                 "docx_url":f"/api/rpt/2027/all/{code}/{year}.docx" if approved_word else None,
-                                "note": "Kumpulan A dan B. 117 Lesson dalam 96 jam hingga Minggu 38."})
+                                "note": "Kumpulan A dan B. 117 sesi PdP dalam 96 jam hingga Minggu 38."})
                 continue
             current=_staged_file(code,year,root=root)
             legacy=_legacy_file(code,year,root=root) if current is None else None
@@ -383,22 +463,23 @@ def catalog_data(*,root=ROOT, allowed=True, personalization_allowed=False):
         subjects.append({"code":code,"label":label,"years":entries})
     dlp_count = 0
     for code, label in DLP_SUBJECTS.items():
-        entries = [
-            {
+        entries = []
+        for year in PUBLISHED_YEARS:
+            if document_path(code, year, root=Path(root) / "dlp") is None:
+                continue
+            editable = bool(personalization_allowed and native_word.eligible_dlp(code,year,root=root))
+            entries.append({
                 "year": year,
                 "pdf_ready": True,
                 "status": "TERSEDIA",
                 "download_enabled": bool(allowed),
                 "note": f"Year {year} SK · Group A and Group B",
-                "docx_ready":bool(personalization_allowed and native_word.eligible_dlp(code,year,root=root)),
-                "word_paid_only":True,
-                "docx_url":f"/api/rpt/2027/all/{code}/{year}.docx" if personalization_allowed and native_word.eligible_dlp(code,year,root=root) else None,
+                "docx_ready": editable,
+                "word_paid_only": True,
+                "docx_url": f"/api/rpt/2027/all/{code}/{year}.docx" if editable else None,
                 "is_draft": False,
                 "year_label": f"Year {year}",
-            }
-            for year in PUBLISHED_YEARS
-            if document_path(code, year, root=Path(root) / "dlp") is not None
-        ]
+            })
         if entries:
             subjects.append({"code": code, "label": f"{label} (DLP)", "years": entries})
             dlp_count += len(entries)
@@ -442,7 +523,11 @@ def catalog_data(*,root=ROOT, allowed=True, personalization_allowed=False):
     dpk_entries = [
         {"year": year, "pdf_ready": True, "status": "TERSEDIA",
          "download_enabled": bool(allowed), "is_draft": False,
-         "note": "Kumpulan A dan B. 117 Lesson dalam 96 jam."}
+         "note": "Kumpulan A dan B. 117 sesi dalam 96 jam.",
+         "docx_ready": bool(allowed and personalization_allowed and dpk_weekly.enabled(year)),
+         "word_paid_only": True,
+         "docx_url": (f"/api/rpt/2027/all/{MATH_DPK_CODE}/{year}.docx"
+                      if allowed and personalization_allowed and dpk_weekly.enabled(year) else None)}
         for year in matematik_sk.DPK_DIGESTS
         if matematik_sk.document_path(year, root=Path(root) / "matematik", dpk=True)
     ]
@@ -466,6 +551,11 @@ def create_all_rpt_blueprint(*,root=ROOT):
     bp=Blueprint("all_rpt_2027_pdf",__name__)
     from web.calendar_2027_download import install_routes
     install_routes(bp,_account)
+    from web.ppki_kp2027_reference_v1 import rpt_entries as ppki_reference_entries
+    from web import rpt_adm_ppki_kp2027 as adm_ppki
+    adm_ppki.install(bp, lambda: _account(), lambda account: _has_paid_access(account))
+    from web import rpt_pengurusan_kehidupan_ppki_kp2027 as pk_rpt
+    pk_rpt.install(bp, lambda: _account(), lambda account: _has_paid_access(account))
     @bp.after_request
     def private_cache(response):
         response.headers["Cache-Control"]="no-store, private"
@@ -567,6 +657,47 @@ def create_all_rpt_blueprint(*,root=ROOT):
                 "note": "93 PdP berpandukan buku teks SJKC; ikut jadual sekolah.",
                 "is_draft": True,
             })
+        if tamil_http.enabled():
+            data.setdefault("kp2027_rpt_available", []).append({
+                "code": tamil_sk.CODE, "label": tamil_sk.LABEL, "year": 1,
+                "pdf_ready": True, "docx_ready": True, "download_enabled": True,
+                "docx_download_enabled": bool(paid), "word_paid_only": True,
+                "kp2027_combined": True, "status": "BERASASKAN DOKUMEN KURIKULUM",
+                "note": "96 PdP × 30 minit; tarikh Kumpulan A dan B dalam satu RPT.",
+                "is_draft": False,
+            })
+        if iban_http.enabled():
+            data.setdefault("kp2027_rpt_available", []).append({
+                "code": iban_sk.CODE, "label": iban_sk.LABEL, "year": 1,
+                "pdf_ready": True, "docx_ready": True, "download_enabled": True,
+                "docx_download_enabled": bool(paid), "word_paid_only": True,
+                "kp2027_combined": True, "status": "BERASASKAN DOKUMEN KURIKULUM",
+                "note": "96 PdP × 30 minit; tarikh Kumpulan A dan B dalam satu RPT.",
+                "is_draft": False,
+            })
+        if bc_sjkc_http.enabled():
+            data.setdefault("kp2027_rpt_available", []).append({
+                "code": bc_sjkc.CODE, "label": bc_sjkc.LABEL, "year": 1,
+                "pdf_ready": True, "docx_ready": True, "download_enabled": True,
+                "docx_download_enabled": bool(paid), "word_paid_only": True,
+                "kp2027_combined": True, "status": "DOKUMEN KURIKULUM + BUKU TEKS",
+                "note": "199 sesi cadangan dalam satu RPT Kumpulan A dan B.",
+                "is_draft": False,
+            })
+        if pj_sk.enabled():
+            data.setdefault("kp2027_rpt_available", []).append({
+                "code":pj_sk.CODE,"label":pj_sk.LABEL,"year":1,"pdf_ready":True,"docx_ready":True,
+                "download_enabled":True,"docx_download_enabled":bool(paid),"word_paid_only":True,
+                "kp2027_combined":True,"status":"RPT SEMAKAN PELAKSANAAN","is_draft":True,
+                "note":"64 sesi pengajaran dan 32 sesi pengukuhan; tarikh ikut jadual sekolah.",
+            })
+        if bm_sjkc.enabled():
+            data.setdefault("kp2027_rpt_available", []).append({
+                "code":bm_sjkc.CODE,"label":bm_sjkc.LABEL,"year":1,"pdf_ready":True,"docx_ready":True,
+                "download_enabled":True,"docx_download_enabled":bool(paid),"word_paid_only":True,
+                "kp2027_combined":True,"status":"RPT SEMAKAN PELAKSANAAN","is_draft":True,
+                "note":"158 PdP. Lima sesi 60 minit setiap minggu penuh; tarikh A dan B dalam satu jadual.",
+            })
         ppki_years = []
         manipulative_years = []
         for ppki_year in ppki.YEARS:
@@ -597,12 +728,28 @@ def create_all_rpt_blueprint(*,root=ROOT):
                 })
                 for key in ("total_rpt", "available_rpt", "total_display_choices"):
                     data[key] += 1
+        ppki_years = [_editable_pk_catalog_record(ppki.RPT_CODE, r["year"], r, paid) for r in ppki_years]
+        manipulative_years = [
+            _editable_pk_catalog_record(ppki.RPT_MANIPULATIVE_CODE, r["year"], r, paid)
+            for r in manipulative_years
+        ]
         if manipulative_years:
             data["subjects"].append({
                 "code": ppki.RPT_MANIPULATIVE_CODE, "label": "Kemahiran Manipulatif", "years": manipulative_years,
             })
         if ppki_years:
             data["subjects"].append({"code": ppki.RPT_CODE, "label": "Pengurusan Kehidupan", "years": ppki_years})
+        for source in PPKI_FIXED_RPT.values():
+            if source.enabled():
+                entry = source.catalog_entry(paid)
+                data["subjects"].append(entry)
+                for key in ("total_rpt", "available_rpt", "total_display_choices"):
+                    data[key] += len(entry["years"])
+        data["subjects"].extend(ppki_reference_entries(paid))
+        if adm_ppki.enabled():
+            data["subjects"].append(adm_ppki.catalog_entry(paid))
+        if pk_rpt.enabled():
+            data["subjects"].append(pk_rpt.catalog_entry(paid))
         return jsonify(data)
 
     @bp.get("/api/rpt/2027/kp2027/tahun-1/gabungan/<subject>.<fmt>")
@@ -610,9 +757,92 @@ def create_all_rpt_blueprint(*,root=ROOT):
         account,error=_account()
         if error is not None:
             return error
-        if subject in (moral_sjkc.CODE,pj_sjkc.CODE,math_sjkc.CODE,alam_sjkc.CODE):
-            edition=alam_sjkc if subject==alam_sjkc.CODE else math_sjkc if subject==math_sjkc.CODE else pj_sjkc if subject==pj_sjkc.CODE else moral_sjkc
-            if os.environ.get(edition.RPT_FLAG)!="1" or fmt not in kp_ab.FORMATS:
+        if subject == tamil_sk.CODE:
+            from web_v1_telegram_auth_routes import _config
+            config = _config()
+            if fmt not in tamil_sk.FORMATS or not tamil_http.enabled(config):
+                return jsonify({"error": "RPT Bahasa Tamil SK belum diterbitkan."}), 404
+            if fmt == "docx" and not _has_paid_access(account):
+                return jsonify({"error": "RPT Word hanya untuk pengguna berbayar aktif."}), 403
+            try:
+                from web.rpt_kp2027_language_transisi import candidate
+                content = candidate(config, tamil_sk.CODE, fmt) or tamil_sk.rpt_document(config, fmt)
+            except (OSError, ValueError, TypeError):
+                return jsonify({"error": "RPT Bahasa Tamil SK belum dapat disediakan."}), 503
+            response = send_file(BytesIO(content), mimetype=tamil_sk.FORMATS[fmt], as_attachment=True,
+                                 download_name="CIKGULAJU_KP2027_TAMIL_SK_T1_RPT." + fmt, conditional=False)
+            response.headers["Cache-Control"] = "private, no-store"
+            response.headers["X-Content-Type-Options"] = "nosniff"
+            response.headers["X-RPT-Personalization-Allowed"] = "0"
+            response.headers["X-RPT-Personalization-Applied"] = "0"
+            return response
+        if subject == iban_sk.CODE:
+            from web_v1_telegram_auth_routes import _config
+            config = _config()
+            if fmt not in iban_sk.FORMATS or not iban_http.enabled(config):
+                return jsonify({"error": "RPT Bahasa Iban SK belum diterbitkan."}), 404
+            if fmt == "docx" and not _has_paid_access(account):
+                return jsonify({"error": "RPT Word hanya untuk pengguna berbayar aktif."}), 403
+            try:
+                from web.rpt_kp2027_language_transisi import candidate
+                content = candidate(config, iban_sk.CODE, fmt) or iban_sk.rpt_document(config, fmt)
+            except (OSError, ValueError, TypeError):
+                return jsonify({"error": "RPT Bahasa Iban SK belum dapat disediakan."}), 503
+            response = send_file(BytesIO(content), mimetype=iban_sk.FORMATS[fmt], as_attachment=True,
+                                 download_name="CIKGULAJU_KP2027_IBAN_SK_T1_RPT." + fmt, conditional=False)
+            response.headers["Cache-Control"] = "private, no-store"
+            response.headers["X-Content-Type-Options"] = "nosniff"
+            response.headers["X-RPT-Personalization-Allowed"] = "0"
+            response.headers["X-RPT-Personalization-Applied"] = "0"
+            return response
+        if subject == bc_sjkc.CODE:
+            from web_v1_telegram_auth_routes import _config
+            config = _config()
+            if fmt not in bc_sjkc.FORMATS or not bc_sjkc_http.enabled(config):
+                return jsonify({"error": "RPT Bahasa Cina SJKC belum diterbitkan."}), 404
+            if fmt == "docx" and not _has_paid_access(account):
+                return jsonify({"error": "RPT Word hanya untuk pengguna berbayar aktif."}), 403
+            try:
+                from web.rpt_kp2027_core_transisi import sjkc_document
+                baseline = bc_sjkc.PINS["rpt-docx"]["sha256"]
+                content = sjkc_document(config, subject, fmt, baseline) or bc_sjkc.rpt_document(config, fmt)
+            except (OSError, ValueError, TypeError):
+                return jsonify({"error": "RPT Bahasa Cina SJKC belum dapat disediakan."}), 503
+            response = send_file(BytesIO(content), mimetype=bc_sjkc.FORMATS[fmt], as_attachment=True,
+                                 download_name="CIKGULAJU_KP2027_BC_SJKC_T1_RPT." + fmt, conditional=False)
+            response.headers["Cache-Control"] = "private, no-store"
+            response.headers["X-Content-Type-Options"] = "nosniff"
+            response.headers["X-RPT-Personalization-Allowed"] = "0"
+            response.headers["X-RPT-Personalization-Applied"] = "0"
+            return response
+        if subject==pj_sk.CODE:
+            if fmt not in pj_sk.FORMATS or not pj_sk.enabled():
+                return jsonify({"error":"RPT Pendidikan Jasmani SK masih dalam semakan."}),404
+            paid_cover=_has_paid_access(account)
+            if fmt=="docx" and not paid_cover:
+                return jsonify({"error":"RPT Word hanya untuk pengguna berbayar aktif."}),403
+            try:
+                identity=None
+                if paid_cover:
+                    from web_v1_telegram_auth_routes import _config
+                    from web.rpt_school_cover import school_identity
+                    uid=account.get("telegram_user_id")
+                    if type(uid) is not int or uid<1:raise ValueError("Invalid account")
+                    identity=school_identity(_config(),uid,allow_teacher_only=True)
+                content,personalized=pj_sk.document(fmt,identity)
+                response=send_file(BytesIO(content),mimetype=pj_sk.FORMATS[fmt],as_attachment=True,
+                    download_name=pj_sk.FILENAME+"."+fmt,conditional=False)
+                response.headers["Cache-Control"]="private, no-store"
+                response.headers["X-RPT-QA-Status"]="SEMAKAN-PELAKSANAAN"
+                response.headers["X-RPT-Personalization-Allowed"]="1" if paid_cover else "0"
+                response.headers["X-RPT-Personalization-Applied"]="1" if personalized else "0"
+                response.headers["X-RPT-Output-SHA256"]=hashlib.sha256(content).hexdigest()
+                return response
+            except Exception:
+                return jsonify({"error":"RPT Pendidikan Jasmani SK belum dapat disediakan."}),503
+        if subject in (bm_sjkc.CODE,moral_sjkc.CODE,pj_sjkc.CODE,math_sjkc.CODE,alam_sjkc.CODE):
+            edition=bm_sjkc if subject==bm_sjkc.CODE else alam_sjkc if subject==alam_sjkc.CODE else math_sjkc if subject==math_sjkc.CODE else pj_sjkc if subject==pj_sjkc.CODE else moral_sjkc
+            if not (bm_sjkc.enabled() if edition is bm_sjkc else os.environ.get(edition.RPT_FLAG)=="1") or fmt not in kp_ab.FORMATS:
                 return jsonify({"error":f"RPT {edition.LABEL} masih dalam semakan."}),404
             paid_cover=_has_paid_access(account)
             if fmt=="docx" and not paid_cover:
@@ -626,8 +856,17 @@ def create_all_rpt_blueprint(*,root=ROOT):
                     if type(uid) is not int or uid<1:
                         raise ValueError("Invalid account")
                     identity=school_identity(_config(),uid,allow_teacher_only=True)
-                word,pdf=edition.render_rpt(identity)
-                content=word if fmt=="docx" else pdf
+                content=None
+                if edition is bm_sjkc:
+                    from web.rpt_kp2027_core_transisi import sjkc_document
+                    baseline=hashlib.sha256(bm_sjkc._rebuild("rpt",1)).hexdigest()
+                    content=sjkc_document(_config(),subject,fmt,baseline,identity)
+                if content is None:
+                    word,pdf=edition.render_rpt(identity)
+                    if edition is not bm_sjkc and os.environ.get("CIKGULAJU_RPT_KP_TEXTBOOK_APPROVED_COVER")=="1":
+                        from web.rpt_kp_basic_approved_cover_20261208 import replace_textbook_pair
+                        word,pdf=replace_textbook_pair(word,pdf,subject,identity)
+                    content=word if fmt=="docx" else pdf
                 mime="application/pdf" if fmt=="pdf" else "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
                 response=send_file(BytesIO(content),mimetype=mime,as_attachment=True,
                     download_name=edition.FILENAME+"."+fmt,conditional=False)
@@ -656,7 +895,21 @@ def create_all_rpt_blueprint(*,root=ROOT):
                     if type(uid) is not int or uid<1:
                         raise ValueError("Invalid account")
                     identity=school_identity(config,uid,allow_teacher_only=True)
-                word,pdf=(english_sjk.render_rpt(config,identity) if sjk else english_v2_rpt.render(config,identity))
+                use_approved_cover=(os.environ.get("CIKGULAJU_RPT_KP_TEXTBOOK_APPROVED_COVER")=="1")
+                formatted=None
+                if use_approved_cover and not sjk:
+                    try:
+                        from web.rpt_kp27_en_book_tidy import render as render_english_tidy
+                        formatted=render_english_tidy(config,identity)
+                    except Exception:
+                        formatted=None  # Preserve previously verified renderer.
+                if formatted is None:
+                    word,pdf=(english_sjk.render_rpt(config,identity) if sjk else english_v2_rpt.render(config,identity))
+                    if use_approved_cover:
+                        from web.rpt_kp_basic_approved_cover_20261208 import replace_textbook_pair
+                        word,pdf=replace_textbook_pair(word,pdf,subject,identity)
+                else:
+                    word,pdf=formatted
                 content=word if fmt=="docx" else pdf
                 mime="application/pdf" if fmt=="pdf" else "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
                 response=send_file(BytesIO(content),mimetype=mime,as_attachment=True,
@@ -685,7 +938,13 @@ def create_all_rpt_blueprint(*,root=ROOT):
         mimetype=("application/pdf" if fmt=="pdf" else
                   "application/vnd.openxmlformats-officedocument.wordprocessingml.document")
         personalized=False
-        if paid_cover:
+        revised=None
+        if os.environ.get("CIKGULAJU_RPT_KP_BASIC_APPROVED_COVER")=="1":
+            from web.rpt_kp_basic_approved_cover_20261208 import replace
+            revised=replace(content,source_key or subject,fmt,account,paid_cover)
+        if revised is not None:
+            content,personalized=revised
+        elif paid_cover:
             from web.kp2027_year1_rpt_personalize import for_download as personalize_rpt
             from web.teacher_profile_store import ProfileUnavailable, ProfileValidation
             try:
@@ -745,6 +1004,11 @@ def create_all_rpt_blueprint(*,root=ROOT):
             return jsonify({"error": f"Pilihan RPT {definition.LABEL} tidak tersedia."}), 404
         mime = ("application/pdf" if fmt == "pdf" else
                 "application/vnd.openxmlformats-officedocument.wordprocessingml.document")
+        if os.environ.get("CIKGULAJU_RPT_SJK_APPROVED_COVER")=="1":
+            from web.rpt_sjk_approved_cover_20261208 import revised_download
+            revised=revised_download(path.read_bytes(),(school,slug,year),fmt,account,path.name)
+            if revised is not None:
+                return revised
         if school=="sjkc" and slug=="bahasa-melayu" and fmt=="docx" and year in (3,4,5,6) and os.environ.get("CIKGULAJU_RPT_SJK_BM_REPEAT_HEADERS")=="1":
             from web.rpt_sjk_word_header_repair import repair
             try:
@@ -761,11 +1025,49 @@ def create_all_rpt_blueprint(*,root=ROOT):
             response.headers["X-RPT-Personalization-Allowed"] = "1"
         return response
 
+    def download_ppki_fixed_rpt(source, year, fmt, account):
+        if not source.enabled(year):
+            return jsonify({"error": "Pilihan RPT PPKI tidak tersedia."}), 404
+        free_pdf = (source is PPKI_FIXED_RPT[ppki_math_y4.CODE]
+                    and ppki_math_y4.enabled(year) and fmt == "pdf")
+        if not free_pdf and not _has_paid_access(account):
+            return jsonify({"error": "RPT PPKI memerlukan akses berbayar aktif."}), 403
+        try:
+            blob, digest, mime, name = source.document(year, fmt)
+        except Exception:
+            return jsonify({"error": "RPT belum dapat disediakan. Sila cuba semula."}), 503
+        response = send_file(BytesIO(blob), as_attachment=True, conditional=False,
+                             mimetype=mime, download_name=name)
+        response.headers["X-RPT-Source-SHA256"] = digest
+        response.headers["X-RPT-Personalization-Allowed"] = "0"
+        if (source is PPKI_FIXED_RPT[ppki_math_y4.CODE]
+                and ppki_math_y4.enabled(year)):
+            response.headers["Cache-Control"] = "private, no-store"
+        if fmt == "docx":
+            response.headers["X-RPT-Word-Access"] = "paid-founder-only"
+        return response
+
     @bp.get("/api/rpt/2027/all/<subject>/<int:year>.docx")
     def download_kssr_word(subject,year):
         account,error=_account()
         if error is not None:
             return error
+        if subject == MATH_DPK_CODE and dpk_weekly.enabled(year):
+            if not _has_paid_access(account):
+                return jsonify({"error":"RPT Word hanya untuk Rakan Pembangun dan pengguna berbayar aktif."}),403
+            response = dpk_weekly.download_if_approved(year, "docx", account, True, root)
+            if response is None:
+                return jsonify({"error":"RPT Word belum dapat disediakan. Sila cuba semula."}),503
+            return response
+        editable = _editable_pk_bank(subject, year)
+        if editable:
+            return download_ppki_fixed_rpt(editable, year, "docx", account)
+        if subject in PPKI_FIXED_RPT:
+            return download_ppki_fixed_rpt(PPKI_FIXED_RPT[subject], year, "docx", account)
+        if math_weekly.supports(subject, year):
+            weekly = math_weekly.download_if_approved(subject, year, "docx", account, _has_paid_access(account), root)
+            if weekly is not None:
+                return weekly
         unified=_unified_entry(subject,year,root)
         if unified is not None:
             return _unified_response(subject,year,"docx",account,root,unified)
@@ -845,6 +1147,11 @@ def create_all_rpt_blueprint(*,root=ROOT):
         account,error=_account()
         if error is not None:
             return error
+        editable = _editable_pk_bank(subject, year)
+        if editable:
+            return download_ppki_fixed_rpt(editable, year, "pdf", account)
+        if subject in PPKI_FIXED_RPT:
+            return download_ppki_fixed_rpt(PPKI_FIXED_RPT[subject], year, "pdf", account)
         if subject in {ppki.RPT_CODE, ppki.RPT_MANIPULATIVE_CODE}:
             if year not in ppki.YEARS:
                 return jsonify({"error": "Pilihan RPT PPKI tidak tersedia."}), 404
@@ -874,11 +1181,17 @@ def create_all_rpt_blueprint(*,root=ROOT):
                                 + "_".join(str(unit) for unit in unit_numbers) + "_2027.pdf")
             except ppki.NativeRPHUnavailable:
                 return jsonify({"error": "PDF RPT PPKI belum dapat dihubungi."}), 503
+            from web.rpt_ppki_cover_20261208 import apply_approved_cover
+            document = apply_approved_cover(document, year, manipulative=subject == ppki.RPT_MANIPULATIVE_CODE)
             response = send_file(document, mimetype="application/pdf", as_attachment=True, conditional=False,
                                  download_name=filename)
             response.headers["X-RPT-Source-SHA256"] = hashlib.sha256(document.getvalue()).hexdigest()
             response.headers["X-RPT-Personalization-Allowed"] = "0"
             return response
+        if math_weekly.supports(subject, year):
+            weekly = math_weekly.download_if_approved(subject, year, "pdf", account, _has_paid_access(account), root)
+            if weekly is not None:
+                return weekly
         unified=_unified_entry(subject,year,root)
         if unified is not None:
             return _unified_response(subject,year,"pdf",account,root,unified)
@@ -896,6 +1209,28 @@ def create_all_rpt_blueprint(*,root=ROOT):
                 return jsonify({"error":"Pilihan RPT DLP tidak tersedia"}),404
             content=path.read_bytes()
             digest=hashlib.sha256(content).hexdigest()
+            if math_dpk:
+                from web.rpt_dpk_cover_20261208 import approved_pdf
+
+                paid=_has_paid_access(account)
+                weekly = dpk_weekly.download_if_approved(year, "pdf", account, paid, root)
+                if weekly is not None:
+                    return weekly
+                revised=approved_pdf(content,year,account,paid)
+                if revised is not None:
+                    output,(school,teacher,logo)=revised
+                    response=send_file(BytesIO(output),mimetype="application/pdf",as_attachment=True,
+                                       conditional=False,download_name=path.name)
+                    response.headers["Cache-Control"]="private, no-store"
+                    response.headers["X-RPT-Source-SHA256"]=hashlib.sha256(output).hexdigest()
+                    response.headers["X-RPT-Original-Source-SHA256"]=digest
+                    response.headers["X-RPT-Personalization-Allowed"]="1" if paid else "0"
+                    response.headers["X-RPT-Personalization-Mode"]="server-unified-v1"
+                    response.headers["X-RPT-Personalization-Applied"]="1" if school or teacher or logo else "0"
+                    response.headers["X-RPT-Has-School"]="1" if school else "0"
+                    response.headers["X-RPT-Has-Teacher"]="1" if teacher else "0"
+                    response.headers["X-RPT-Has-Logo"]="1" if logo else "0"
+                    return response
             compact=compact_pdf.read_approved(subject,year,content,root=root) if math_sk or approved_sains is not None else None
             revised_dlp=None
             if subject in DLP_SUBJECTS:
@@ -915,13 +1250,39 @@ def create_all_rpt_blueprint(*,root=ROOT):
             if flexible:
                 from web.rpt_dlp_flexible_time import pdf_without_fixed_minutes
                 content=pdf_without_fixed_minutes(content)
+            paid=_has_paid_access(account)
+            if not math_dpk and (math_sk or approved_sains is not None):
+                from web.rpt_sk_approved_cover_20261208 import download_if_approved
+                response=download_if_approved(content,f"{subject}:{year}",digest,account,paid,path.name)
+                if response is not None:
+                    return response
+            if subject in DLP_SUBJECTS:
+                from web.rpt_dlp_approved_cover_20261208 import pdf_cover
+                revised=pdf_cover(content,f"{subject}:{year}",digest,account,paid,flexible=flexible)
+                if revised is not None:
+                    output,(school,teacher,logo)=revised
+                    response=send_file(BytesIO(output),mimetype="application/pdf",as_attachment=True,
+                                       conditional=False,download_name=path.name)
+                    response.headers["Cache-Control"]="private, no-store"
+                    response.headers["X-RPT-Source-SHA256"]=digest if flexible else hashlib.sha256(output).hexdigest()
+                    response.headers["X-RPT-Original-Source-SHA256"]=digest
+                    if flexible:
+                        response.headers["X-RPT-Output-SHA256"]=hashlib.sha256(output).hexdigest()
+                        response.headers["X-RPT-Layout-Transform"]="dlp-flexible-time-v1"
+                    response.headers["X-RPT-Personalization-Allowed"]="1" if paid else "0"
+                    response.headers["X-RPT-Personalization-Mode"]="server-unified-v1"
+                    response.headers["X-RPT-Personalization-Applied"]="1" if school or teacher or logo else "0"
+                    response.headers["X-RPT-Has-School"]="1" if school else "0"
+                    response.headers["X-RPT-Has-Teacher"]="1" if teacher else "0"
+                    response.headers["X-RPT-Has-Logo"]="1" if logo else "0"
+                    return response
             response = send_file(BytesIO(content), mimetype="application/pdf", as_attachment=True,
                                  download_name=path.name, conditional=False)
             response.headers["X-RPT-Source-SHA256"] = digest
             if flexible:
                 response.headers["X-RPT-Output-SHA256"]=hashlib.sha256(content).hexdigest()
                 response.headers["X-RPT-Layout-Transform"]="dlp-flexible-time-v1"
-            response.headers["X-RPT-Personalization-Allowed"] = "1" if _has_paid_access(account) else "0"
+            response.headers["X-RPT-Personalization-Allowed"] = "1" if paid else "0"
             return response
         if subject not in SUBJECTS or year not in SUBJECTS[subject][1]:
             return jsonify({"error":"Pilihan RPT tidak sah"}),404
@@ -933,10 +1294,15 @@ def create_all_rpt_blueprint(*,root=ROOT):
             compact=compact_pdf.read_language(subject,year,content,root=root)
             if compact is not None:
                 content,digest=compact
+            from web.rpt_sk_approved_cover_20261208 import download_if_approved
+            paid=_has_paid_access(account)
+            response=download_if_approved(content,f"{subject}:{year}",digest,account,paid,integrated.name)
+            if response is not None:
+                return response
             response = send_file(BytesIO(content), mimetype="application/pdf", as_attachment=True,
                                  download_name=integrated.name, conditional=False)
             response.headers["X-RPT-Source-SHA256"] = digest
-            response.headers["X-RPT-Personalization-Allowed"] = "1" if _has_paid_access(account) else "0"
+            response.headers["X-RPT-Personalization-Allowed"] = "1" if paid else "0"
             return response
         staged=_staged_file(subject,year,root=root)
         path=staged or _legacy_file(subject,year,root=root)
@@ -977,6 +1343,12 @@ def create_all_rpt_blueprint(*,root=ROOT):
             compact=compact_pdf.read_rtl(subject,year,content,root=root)
         if compact is not None:
             content,digest=compact
+        if subject in ("pendidikan_islam","bahasa_arab"):
+            from web.rpt_sk_approved_cover_20261208 import download_if_approved
+            response=download_if_approved(content,f"{subject}:{year}",digest,account,paid_cover,
+                                          f"CIKGULAJU_RPT_{subject.upper()}_TAHUN_{year}_2027_DRAF.pdf")
+            if response is not None:
+                return response
         response=send_file(BytesIO(content),mimetype="application/pdf",as_attachment=True,
                            download_name=f"CIKGULAJU_RPT_{subject.upper()}_TAHUN_{year}_2027_DRAF.pdf",
                            conditional=False)

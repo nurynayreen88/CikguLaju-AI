@@ -1,4 +1,5 @@
-"""Single-table Word master for the seven source-checked ordinary Science RPH."""
+"""Three-section Word master for the seven source-checked ordinary Science RPH."""
+from copy import deepcopy
 from io import BytesIO
 import re
 from docx import Document
@@ -22,8 +23,11 @@ def _element(tag, **attrs):
     return e
 
 TITLE="RANCANGAN PENGAJARAN HARIAN"
-FIELDS=("topic","sk","sp","objective","criteria","induction","activities","assessment","closure","bbm","pak21","emk","remedial_enrichment","reflection")
-LABELS=("Bidang / Tajuk","Standard Kandungan","Standard Pembelajaran","Objektif","Kriteria Kejayaan","Set Induksi","Aktiviti Utama","Pentaksiran","Penutup","BBM","PAK21 / KBAT","EMK / Nilai","Pemulihan / Pengayaan","Refleksi")
+FIELDS=("topic","sk","sp","objective","criteria","emk","pak21","bbm","assessment",
+        "induction","activities","closure","remedial_enrichment","reflection")
+LABELS=("Bidang / Tajuk","Standard Kandungan","Standard Pembelajaran","Objektif","Kriteria Kejayaan",
+        "EMK / Nilai","PAK21 / KBAT","BBM","Pentaksiran / PBD","Set Induksi","Aktiviti Utama",
+        "Penutup","Pemulihan / Pengayaan","Refleksi")
 def activity_lines(v):
     return [(x,bool(re.fullmatch(r"Aktiviti\s+\d+\s*[:\-–—]\s*.+",x,re.I))) for x in v.splitlines()]
 def render_word(record, fields, profile):
@@ -53,16 +57,44 @@ def render_word(record, fields, profile):
             p.alignment=WD_ALIGN_PARAGRAPH.CENTER if center else WD_ALIGN_PARAGRAPH.LEFT
             r=p.add_run(line);r.bold=strong;r.font.name="Arial";r.font.size=Pt(size)
     put(t.cell(0,0).merge(t.cell(0,2)),TITLE,bold=True,fill=palette.title,size=14,center=True)
-    put(t.cell(1,0).merge(t.cell(1,1)),f"SAINS SK\nTAHUN {record['year']}\n{record['title']}",bold=False,fill=palette.header,size=10)
-    labels=zip(("Kelas", "Tarikh", "Hari", "Masa", "Bil. Murid"), ("class", "date", "day", "time", "students"))
-    class_cell = t.cell(1,2)
-    put(class_cell,"Maklumat Kelas\n"+"\n".join(
-        f"{label}\t: {profile.get(key) or chr(95) * 18}" for label, key in labels),
-        bold=True,fill=palette.header)
-    for p in class_cell.paragraphs[1:]:
-        p.paragraph_format.tab_stops.add_tab_stop(Cm(1.6))
-        p.runs[0].bold=False
+    def header(cell, title, rows, tab_cm):
+        put(cell, title, bold=True, fill=palette.header)
+        cell.vertical_alignment=WD_CELL_VERTICAL_ALIGNMENT.TOP
+        for label, value in rows:
+            p=cell.add_paragraph()
+            p.paragraph_format.tab_stops.add_tab_stop(Cm(tab_cm))
+            p.paragraph_format.tab_stops.add_tab_stop(Cm(tab_cm+0.32))
+            r=p.add_run(label+"\t:"+("\t"+str(value) if value else ""))
+            r.bold=False
+            r.font.name="Arial"
+            r.font.size=Pt(9)
+    header(t.cell(1,0).merge(t.cell(1,1)), "Maklumat Subjek",
+           (("Subjek", "Sains SK"), ("Tahun", record["year"]),
+            ("Tajuk", record["title"])), 1.5)
+    labels=zip(("Kelas", "Tarikh", "Hari", "Masa", "Bil. Murid"),
+               ("class", "date", "day", "time", "students"))
+    header(t.cell(1,2), "Maklumat Kelas",
+           ((label, profile.get(key)) for label,key in labels), 1.65)
     for i,(key,label) in enumerate(zip(FIELDS,LABELS),2):
         put(t.cell(i,0),label,bold=True,fill=palette.label)
         put(t.cell(i,1).merge(t.cell(i,2)),fields[key] if key!="reflection" else fields[key] or "\n\n",activity=key=="activities")
+    # Title remains separate, then the three established body boxes.
+    original=t._tbl
+    activities_start=2+FIELDS.index("induction")
+    followup_start=2+FIELDS.index("remedial_enrichment")
+    for group,(start,end) in enumerate(((0,1),(1,activities_start),
+            (activities_start,followup_start),(followup_start,len(t.rows)))):
+        if group:
+            p=doc.add_paragraph()
+            p.paragraph_format.space_before=p.paragraph_format.space_after=Pt(0)
+            p.paragraph_format.line_spacing=Pt(5)
+            original.addprevious(p._p)
+        box=deepcopy(original)
+        for index,row in enumerate(list(box.findall(qn("w:tr")))):
+            if not start<=index<end: box.remove(row)
+        original.addprevious(box)
+    original.getparent().remove(original)
+    from web.rph_black_type import apply as apply_house_type
+    apply_house_type(doc)
     out=BytesIO();doc.save(out);return out.getvalue()
+

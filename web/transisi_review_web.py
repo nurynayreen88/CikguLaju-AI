@@ -7,6 +7,8 @@ import json
 import os
 import re
 from secrets import token_urlsafe
+from time import perf_counter
+from jinja2.utils import htmlsafe_json_dumps
 from zipfile import ZipFile, BadZipFile
 
 from flask import Blueprint, Response, abort, make_response, redirect, render_template_string, request, send_file, url_for
@@ -15,6 +17,9 @@ FLAG = "CIKGULAJU_TRANSISI_REVIEW_ENABLED"
 LIVE_FLAG = "CIKGULAJU_TRANSISI_VARIASI_ENABLED"
 RELEASE = "variasi-20261207"
 RELEASE_MANIFEST = Path(__file__).resolve().parents[1] / "config" / "transisi_t1_variasi_release.json"
+PANEL_ASSET = Path(__file__).resolve().parents[1] / "web_v1_static_preview" / "transisi-panel.js"
+PANEL_PATH = "/menu/transisi-tahun-1"
+PANEL_LINK = '<a class="sidebar-tab" id="transisi-tahun-1-entry" data-web-view="transisi" href="/menu/transisi-tahun-1" data-page-title="Transisi Tahun 1" aria-controls="view-transisi"><span aria-hidden="true">🌱</span> Transisi Tahun 1</a>\n    ' 
 ROOT_ENV = "CIKGULAJU_TRANSISI_REVIEW_DIR"
 BASE = "/transisi-tahun-1"
 PHASES = ("Fasa Penyesuaian", "Fasa Kesediaan")
@@ -22,6 +27,7 @@ FILE = re.compile(r"pdp/[a-z0-9-]{1,80}/[a-z0-9-]{1,120}\.zip\Z")
 FULL = "Pakej_Modul_Transisi_dengan_RPH_dan_Templat_Guru.zip"
 BANK = "Bank_Templat_Guru_Transisi_Klik_dan_Cetak.pdf"
 NAV_ANCHOR = '<button type="button" class="sidebar-tab" data-web-view="rpt"'
+NAV_LINK_ANCHOR = '<a class="sidebar-tab" data-web-view="rpt"'
 NAV_LINK = '<a class="sidebar-tab" id="transisi-tahun-1-entry" href="/transisi-tahun-1" style="text-decoration:none"><span aria-hidden="true">🌱</span> Transisi Tahun 1</a>\n    '
 
 PDF = "application/pdf"
@@ -86,7 +92,7 @@ def _validate_rows(data):
     if not isinstance(data, list) or len(data) != 110:
         raise ValueError("Incomplete transition catalogue")
     result = {}
-    for x in data:
+    for pdp_no, x in enumerate(data, start=1):
         f, phase, theme, title = (x[k] for k in ("file", "phase", "theme", "title"))
         refs, codes = x["worksheets"], x["templates"]
         if (not isinstance(f,str) or not FILE.fullmatch(f) or f in result
@@ -99,6 +105,7 @@ def _validate_rows(data):
             or type(x["bytes"]) is not int or not 1000 <= x["bytes"] <= 32_000_000):
             raise ValueError("Invalid transition catalogue entry")
         result[f] = {k:x[k] for k in ("file","phase","theme","title","minutes","worksheets","templates","bytes")}
+        result[f]["pdp_no"] = pdp_no
     if len({(x["phase"],x["theme"]) for x in result.values()}) != 20:
         raise ValueError("Incomplete thematic index")
     return result
@@ -168,7 +175,7 @@ button{margin-top:12px}.msg{font-size:.94rem;color:#414f4c}.note{background:#eef
 <form method="get" id="pick">
 <label for="phase">Fasa</label><select name="fasa" id="phase">{% for p in phases %}<option{% if p==phase %} selected{% endif %}>{{p}}</option>{% endfor %}</select>
 <label for="theme">Tema</label><select name="tema" id="theme">{% for t in themes %}<option{% if t==theme %} selected{% endif %}>{{t}}</option>{% endfor %}</select>
-<label for="title">Tajuk PdP</label><select name="tajuk" id="title"><option value="">Pilih tajuk</option>{% for row in items %}<option value="{{row.file}}"{% if selected and row.file==selected.file %} selected{% endif %}>{{row.title}}</option>{% endfor %}</select>
+<label for="title">Tajuk PdP</label><select name="tajuk" id="title"><option value="">Pilih tajuk</option>{% for row in items %}<option value="{{row.file}}"{% if selected and row.file==selected.file %} selected{% endif %}>PdP {{ "%03d"|format(row.pdp_no) }} · {{row.title}}</option>{% endfor %}</select>
 <button type="submit">Lihat bahan</button>
 </form>
 {% if selected %}<div class="note"><p><strong>{{selected.title}}</strong> · {{selected.minutes}} minit{% if selected.minutes==60 %} (dua waktu){% endif %}</p>
@@ -202,6 +209,8 @@ def install(app, check_admin=None, check_paid=None):
     def live():
         return os.environ.get(LIVE_FLAG) == "1"
     bp = Blueprint("transisi_review", __name__)
+    from web import transisi_sk_133 as sk133
+    sk133.register(bp, paid, check)
     def authorised():
         if live():
             return paid()
@@ -231,9 +240,22 @@ def install(app, check_admin=None, check_paid=None):
     def headers(r):
         r.headers.update({"Cache-Control":"private, no-store","Vary":"Cookie","X-Content-Type-Options":"nosniff"})
         return r
+    @bp.get("/assets/transisi-panel.js")
+    def panel_asset():
+        return send_file(PANEL_ASSET, mimetype="application/javascript", conditional=True)
+
+    @bp.get("/assets/transisi-teacher-fields.js")
+    def teacher_fields_asset():
+        return send_file(PANEL_ASSET.with_name("transisi-teacher-fields.js"),
+                         mimetype="application/javascript", conditional=True)
+
     @bp.get(BASE)
     def menu():
+        if not request.args and live() and authorised() == 200 and sk133.published():
+            return redirect(PANEL_PATH)
+        started = perf_counter()
         root, rows = context()
+        checked = perf_counter()
         phase = request.args.get("fasa") or PHASES[0]
         if phase not in PHASES: abort(400)
         themes = list(dict.fromkeys(x["theme"] for x in rows.values() if x["phase"]==phase))
@@ -248,8 +270,12 @@ def install(app, check_admin=None, check_paid=None):
             theme=theme, items=items, selected=selected, live=live(),
             parts=_parts(selected) if selected else [],
             selected_ready=bool(selected and ready(root,selected["file"],selected["bytes"])),
-            full_ready=ready(root,FULL),bank_ready=ready(root,BANK))
+            full_ready=(root is not None and ready(root,FULL)),bank_ready=(root is not None and ready(root,BANK)))
         ans=Response(body,mimetype="text/html")
+        rendered = perf_counter()
+        ans.headers["Server-Timing"] = (
+            f"transisi_check;dur={(checked-started)*1000:.1f}, "
+            f"transisi_html;dur={(rendered-checked)*1000:.1f}")
         ans.headers["Content-Security-Policy"] = (
             f"default-src 'none'; style-src 'nonce-{nonce}'; script-src 'nonce-{nonce}';"
             " base-uri 'none'; frame-ancestors 'none'; form-action 'self'")
@@ -295,10 +321,14 @@ def install(app, check_admin=None, check_paid=None):
     @bp.get(BASE+"/muat-turun-semua")
     def full():
         root, _ = context()
+        if root is None:
+            abort(404)  # The legacy whole package includes the full pupil module.
         return serve(root,FULL)
     @bp.get(BASE+"/bank-templat")
     def bank():
         root, _ = context()
+        if root is None:
+            abort(404)
         return serve(root,BANK,mime="application/pdf")
     @bp.get(BASE+"/status")
     def release_status():
@@ -315,19 +345,69 @@ def install(app, check_admin=None, check_paid=None):
     @wraps(source)
     def preview_with_menu(*args, **kwargs):
         original = make_response(source(*args, **kwargs))
-        if request.method != "GET" or original.status_code != 200 or authorised() != 200:
+        if request.method != "GET" or original.status_code != 200:
             return original
+        access = authorised()
+        if access != 200:
+            if not live() or access not in (403, 503):
+                return original
+            # Show a locked menu on the signed-in workspace without sending catalogue data.
+            original.direct_passthrough = False
+            old = original.get_data(as_text=True)
+            anchor = next((a for a in (NAV_LINK_ANCHOR, NAV_ANCHOR) if old.count(a) == 1), None)
+            if anchor is not None and 'id="view-transisi"' in old:
+                state = "denied" if access == 403 else "unavailable"
+                link = PANEL_LINK.replace('data-web-view=', f'data-menu-access="{state}" data-web-view=', 1)
+                original.set_data(old.replace(anchor, link + anchor, 1))
+                original.headers.pop("ETag", None)
+                original.headers.pop("Last-Modified", None)
+                original.headers.update({"Vary": "Cookie", "Cache-Control": "private, no-store"})
+            return original
+        sk_preview = request.args.get("edisi") == "semakan" and check() == 200
+        sk_ready = live() and (sk_preview or sk133.published())
         try:
-            if live(): _release_manifest()
-            else: _catalog(_root())
+            if live():
+                rows, assets = _release_manifest()
+            else:
+                _catalog(_root())
         except (ValueError,OSError,KeyError,TypeError):
             return original
         original.direct_passthrough=False
         old=original.get_data(as_text=True)
-        if old.count(NAV_ANCHOR)==1:
-            original.set_data(old.replace(NAV_ANCHOR,NAV_LINK+NAV_ANCHOR,1))
+        anchor = next((candidate for candidate in (NAV_LINK_ANCHOR, NAV_ANCHOR)
+                       if old.count(candidate) == 1), None)
+        if anchor is not None:
+            if live() and '</body>' in old and 'id="view-transisi"' in old:
+                # Labels and opaque catalogue keys only; access and storage
+                # verification stay on the existing download endpoints.
+                panel_data = {
+                    "phases": PHASES, "menu": PANEL_PATH,
+                    "download": url_for("transisi_review.single"),
+                    "full": None,
+                    "bank": None,
+                    "rows": [{**{key: x[key] for key in (
+                        "file", "phase", "theme", "title", "minutes", "worksheets", "templates", "pdp_no")},
+                        "parts": _parts(x)} for x in rows.values()],
+                }
+                if sk_ready:
+                    panel_data = sk133.panel(preview=sk_preview)
+                payload = (
+                    '<script type="application/json" id="transisi-panel-data">'
+                    + str(htmlsafe_json_dumps(panel_data, separators=(",", ":")))
+                    + '</script><script src="/assets/transisi-teacher-fields.js?v=jana-bahan-20261213" defer></script>'
+                    + '<script src="/assets/transisi-panel.js?v=sk133-jana-bahan-20261213" defer></script>'
+                )
+                page = old.replace(anchor, PANEL_LINK + anchor, 1)
+                page = page.replace("</body>", payload + "</body>", 1)
+            else:
+                page = old.replace(anchor, NAV_LINK + anchor, 1)
+            original.set_data(page)
             original.headers.pop("ETag",None)
+            original.headers.pop("Last-Modified",None)
             original.headers["Vary"]="Cookie"
             original.headers["Cache-Control"]="private, no-store"
         return original
     app.view_functions["preview"] = preview_with_menu
+
+
+

@@ -22,6 +22,7 @@ HOST = "soxakntcanbycjoygrcx.supabase.co"
 SOURCE_SHA = "07003ed9b0037359ff30a8956ba328d3d5eb76ad44417bf1be5be18d74fe50cf"
 ORIGIN = "https://cikgulaju-web.onrender.com"
 FEATURE_FLAG = "CIKGULAJU_KP2027_MATH_CANARY_ENABLED"
+ORDER_FLAG = "CIKGULAJU_RPH_ORDER_KP2027_MATH_SK"
 FIVE_P_FLAG = "CIKGULAJU_KP2027_MATH_5P_ENABLED"
 FORMATS = {"word": ("docx", "application/vnd.openxmlformats-officedocument.wordprocessingml.document"),
            "pdf": ("pdf", "application/pdf")}
@@ -343,6 +344,12 @@ def create_blueprint():
             if variant == "5p":
                 from web import kp2027_math_5p
                 document = kp2027_math_5p.render(group, lesson, fmt, fields)
+            elif os.environ.get(ORDER_FLAG) == "1":
+                from web.kp2027_math_house_order import render
+                # Keep the original approved DOCX/PDF verification above; for the PDF
+                # also verify its Word counterpart against the same approved source.
+                word = document if fmt == "word" else fetch_private_document(config, group, lesson, "word")
+                document = render(word, fmt, fields)
             else:
                 document = personalize_approved_rph(document, fmt, fields)
         except TeacherFieldError as exc:

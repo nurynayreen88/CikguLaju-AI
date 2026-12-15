@@ -37,10 +37,13 @@ class TransitionDelivery(unittest.TestCase):
         self.reader.side_effect = lambda path, limit: self.contents[path.split(module.BUCKET + "/", 1)[1]]
         self.addCleanup(storage.stop)
 
-    def test_six_downloads(self):
+    def test_teacher_downloads_keep_full_pupil_module_private(self):
         self.assertTrue(self.client.get(module.PREFIX).json["available"])
         for item in module.ITEMS:
             result = self.client.get(module.PREFIX + "/" + "/".join(item["key"].split("/")[-2:]))
+            if "/latihan/" in item["key"]:
+                self.assertEqual(result.status_code, 404)
+                continue
             self.assertEqual(result.status_code, 200)
             self.assertEqual(sha256(result.data).hexdigest(), item["sha256"])
             self.assertIn(item["member"], result.headers["Content-Disposition"])
@@ -51,7 +54,8 @@ class TransitionDelivery(unittest.TestCase):
         self.assertEqual(self.client.get(module.PREFIX + "/latihan/pdf").status_code, 404)
         self.catalog.pop("visibility")
         self.reader.side_effect = lambda *args, **kwargs: b"wrong"
-        self.assertEqual(self.client.get(module.PREFIX + "/latihan/pdf").status_code, 503)
+        self.assertEqual(self.client.get(module.PREFIX + "/latihan/pdf").status_code, 404)
+        self.assertEqual(self.client.get(module.PREFIX + "/rph/pdf").status_code, 503)
 
     def test_access(self):
         for account,code in [({},403),(None,401)]:

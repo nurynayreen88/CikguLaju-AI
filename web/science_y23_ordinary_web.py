@@ -145,12 +145,26 @@ def document(record, fmt, teacher):
         profile["date"] = day.strftime("%d/%m/%Y")
         profile["day"] = DAYS[day.weekday()]
     content = fields(record)
-    content["reflection"] = profile.get("reflection", "")
+    custom = (profile.get("reflection") or "").strip()
+    criteria = " ".join(content["criteria"].split())
+    if not criteria:
+        raise ValueError("Missing Science success criterion")
+    remedial = next((line.partition(":")[2].strip()
+                    for line in content["remedial_enrichment"].splitlines()
+                    if line.partition(":")[0].strip().casefold() == "pemulihan"), "")
+    content["reflection"] = custom or (
+        criteria + "\nBilangan murid menguasai: \n"
+        "Bilangan murid belum menguasai: \nTindakan susulan: "
+        + (remedial or "Bimbing mengikut aktiviti pemulihan.")
+    )
     content["bbm"] += "\nBuku Teks m/s " + record["book"]
     raw = render_word(record, content, profile)
+    from web.rph_subject_palette import recolor_rph
+    raw = recolor_rph(raw, "SCIENCE", ("E4F1E5",))
     if fmt == "word":
         return BytesIO(raw)
     if fmt == "pdf":
         from web.rpt_word_master_remote import convert
         return BytesIO(convert(raw, 1, timeout=90))
     raise ValueError("Invalid Science document format")
+

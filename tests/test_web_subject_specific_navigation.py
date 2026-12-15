@@ -40,7 +40,7 @@ class SubjectNavigationQA(unittest.TestCase):
         self.assertLess(html.index('id="theme"'), html.index('id="unit"'))
         self.assertLess(html.index('id="unit"'), html.index('id="topic"'))
         self.assertLess(html.index('id="topic"'), html.index('id="lesson"'))
-        for term in ("bm-themes", "bm-units", "bm-topics", "bm-pdp",
+        for term in ("bm-themes", "bm-units", "bm-unit-pdp", "loadBmUnitPdps",
                      "setSubjectNavigationLabels", "subjectNavLabel",
                      "sourceUnitLabel", "numberedPdpLabel",
                      "displayBookReference", "lesson-source-pages"):

@@ -106,8 +106,15 @@ def render_pair(number, fields, *, converter_timeout=22):
     row = inventory()[number]
     teacher = parse_teacher_fields(fields)
     target = BytesIO()
-    render(row, target, teacher)
+    house_order = os.getenv("CIKGULAJU_RPH_ORDER_KP2027_BA", "0") == "1"
+    render(row, target, teacher, house_order=house_order)
     word = target.getvalue()
+    if os.getenv("CIKGULAJU_RPH_BLACK_TYPE_KP2027_BA", "1") == "1":
+        from web.rph_black_type import normalize_word_master
+        word = normalize_word_master(word)
+    if house_order and os.getenv("CIKGULAJU_RPH_LINE_SPACING_KP2027_BA") == "1":
+        from web.rph_table_spacing import apply_rph_line_spacing
+        word = apply_rph_line_spacing(word, line_spacing=1.4)
     pdf = rpt_word_master_remote.convert(word,1,timeout=converter_timeout)
     with fitz.open(stream=pdf,filetype="pdf") as d:
         page=d[0]
@@ -226,3 +233,4 @@ def create_blueprint():
         if trial_remaining is not None:resp.headers["X-RPH-Trial-Remaining"]=str(trial_remaining)
         return resp
     return bp
+

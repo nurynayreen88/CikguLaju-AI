@@ -1,0 +1,677 @@
+[
+  {
+    "value": "7",
+    "label": "Unit 7: Bahan Kitar Semula",
+    "lessons": [
+      {
+        "value": "032",
+        "label": "PdP 32 · Cerita kotak guna semula",
+        "textbook_ref": "Buku Teks hlm. 36",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "033",
+        "label": "PdP 33 · Label objek dua KV",
+        "textbook_ref": "Buku Teks hlm. 37",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "034",
+        "label": "PdP 34 · Surih nama bahan",
+        "textbook_ref": "Buku Teks hlm. 38",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "035",
+        "label": "PdP 35 · Salin label kitar semula",
+        "textbook_ref": "Buku Teks hlm. 39",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "036",
+        "label": "PdP 36 · Hobi menghasilkan kraf",
+        "textbook_ref": "Buku Teks hlm. 40",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "8",
+    "label": "Unit 8: Jom Kreatif",
+    "lessons": [
+      {
+        "value": "037",
+        "label": "PdP 37 · Robot rekaan",
+        "textbook_ref": "Buku Teks hlm. 41",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "038",
+        "label": "PdP 38 · Cerita pertandingan reka cipta",
+        "textbook_ref": "Buku Teks hlm. 42",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "039",
+        "label": "PdP 39 · Kenal bahagian suku kata",
+        "textbook_ref": "Buku Teks hlm. 43",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "040",
+        "label": "PdP 40 · Tulis perkataan bergambar",
+        "textbook_ref": "Buku Teks hlm. 44",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "041",
+        "label": "PdP 41 · Tulis dua KV daripada objek",
+        "textbook_ref": "Buku Teks hlm. 45",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "042",
+        "label": "PdP 42 · Pekerjaan pembuat makanan",
+        "textbook_ref": "Buku Teks hlm. 46",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "9",
+    "label": "Unit 9: Cara yang Betul",
+    "lessons": [
+      {
+        "value": "043",
+        "label": "PdP 43 · Respons cerita kebersihan",
+        "textbook_ref": "Buku Teks hlm. 47",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "044",
+        "label": "PdP 44 · Urutan cerita kompos",
+        "textbook_ref": "Buku Teks hlm. 48",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "045",
+        "label": "PdP 45 · Bacaan aktiviti keluarga",
+        "textbook_ref": "Buku Teks hlm. 49",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "046",
+        "label": "PdP 46 · Teka silang kata mudah",
+        "textbook_ref": "Buku Teks hlm. 50",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "10",
+    "label": "Unit 10: Gotong-royong",
+    "lessons": [
+      {
+        "value": "047",
+        "label": "PdP 47 · Arahan selepas gotong-royong",
+        "textbook_ref": "Buku Teks hlm. 52",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "048",
+        "label": "PdP 48 · Respons tentang kerjasama",
+        "textbook_ref": "Buku Teks hlm. 53",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "049",
+        "label": "PdP 49 · Cerita kerja berpasukan",
+        "textbook_ref": "Buku Teks hlm. 54",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "050",
+        "label": "PdP 50 · Surih ayat tindakan",
+        "textbook_ref": "Buku Teks hlm. 55",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "051",
+        "label": "PdP 51 · Salin ayat rutin",
+        "textbook_ref": "Buku Teks hlm. 56",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "11",
+    "label": "Unit 11: Sayangi Haiwan",
+    "lessons": [
+      {
+        "value": "052",
+        "label": "PdP 52 · Arahan menjaga haiwan",
+        "textbook_ref": "Buku Teks hlm. 57",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "053",
+        "label": "PdP 53 · Arahan rakan memberi makanan",
+        "textbook_ref": "Buku Teks hlm. 58",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "054",
+        "label": "PdP 54 · Bacaan cerita haiwan peliharaan",
+        "textbook_ref": "Buku Teks hlm. 59",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "055",
+        "label": "PdP 55 · Bacaan ayat dengan dan",
+        "textbook_ref": "Buku Teks hlm. 60",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "056",
+        "label": "PdP 56 · Surih ayat tentang kuda",
+        "textbook_ref": "Buku Teks hlm. 61",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "057",
+        "label": "PdP 57 · Salin ayat haiwan",
+        "textbook_ref": "Buku Teks hlm. 62",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "12",
+    "label": "Unit 12: Bercuti Bersama-sama Keluarga",
+    "lessons": [
+      {
+        "value": "058",
+        "label": "PdP 58 · Cerita surat percutian",
+        "textbook_ref": "Buku Teks hlm. 63",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "059",
+        "label": "PdP 59 · Bacaan ayat percutian",
+        "textbook_ref": "Buku Teks hlm. 64",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "060",
+        "label": "PdP 60 · Lengkapkan ayat keluarga",
+        "textbook_ref": "Buku Teks hlm. 65",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "061",
+        "label": "PdP 61 · Nama keluarga watak",
+        "textbook_ref": "Buku Teks hlm. 66",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "062",
+        "label": "PdP 62 · Pekerjaan keluarga watak",
+        "textbook_ref": "Buku Teks hlm. 67",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "063",
+        "label": "PdP 63 · Pengukuhan bina ayat",
+        "textbook_ref": "Buku Teks hlm. 68",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "13",
+    "label": "Unit 13: Dunia Siber",
+    "lessons": [
+      {
+        "value": "064",
+        "label": "PdP 64 · Respons peraturan makmal",
+        "textbook_ref": "Buku Teks hlm. 70",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "065",
+        "label": "PdP 65 · Baca ayat tentang meja",
+        "textbook_ref": "Buku Teks hlm. 71",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "066",
+        "label": "PdP 66 · Tulis perkataan tiga KV",
+        "textbook_ref": "Buku Teks hlm. 72",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "067",
+        "label": "PdP 67 · Salin frasa pelbagai objek",
+        "textbook_ref": "Buku Teks hlm. 73",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "068",
+        "label": "PdP 68 · Aktiviti keluarga menggunakan media",
+        "textbook_ref": "Buku Teks hlm. 74",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "14",
+    "label": "Unit 14: Komputer",
+    "lessons": [
+      {
+        "value": "069",
+        "label": "PdP 69 · Respons cerita kedai komputer",
+        "textbook_ref": "Buku Teks hlm. 75",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "070",
+        "label": "PdP 70 · Ayat tunggal objek harian",
+        "textbook_ref": "Buku Teks hlm. 76",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "071",
+        "label": "PdP 71 · Ayat dengan kata hubung",
+        "textbook_ref": "Buku Teks hlm. 77",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "072",
+        "label": "PdP 72 · Salin ayat daripada kad",
+        "textbook_ref": "Buku Teks hlm. 78",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "073",
+        "label": "PdP 73 · Label peralatan komputer",
+        "textbook_ref": "Buku Teks hlm. 79",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "074",
+        "label": "PdP 74 · Pekerjaan juruteknik dan watak lain",
+        "textbook_ref": "Buku Teks hlm. 80",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "15",
+    "label": "Unit 15: Teknologi Maya",
+    "lessons": [
+      {
+        "value": "075",
+        "label": "PdP 75 · Cerita bermain layang-layang",
+        "textbook_ref": "Buku Teks hlm. 81",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "076",
+        "label": "PdP 76 · Baca ayat rutin keluarga",
+        "textbook_ref": "Buku Teks hlm. 82",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "077",
+        "label": "PdP 77 · Tulis frasa pesanan",
+        "textbook_ref": "Buku Teks hlm. 83",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "078",
+        "label": "PdP 78 · Pengukuhan teka peralatan",
+        "textbook_ref": "Buku Teks hlm. 84",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "16",
+    "label": "Unit 16: Bijak Berbelanja",
+    "lessons": [
+      {
+        "value": "079",
+        "label": "PdP 79 · Cerita penggunaan wang",
+        "textbook_ref": "Buku Teks hlm. 86",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "080",
+        "label": "PdP 80 · Baca ayat membeli makanan",
+        "textbook_ref": "Buku Teks hlm. 87",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "081",
+        "label": "PdP 81 · Surih ayat senarai beli",
+        "textbook_ref": "Buku Teks hlm. 88",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "082",
+        "label": "PdP 82 · Salin ayat simpanan",
+        "textbook_ref": "Buku Teks hlm. 89",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "083",
+        "label": "PdP 83 · Lengkapkan ayat hadiah",
+        "textbook_ref": "Buku Teks hlm. 90",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "17",
+    "label": "Unit 17: Jom Menabung",
+    "lessons": [
+      {
+        "value": "084",
+        "label": "PdP 84 · Respons tentang peraturan bank",
+        "textbook_ref": "Buku Teks hlm. 91",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "085",
+        "label": "PdP 85 · Baca ayat resipi",
+        "textbook_ref": "Buku Teks hlm. 92–93",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "086",
+        "label": "PdP 86 · Tulis ayat medan selera",
+        "textbook_ref": "Buku Teks hlm. 94",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "087",
+        "label": "PdP 87 · Salin frasa petani",
+        "textbook_ref": "Buku Teks hlm. 95",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "088",
+        "label": "PdP 88 · Pekerjaan juruwang",
+        "textbook_ref": "Buku Teks hlm. 96",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "18",
+    "label": "Unit 18: Hari Keusahawanan",
+    "lessons": [
+      {
+        "value": "089",
+        "label": "PdP 89 · Respons cerita jualan sekolah",
+        "textbook_ref": "Buku Teks hlm. 97",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "090",
+        "label": "PdP 90 · Cerita tabung buatan sendiri",
+        "textbook_ref": "Buku Teks hlm. 98",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "091",
+        "label": "PdP 91 · Baca perkataan tiga KV",
+        "textbook_ref": "Buku Teks hlm. 99",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "092",
+        "label": "PdP 92 · Salin ayat pada penanda buku",
+        "textbook_ref": "Buku Teks hlm. 100",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "093",
+        "label": "PdP 93 · Aktiviti keluarga di hari jualan",
+        "textbook_ref": "Buku Teks hlm. 101",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "094",
+        "label": "PdP 94 · Pengukuhan bacaan frasa",
+        "textbook_ref": "Buku Teks hlm. 102",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "095",
+        "label": "PdP 95 · Pengukuhan awal akhir dan tulisan",
+        "textbook_ref": "Buku Teks hlm. 103",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "096",
+        "label": "PdP 96 · Pengukuhan bina frasa",
+        "textbook_ref": "Buku Teks hlm. 104",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "097",
+        "label": "PdP 97 · Pengukuhan bina kata bergambar",
+        "textbook_ref": "Buku Teks hlm. 105",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "098",
+        "label": "PdP 98 · Pengukuhan bacaan ayat dua dan tiga KV",
+        "textbook_ref": "Buku Teks hlm. 106",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]

@@ -833,10 +833,11 @@
      row.button.addEventListener("click",()=>{void saveErphSlots([c],row.button,c.downloadStatus,epoch);});
      c.resultList.append(row.li);found++;
     }
-    for(const format of ["pdf","word"]){
+    for(const format of ["word","pdf"]){
      if(!formats.includes(format))continue;
      const label=(format==="pdf"?"RPH PDF":"RPH Word")+(pair?" · Lesson "+pair:"");
      const row=actionRow(label,data.download_allowed===false?"Akses diperlukan":"Download");
+     if(format==="pdf")row.button.classList.add("material-download-action--rph-pdf");
      if(data.download_allowed===false){row.button.disabled=true;}
      else row.button.addEventListener("click",()=>{void downloadRph(c,format,key,row.button);});
      c.resultList.append(row.li);found++;

@@ -1,0 +1,131 @@
+[
+  {
+    "value": "5",
+    "label": "Unit 5: Karnival Keusahawanan",
+    "lessons": [
+      {
+        "value": "022",
+        "label": "PdP 22 · Sampaikan arahan persiapan karnival",
+        "textbook_ref": "Buku Teks hlm. 23",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "023",
+        "label": "PdP 23 · Baca suku kata tertutup di gerai permainan",
+        "textbook_ref": "Buku Teks hlm. 24",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "024",
+        "label": "PdP 24 · Batang perkataan daripada dua bahan karnival",
+        "textbook_ref": "Buku Teks hlm. 25",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "025",
+        "label": "PdP 25 · Baca nama kuih dua suku kata tertutup",
+        "textbook_ref": "Buku Teks hlm. 26",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "026",
+        "label": "PdP 26 · Tulis suku kata pada label jualan amal",
+        "textbook_ref": "Buku Teks hlm. 27",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "027",
+        "label": "PdP 27 · Tanya dan jawab tentang hobi",
+        "textbook_ref": "Buku Teks hlm. 28",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "6",
+    "label": "Unit 6: Sepakat Membawa Berkat",
+    "lessons": [
+      {
+        "value": "028",
+        "label": "PdP 28 · Respons arahan semasa gotong-royong",
+        "textbook_ref": "Buku Teks hlm. 29",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "029",
+        "label": "PdP 29 · Ceritakan semula kerja berpasukan",
+        "textbook_ref": "Buku Teks hlm. 30",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "030",
+        "label": "PdP 30 · Batang perkataan daripada jemputan dan notis",
+        "textbook_ref": "Buku Teks hlm. 31",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "031",
+        "label": "PdP 31 · Salin label kit khidmat masyarakat",
+        "textbook_ref": "Buku Teks hlm. 32",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "032",
+        "label": "PdP 32 · Tulis suku kata akhir melalui permainan kad",
+        "textbook_ref": "Buku Teks hlm. 33",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "033",
+        "label": "PdP 33 · Lengkapkan label kerjasama tanpa model",
+        "textbook_ref": "Buku Teks hlm. 33",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "034",
+        "label": "PdP 34 · Semak suku kata dalam Tema Kemasyarakatan",
+        "textbook_ref": "Buku Teks hlm. 34",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]

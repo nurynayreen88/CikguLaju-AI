@@ -84,3 +84,28 @@ class EnglishPilot(unittest.TestCase):
             with patch.dict(os.environ,{en.EXTRA_FLAGS[(147,151)]:"1"}):
                 self.assertTrue(en.released(151))
                 self.assertFalse(en.released(146))
+
+
+class EnglishDKHeaderReflectionTests(unittest.TestCase):
+    def test_header_and_reflection_without_touching_manual(self):
+        from io import BytesIO
+        from docx import Document
+        from tools.build_kp2027_english_y1_rph_candidates import render_word
+        from web.kp2027_english_y1_rph_web import inventory
+        for n in (1, 76, 151):
+            row = inventory()[n]
+            auto, manual = BytesIO(), BytesIO()
+            render_word(row, auto)
+            render_word(row, manual, {"Date": "04/01/2027", "Class":"1 Bestari", "Reflection":"Retain the teacher note."})
+            dk, filled = Document(auto), Document(manual)
+            left, right = dk.tables[0].rows[0].cells[0], dk.tables[0].rows[0].cells[-1]
+            self.assertEqual(right.paragraphs[0].text, "Class Information")
+            self.assertTrue(all(p.text.endswith("\t:") for p in right.paragraphs[1:]))
+            self.assertEqual({p.paragraph_format.tab_stops[0].position.pt for p in left.paragraphs}, {65})
+            self.assertEqual({p.paragraph_format.tab_stops[0].position.pt for p in right.paragraphs[1:]}, {84})
+            self.assertIn("Day\t: Monday", filled.tables[0].rows[0].cells[-1].text)
+            self.assertEqual(filled.tables[-1].rows[-1].cells[-1].text, "Retain the teacher note.")
+            reflection = dk.tables[-1].rows[-1].cells[-1].text.splitlines()
+            self.assertEqual(reflection[0], " ".join(row["success_criteria"].split()))
+            self.assertTrue(reflection[1].startswith("Pupils who met the criteria:"))
+            self.assertTrue(reflection[2].startswith("Pupils who need more practice:"))

@@ -198,18 +198,17 @@ paySubmit.addEventListener("click",async()=>{
       payMessage.textContent="Akses Rakan Pembangun sudah aktif. Tidak perlu bayar lagi.";
     }else{
       payMessage.textContent=error.message+
-        " Jika masih gagal, tekan Chat Admin di atas untuk bantuan. Jangan buat bayaran sekali lagi.";
+        " Jika masih gagal, tekan Chat Admin dalam menu untuk bantuan. Jangan buat bayaran sekali lagi.";
     }
   }finally{payBusy=false;paymentReady();}
 });
 payHelpChat.addEventListener("click",()=>{
-  const chat=document.getElementById("web-chat-top");
+  const chat=document.getElementById("web-chat-entry");
   if(!chat){
     payMessage.textContent="Chat Admin tidak tersedia. Muat semula Web untuk mendapatkan versi terkini.";
     return;
   }
-  chat.open=true;
-  chat.scrollIntoView({behavior:"smooth",block:"start"});
+  chat.click();
   const input=document.getElementById("web-chat-input");
   if(input&&!input.value.trim()){
     input.value="Saya mengalami masalah memuat naik resit bayaran di Web CikguLaju. Mohon bantuan admin.";

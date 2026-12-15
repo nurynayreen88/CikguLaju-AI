@@ -1,11 +1,14 @@
 """Independent default-off textbook Alam dan Manusia SJKC adapter, loaded only on use."""
 from functools import lru_cache
 from io import BytesIO
+import os
 from web.kp2027_pilot_teacher_fields import parse_teacher_fields
 from web import rpt_word_master_remote
 
 FLAG="CIKGULAJU_KP2027_ALAM_SJKC_Y1_ENABLED"
 RPT_FLAG="CIKGULAJU_KP2027_ALAM_SJKC_Y1_RPT_ENABLED"
+ORDER_FLAG="CIKGULAJU_RPH_ORDER_KP2027_ALAM_SJKC"
+BM_LAYOUT_FLAG="CIKGULAJU_RPH_BM_LAYOUT_KP2027_ALAM_SJKC"
 CODE="alam_sjkc"
 LABEL="Alam dan Manusia SJKC"
 FILENAME="CIKGULAJU_KP2027_ALAM_SJKC_T1_RPT"
@@ -27,7 +30,7 @@ def public_items(rows):
     return [{"no":n,"unit":"Tema "+r["standards"][0]["code"].split(".")[0]+": "+r["theme"],"tajuk":r["title"],
              "sp":r["standards"][0]["code"]} for n,r in sorted(rows.items())]
 
-def render_pair(number,fields,converter=None):
+def _render_word(number,fields):
     if type(number) is not int or number not in APPROVED:
         raise ValueError("Invalid lesson")
     b=word_builder()
@@ -39,12 +42,31 @@ def render_pair(number,fields,converter=None):
     out=BytesIO()
     b.rph_word(row,out,teacher)
     word=out.getvalue()
+    bm_layout=os.getenv(BM_LAYOUT_FLAG)=="1"
+    if bm_layout:
+        from web.kp2027_alam_sjkc_bm_layout import word_master
+        word=word_master(word,row,parsed)
+    elif os.getenv(ORDER_FLAG)=="1":
+        from web.kp2027_alam_sjkc_house_order import group_word_master
+        word=group_word_master(word)
+    return word, row, teacher, bm_layout
+
+def render_word(number,fields):
+    return _render_word(number,fields)[0]
+
+def render_pair(number,fields,converter=None):
+    word,row,teacher,bm_layout=_render_word(number,fields)
+    b=word_builder()
     pdf=(converter or rpt_word_master_remote.convert)(word,1,timeout=28)
-    b.check_pdf(pdf,[row])
+    if bm_layout:
+        b.check_pdf(pdf,[row],bm_layout=True)
+    else:
+        b.check_pdf(pdf,[row])
     import fitz
     with fitz.open(stream=pdf,filetype="pdf") as d:
         text=b.norm(d[0].get_text())
-        if not teacher.get("Refleksi") and b.norm(b.default_reflection(row)) not in text:
+        auto=("Bilangan murid belum menguasai: ______" if bm_layout else b.default_reflection(row))
+        if not teacher.get("Refleksi") and b.norm(auto) not in text:
             raise ValueError("Criterion-specific reflection missing")
         for key,val in teacher.items():
             if val and b.norm(val) not in text:

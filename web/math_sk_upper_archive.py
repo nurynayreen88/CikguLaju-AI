@@ -7,8 +7,6 @@ from urllib.request import Request, urlopen
 from zipfile import ZipFile
 import re
 
-from web_v1_telegram_auth_routes import _config
-from web.pi_696_private_bundle import _settings
 from web.rph_teacher_reflection import clean_reflection
 
 MASTERS = {
@@ -22,6 +20,8 @@ LABELS = ("Kelas", "Tarikh", "Hari", "Masa", "Bilangan Murid")
 
 @lru_cache(maxsize=3)
 def archive_bytes(year):
+    from web_v1_telegram_auth_routes import _config
+    from web.pi_696_private_bundle import _settings
     size, digest = MASTERS[year]
     base, key = _settings(_config())
     headers = {"apikey": key}
@@ -39,6 +39,19 @@ def render(year, lesson, fmt, teacher):
     match = re.fullmatch(rf"SK27-MATH-Y{year}-L(\d{{3}})", lesson)
     if year not in MASTERS or fmt not in ("word", "pdf") or not match or not 1 <= int(match[1]) <= 117:
         raise ValueError("Invalid Mathematics lesson")
+    if year in (4, 5, 6) and fmt == "pdf":
+        # Preserve the original paired PDF path if the dedicated converter is
+        # temporarily unavailable. Never rebuild from another lesson/source.
+        try:
+            from web.rpt_word_master_remote import convert
+            word = render(year, lesson, "word", teacher)
+            pdf = convert(word.getvalue(), 1)
+            if not isinstance(pdf, bytes) or not pdf.startswith(b"%PDF-"):
+                raise ValueError("Invalid converted Mathematics PDF")
+            return BytesIO(pdf)
+        except Exception:
+            import logging
+            logging.getLogger(__name__).warning("Reviewed Mathematics senior primary PDF converter unavailable; retain approved PDF")
     folder, ext = ("PDF", "pdf") if fmt == "pdf" else ("Word", "docx")
     with ZipFile(BytesIO(archive_bytes(year))) as archive:
         raw = archive.read(f"{folder}/{lesson}.{ext}")
@@ -51,7 +64,7 @@ def render(year, lesson, fmt, teacher):
             pass
     values = tuple(str(v or "") for v in (teacher["class"], when, day, teacher["time"], teacher["students"]))
     reflection = clean_reflection(teacher.get("reflection") or "")
-    if not any(values) and not reflection:
+    if not any(values) and not reflection and not (year in (4, 5, 6) and fmt == "word"):
         return BytesIO(raw)
     if fmt == "word":
         from docx import Document
@@ -67,6 +80,9 @@ def render(year, lesson, fmt, teacher):
                 raise ValueError("Unexpected reflection panel")
             paragraph = row.cells[-1].paragraphs[0]
             paragraph.runs[0].text = reflection
+        if year in (4, 5, 6):
+            from web.math_sk_house_header import align_reviewed_math_header
+            align_reviewed_math_header(doc, year)
         stream = BytesIO()
         doc.save(stream)
         stream.seek(0)

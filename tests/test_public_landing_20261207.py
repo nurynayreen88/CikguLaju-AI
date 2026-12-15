@@ -3,6 +3,7 @@ from unittest import TestCase
 from unittest.mock import patch
 from flask import Flask
 from web_v1_email_auth_ui import install
+from web.public_material_samples import bp as samples_bp
 
 ROOT = Path(__file__).resolve().parents[1]
 HTML = (ROOT / "web_v1_static_preview/index.html").read_text(encoding="utf-8")
@@ -39,3 +40,26 @@ class LandingTests(TestCase):
         self.assertNotIn("RPH dan RPT 2027 lebih mudah diurus", displayed)
         self.assertIn("Cache-Control", response.headers)
         self.assertIn("no-store", response.headers["Cache-Control"])
+
+    def test_only_watermarked_preview_images_are_public(self):
+        import re
+
+        public = HTML.split('<main class="panel landing-page">', 1)[1].split("</main>", 1)[0]
+        transisi = HTML.split('<details class="transisi-samples">', 1)[1].split("</details>", 1)[0]
+        paths = re.findall(r'<img src="(/assets/contoh-bahan/[^"]+)"', public)
+        self.assertEqual(len(set(paths)), 3)
+        self.assertEqual(set(re.findall(r'<img src="(/assets/contoh-bahan/[^"]+)"', transisi)),
+                         {p for p in paths if "/transisi-" in p})
+        app = Flask(__name__)
+        app.register_blueprint(samples_bp)
+        with app.test_client() as client:
+            for path in paths:
+                with client.get(path) as response:
+                    self.assertEqual(response.status_code, 200)
+                    self.assertEqual(response.mimetype, "image/webp")
+                    self.assertEqual(response.headers["X-Content-Type-Options"], "nosniff")
+                    self.assertEqual(response.data[:4], b"RIFF")
+                    self.assertEqual(response.data[8:12], b"WEBP")
+                    self.assertLess(len(response.data), 100_000)
+            for filename in ("rahsia.webp", "transisi-corak-mei.pdf", "transisi-corak-mei.docx", "transisi-corak-mei.zip"):
+                self.assertEqual(client.get(f"/assets/contoh-bahan/{filename}").status_code, 404)

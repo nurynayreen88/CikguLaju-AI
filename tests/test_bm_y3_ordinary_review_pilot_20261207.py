@@ -57,7 +57,7 @@ class TestPilot(unittest.TestCase):
                 self.assertEqual(d.sections[0].footer.paragraphs[0].text,"")
 
     def test_shared_year2_layout_signature(self):
-        with patch.dict(os.environ,{y3.FLAG:"1"}):
+        with patch.dict(os.environ,{y3.FLAG:"1","CIKGULAJU_RPH_BLACK_TYPE_ENABLED":"0"}):
             for n in y3.APPROVED:
                 doc=Document(io.BytesIO(y3.word(n,{"day":"Isnin"})))
                 self.assertEqual([len(t.rows) for t in doc.tables],[1,8,3,2])
@@ -75,6 +75,22 @@ class TestPilot(unittest.TestCase):
                 activity=[p for p in doc.tables[2].cell(1,1).paragraphs if p.text.startswith("Aktiviti ")]
                 self.assertEqual(len(activity),3)
                 self.assertTrue(all(p.runs[0].bold for p in activity))
+
+    def test_reviewed_release_class_and_reflection(self):
+        with patch.dict(os.environ,{y3.FLAG:"1","CIKGULAJU_RPH_BLACK_TYPE_ENABLED":"1"}):
+            for n,r in y3.APPROVED.items():
+                d=Document(io.BytesIO(y3.word(n,{})))
+                left,right=d.tables[0].rows[0].cells
+                self.assertEqual(left.paragraphs[0].text,"Maklumat Subjek")
+                self.assertEqual(right.paragraphs[0].text,"Maklumat Kelas")
+                self.assertEqual([p.text for p in right.paragraphs[1:]],
+                    [label+"\t:" for label in ("Kelas","Tarikh","Hari","Masa","Bil. Murid")])
+                self.assertEqual(len({p.paragraph_format.tab_stops[0].position
+                                      for p in right.paragraphs[1:]}),1)
+                self.assertEqual(d.tables[3].cell(1,1).text.splitlines(),
+                    [d.tables[1].cell(3,1).text,"Bilangan murid menguasai:",
+                     "Bilangan murid belum menguasai:","Susulan: "+r["rem"]])
+                self.assertEqual(d.paragraphs[0].runs[0].font.size.pt,13)
 
     def test_all_reviewed_items_resolve_and_keep_native_pdp(self):
         class Empty(Native):
@@ -126,3 +142,4 @@ class TestPilot(unittest.TestCase):
             self.assertEqual(rec["activitybook_ref"],ba)
 
 if __name__=="__main__":unittest.main()
+

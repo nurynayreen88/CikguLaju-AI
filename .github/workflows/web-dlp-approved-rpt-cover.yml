@@ -1,0 +1,24 @@
+name: Web DLP approved RPT cover QA
+on:
+  pull_request:
+    paths:
+      - 'web/rpt_dlp_approved_cover_20261208.py'
+      - 'web/rpt_2027_all_http.py'
+      - 'web/rpt_native_word_cover.py'
+      - 'tests/test_dlp_approved_rpt_cover_20261208.py'
+      - 'rpt_2027/dlp_covers/**'
+      - '.github/workflows/web-dlp-approved-rpt-cover.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dlp-cover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Flask requests python-docx reportlab PyMuPDF Pillow pypdf
+      - run: python -m unittest tests.test_dlp_approved_rpt_cover_20261208 tests.test_rpt_dpk_cover_20261208 tests.test_rpt_ppki_approved_cover_20261208 -v

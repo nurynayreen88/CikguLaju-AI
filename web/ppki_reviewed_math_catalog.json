@@ -1,0 +1,479 @@
+[
+  {
+    "value": "1",
+    "label": "Unit 1 · Kenal Objek",
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Panjang dan pendek",
+        "textbook_ref": "Buku Teks hlm. 1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Berat dan ringan",
+        "textbook_ref": "Buku Teks hlm. 1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "003",
+        "label": "PdP 3 · Tebal dan nipis",
+        "textbook_ref": "Buku Teks hlm. 2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "004",
+        "label": "PdP 4 · Tinggi dan rendah",
+        "textbook_ref": "Buku Teks hlm. 2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "005",
+        "label": "PdP 5 · Pengukuhan ciri objek",
+        "textbook_ref": "Buku Teks hlm. 3",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "006",
+        "label": "PdP 6 · Banyak sedikit dan lebih kurang",
+        "textbook_ref": "Buku Teks hlm. 4–5",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "007",
+        "label": "PdP 7 · Sama banyak atau tidak sama banyak",
+        "textbook_ref": "Buku Teks hlm. 4–5",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "008",
+        "label": "PdP 8 · Permainan susunan blok",
+        "textbook_ref": "Buku Teks hlm. 6",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "2",
+    "label": "Unit 2 · Nombor",
+    "lessons": [
+      {
+        "value": "009",
+        "label": "PdP 9 · Nombor di persekitaran",
+        "textbook_ref": "Buku Teks hlm. 7–8",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "010",
+        "label": "PdP 10 · Nama nombor hingga 20",
+        "textbook_ref": "Buku Teks hlm. 8–9",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "013",
+        "label": "PdP 13 · Label nombor harian",
+        "textbook_ref": "Buku Teks hlm. 13",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "014",
+        "label": "PdP 14 · Sa dan puluh",
+        "textbook_ref": "Buku Teks hlm. 14–15",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "015",
+        "label": "PdP 15 · Kuantiti 11 hingga 14",
+        "textbook_ref": "Buku Teks hlm. 16–17",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "016",
+        "label": "PdP 16 · Kuantiti 15 hingga 17",
+        "textbook_ref": "Buku Teks hlm. 18",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "017",
+        "label": "PdP 17 · Kuantiti 18 hingga 20",
+        "textbook_ref": "Buku Teks hlm. 19–20",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "018",
+        "label": "PdP 18 · Hiasan nombor mengikut kuantiti",
+        "textbook_ref": "Buku Teks hlm. 21",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "019",
+        "label": "PdP 19 · Susunan menaik",
+        "textbook_ref": "Buku Teks hlm. 22–23",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "020",
+        "label": "PdP 20 · Rangkaian menaik yang hilang",
+        "textbook_ref": "Buku Teks hlm. 22–25",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "021",
+        "label": "PdP 21 · Susunan menurun",
+        "textbook_ref": "Buku Teks hlm. 24–25",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "022",
+        "label": "PdP 22 · Rangkaian menurun dan permainan pagar",
+        "textbook_ref": "Buku Teks hlm. 24–26",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "3",
+    "label": "Unit 3 · Tambah",
+    "lessons": [
+      {
+        "value": "023",
+        "label": "PdP 23 · Gabung dua kumpulan objek",
+        "textbook_ref": "Buku Teks hlm. 27",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "024",
+        "label": "PdP 24 · Tambah melalui gambar",
+        "textbook_ref": "Buku Teks hlm. 27–28",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "025",
+        "label": "PdP 25 · Simbol tambah dan sama dengan",
+        "textbook_ref": "Buku Teks hlm. 28",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "026",
+        "label": "PdP 26 · Ayat matematik tambah",
+        "textbook_ref": "Buku Teks hlm. 28–29",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "027",
+        "label": "PdP 27 · Tambah bentuk lazim",
+        "textbook_ref": "Buku Teks hlm. 28–31",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "028",
+        "label": "PdP 28 · Tambah dengan membilang terus",
+        "textbook_ref": "Buku Teks hlm. 30–31",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "029",
+        "label": "PdP 29 · Pasangan nombor tambah",
+        "textbook_ref": "Buku Teks hlm. 28–30",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "030",
+        "label": "PdP 30 · Tambah dua digit tanpa kumpul semula",
+        "textbook_ref": "Buku Teks hlm. 32–35",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "031",
+        "label": "PdP 31 · Pengukuhan fakta asas tambah",
+        "textbook_ref": "Buku Teks hlm. 36",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "4",
+    "label": "Unit 4 · Tolak",
+    "lessons": [
+      {
+        "value": "032",
+        "label": "PdP 32 · Asingkan objek dan cari baki",
+        "textbook_ref": "Buku Teks hlm. 37",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "033",
+        "label": "PdP 33 · Cari baki melalui gambar",
+        "textbook_ref": "Buku Teks hlm. 37–38",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "034",
+        "label": "PdP 34 · Simbol tolak dan sama dengan",
+        "textbook_ref": "Buku Teks hlm. 38",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "035",
+        "label": "PdP 35 · Ayat matematik tolak",
+        "textbook_ref": "Buku Teks hlm. 38–39",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "036",
+        "label": "PdP 36 · Tolak bentuk lazim",
+        "textbook_ref": "Buku Teks hlm. 38–40",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "037",
+        "label": "PdP 37 · Tolak dengan membilang menurun",
+        "textbook_ref": "Buku Teks hlm. 40–43",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "038",
+        "label": "PdP 38 · Fakta asas tolak dengan objek dan gambar",
+        "textbook_ref": "Buku Teks hlm. 38–43",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "039",
+        "label": "PdP 39 · Tolak satu digit tanpa kumpul semula",
+        "textbook_ref": "Buku Teks hlm. 44–45",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "040",
+        "label": "PdP 40 · Permainan fakta tolak",
+        "textbook_ref": "Buku Teks hlm. 46",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "5",
+    "label": "Unit 5 · Wang",
+    "lessons": [
+      {
+        "value": "041",
+        "label": "PdP 41 · Mengecam wang RM1 RM5 RM10",
+        "textbook_ref": "Buku Teks hlm. 47–49",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "042",
+        "label": "PdP 42 · Menamakan wang kertas",
+        "textbook_ref": "Buku Teks hlm. 48–49",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "043",
+        "label": "PdP 43 · Simbol Ringgit Malaysia",
+        "textbook_ref": "Buku Teks hlm. 50",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "044",
+        "label": "PdP 44 · Nilai wang kertas",
+        "textbook_ref": "Buku Teks hlm. 50–51",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "045",
+        "label": "PdP 45 · Kuiz wang dan kedai simulasi",
+        "textbook_ref": "Buku Teks hlm. 52",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "6",
+    "label": "Unit 6 · Masa dan Waktu",
+    "lessons": [
+      {
+        "value": "046",
+        "label": "PdP 46 · Nombor pada muka jam",
+        "textbook_ref": "Buku Teks hlm. 53–54",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "047",
+        "label": "PdP 47 · Jarum jam dan minit",
+        "textbook_ref": "Buku Teks hlm. 54",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "048",
+        "label": "PdP 48 · Menyebut waktu dalam jam",
+        "textbook_ref": "Buku Teks hlm. 55",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "049",
+        "label": "PdP 49 · Menulis waktu dalam jam",
+        "textbook_ref": "Buku Teks hlm. 56",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "050",
+        "label": "PdP 50 · Melukis jarum pendek",
+        "textbook_ref": "Buku Teks hlm. 57",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "051",
+        "label": "PdP 51 · Permainan pengukuhan waktu",
+        "textbook_ref": "Buku Teks hlm. 58",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]

@@ -1,5 +1,7 @@
 """Email/Telegram login UI and opt-in sessions: no real user or payment calls."""
 import unittest
+import subprocess
+from pathlib import Path
 from unittest.mock import patch
 
 from flask import Flask
@@ -114,6 +116,38 @@ class LoginUiTests(unittest.TestCase):
         self.assertIn("Ingat saya selama 14 hari", LOGIN_HTML)
         self.assertIn('autocomplete="current-password"', LOGIN_HTML)
         self.assertIn('id="email-forgot-button"', LOGIN_HTML)
+
+    def test_email_link_appends_once_after_profile_and_timetable(self):
+        # Execute the actual script with a minimal deterministic DOM. No credential or network calls.
+        root = Path(__file__).resolve().parents[1]
+        probe = r'''
+const {readFileSync}=require("node:fs");
+const vm=require("node:vm");
+const assert=require("node:assert/strict");
+const children=[{id:"view-account-heading"},{id:"profile-access-summary"},
+  {id:"teacher-profile-form"},{id:"teacher-timetable"},{id:"account-notice"}];
+const controls=Object.fromEntries(["email-link-button","email-link-address",
+  "email-link-password","email-link-status"].map(id=>[id,{id,addEventListener(type,cb){this[type]=cb;}}]));
+const acct={id:"view-account",append(el){children.push(el);}};
+const bindings={
+  createElement(tag) { return {tag,attrs:{},setAttribute(k,v){this.attrs[k]=v;}}; },
+  getElementById(id) { return id===acct.id?acct:children.find(x=>x.id===id)||controls[id]||null; }
+};
+const ctx={document:bindings,window:{location:{hash:""}},URLSearchParams,
+ fetch(){throw new Error("Rendering must not link an account");}};
+const js=readFileSync(process.argv[1],"utf8");
+vm.runInNewContext(js,ctx);
+vm.runInNewContext(js,ctx);
+assert.deepEqual(children.map(x=>x.id),["view-account-heading","profile-access-summary",
+  "teacher-profile-form","teacher-timetable","account-notice","email-link-card"]);
+assert.equal(children.at(-1).attrs["aria-labelledby"],"email-link-heading");
+assert.equal(typeof controls["email-link-button"].click,"function");
+'''
+        result = subprocess.run(
+            ["node", "-e", probe, str(root / "web_v1_static_preview/email-auth.js")],
+            text=True, capture_output=True, check=False,
+        )
+        self.assertEqual(result.returncode, 0, result.stderr)
 
     def test_page_injects_shared_remember_flag_for_signed_telegram_login(self):
         app = Flask(__name__)

@@ -1,0 +1,182 @@
+[
+  {
+    "value": "1",
+    "label": "Unit 1: Sahabatku",
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Fa dan So secara panggil jawab",
+        "textbook_ref": "Buku Teks hlm. 3",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Frasa lagu dengan sebutan jelas",
+        "textbook_ref": "Buku Teks hlm. 3",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "003",
+        "label": "PdP 3 · Gerak berpandu mengikut lirik",
+        "textbook_ref": "Buku Teks hlm. 4–5",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "004",
+        "label": "PdP 4 · Detik tiga dan corak perkusi",
+        "textbook_ref": "Buku Teks hlm. 7",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "2",
+    "label": "Unit 2: Kerjasama",
+    "lessons": [
+      {
+        "value": "005",
+        "label": "PdP 5 · Nyanyian dengan pic dan tempo",
+        "textbook_ref": "Buku Teks hlm. 13–15",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "006",
+        "label": "PdP 6 · Gerak berpandu mengikut irama",
+        "textbook_ref": "Buku Teks hlm. 16",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "007",
+        "label": "PdP 7 · Kuaver dan tanda ulangan",
+        "textbook_ref": "Buku Teks hlm. 17",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "3",
+    "label": "Unit 3: Bunyi Alam",
+    "lessons": [
+      {
+        "value": "008",
+        "label": "PdP 8 · Akhiran satu dan dua",
+        "textbook_ref": "Buku Teks hlm. 29",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "009",
+        "label": "PdP 9 · Rekoder not G dan A",
+        "textbook_ref": "Buku Teks hlm. 33",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "4",
+    "label": "Unit 4: Patriotisme",
+    "lessons": [
+      {
+        "value": "010",
+        "label": "PdP 10 · Semibrif dan tanda rehat",
+        "textbook_ref": "Buku Teks hlm. 38",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "011",
+        "label": "PdP 11 · Rekoder not B dan C’",
+        "textbook_ref": "Buku Teks hlm. 41–43",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "012",
+        "label": "PdP 12 · Melodi kaunter daripada skor",
+        "textbook_ref": "Buku Teks hlm. 44–45",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "5",
+    "label": "Unit 5: Kasih Sayang",
+    "lessons": [
+      {
+        "value": "013",
+        "label": "PdP 13 · Bunyi beransur kuat dan lembut",
+        "textbook_ref": "Buku Teks hlm. 53–54",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "014",
+        "label": "PdP 14 · Rekoder not D’",
+        "textbook_ref": "Buku Teks hlm. 56–57",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "6",
+    "label": "Unit 6: Semangat Bermasyarakat",
+    "lessons": [
+      {
+        "value": "015",
+        "label": "PdP 15 · Mengenali gamelan",
+        "textbook_ref": "Buku Teks hlm. 70–71",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "016",
+        "label": "PdP 16 · Buku skrap alat gamelan",
+        "textbook_ref": "Buku Teks hlm. 72",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]

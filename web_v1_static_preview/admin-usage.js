@@ -92,7 +92,6 @@
       if (res.status === 401 || res.status === 403) {
         tab.hidden = true;
         top.hidden = true;
-        top.open = false;
         view.hidden = true;
         return;
       }
@@ -113,7 +112,7 @@
   }
 
   refresh.addEventListener("click", () => void load());
-  tab.addEventListener("click", () => { top.open = true; void load(); });
+  tab.addEventListener("click", () => void load());
   // Called only after the regular Telegram Widget session has been checked.
   window.cikgulajuAdminInit = () => load();
   // Cover the case where session verification finishes before this asset loads.
@@ -291,17 +290,67 @@
   approve.addEventListener("click", () => void review("approved"));
   reject.addEventListener("click", () => void review("rejected"));
   filter.addEventListener("change", () => { page = 0; void load(); });
-  get("admin-payment-refresh").addEventListener("click", () => { page = 0; void load(); });
+  get("admin-payment-refresh").addEventListener("click", () => {
+    void window.cikgulajuPaymentsAdminLoad(); window.cikgulajuAdminNotificationsRefresh?.();
+  });
   previous.addEventListener("click", () => { if (page > 0) page--; void load(); });
   next.addEventListener("click", () => { page++; void load(); });
-  window.cikgulajuPaymentsAdminLoad = () => { page = 0; return load(); };
+  let zipRevision=0,zipPage=0;
+  const zipFilter=get("admin-transisi-status");
+  const zipStatus=get("admin-transisi-review-status"),zipContent=get("admin-transisi-review-content");
+  const zipURL="/transisi-tahun-1/zip/admin";
+  async function loadZip(){
+    if(!zipStatus||!zipContent||tab.hidden)return;
+    const ticket=++zipRevision;
+    zipStatus.textContent="Memuatkan resit ZIP Transisi…";
+    try{
+      const query=new URLSearchParams({status:zipFilter?.value||"pending",page:zipPage});
+      const res=await fetch(zipURL+"?"+query,options);
+      if(!res.ok)throw Error("Senarai resit ZIP Transisi belum tersedia.");
+      const doc=new DOMParser().parseFromString(await res.text(),"text/html");
+      const entries=doc.getElementById("transisi-zip-review-list");
+      if(!entries)throw Error("Senarai resit ZIP Transisi belum tersedia.");
+      if(ticket!==zipRevision)return;
+      zipContent.replaceChildren(document.importNode(entries,true));
+      zipStatus.textContent="";
+      for(const link of zipContent.querySelectorAll("[data-zip-page]")){
+        link.addEventListener("click",event=>{
+          if(event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+          event.preventDefault();zipPage=Number(link.dataset.zipPage);void loadZip();
+        });
+      }
+      for(const form of zipContent.querySelectorAll("form")){
+        form.addEventListener("submit",async event=>{
+          event.preventDefault();
+          const pressed=event.submitter;
+          if(!pressed||pressed.disabled)return;
+          const address=new URL(form.action,location.href);
+          if(address.origin!==location.origin||!new RegExp("^"+zipURL+"/[a-f0-9-]{36}/semak$").test(address.pathname))return;
+          const body=new URLSearchParams(new FormData(form,pressed));
+          const controls=[...form.querySelectorAll('button')];
+          controls.forEach(b=>b.disabled=true);
+          zipStatus.textContent="Menyimpan keputusan…";
+          try{
+            const answer=await fetch(address,{credentials:"same-origin",cache:"no-store",method:"POST",body});
+            if(!answer.ok){
+              const problem=new DOMParser().parseFromString(await answer.text(),"text/html").querySelector('[role="alert"]');
+              throw Error(problem?.textContent||"Keputusan belum dapat disahkan. Semak status sebelum cuba semula.");
+            }
+            await loadZip();
+            window.cikgulajuAdminNotificationsRefresh?.();
+            zipStatus.textContent=pressed.value==="approved"?"Bayaran ZIP disahkan.":"Resit ZIP ditolak.";
+          }catch(e){zipStatus.textContent=e.message;}
+          finally{controls.forEach(b=>b.disabled=false);}
+        });
+      }
+    }catch(err){if(ticket===zipRevision)zipStatus.textContent=err.message;}
+  }
+  zipFilter?.addEventListener("change",()=>{zipPage=0;void loadZip();});
+  window.cikgulajuPaymentsAdminLoad = () => { page = zipPage = 0; return Promise.allSettled([load(),loadZip()]); };
   window.cikgulajuOpenPaymentsAdmin = async () => {
     await window.cikgulajuAdminInit?.();
     if (!tab.hidden) {
-      const top = document.getElementById("web-admin-top");
-      if (top) top.open = true;
-      const view = document.getElementById("view-admin");
-      if (view) view.hidden = false;
+      window.cikgulajuSelectAdminPayment?.("rakan");
       tab.click();
     }
   };
@@ -576,6 +625,48 @@
 })();
 
 
+/* Presentation-only tabs. Existing payment loaders and permissions stay separate. */
+(function(){
+  "use strict";
+  const tabs=document.querySelector(".admin-payment-tabs");
+  if(!tabs)return;
+  const choices=()=>Array.from(tabs.querySelectorAll('[role="tab"]'));
+  const pane=button=>document.getElementById(button.getAttribute("aria-controls"));
+  function select(which,{focus=false}={}){
+    const buttons=choices();
+    const chosen=buttons.find(button=>button.id==="admin-pay-tab-"+which);
+    if(!chosen||!pane(chosen))return false;
+    for(const button of buttons){
+      const target=pane(button);
+      if(!target)continue;
+      const active=button===chosen;
+      button.setAttribute("aria-selected",String(active));
+      button.tabIndex=active?0:-1;
+      target.hidden=!active;
+    }
+    if(focus)chosen.focus({preventScroll:true});
+    chosen.dispatchEvent(new Event("cikgulaju:paymenttab"));
+    return true;
+  }
+  window.cikgulajuSelectAdminPayment=select;
+  tabs.addEventListener("click",event=>{
+    const button=event.target.closest('[role="tab"]');
+    if(button&&tabs.contains(button))select(button.id.slice("admin-pay-tab-".length));
+  });
+  tabs.addEventListener("keydown",event=>{
+    const buttons=choices(),index=buttons.indexOf(event.target);
+    if(index<0)return;
+    let next;
+    if(event.key==="ArrowLeft")next=(index+buttons.length-1)%buttons.length;
+    else if(event.key==="ArrowRight")next=(index+1)%buttons.length;
+    else if(event.key==="Home")next=0;
+    else if(event.key==="End")next=buttons.length-1;
+    else return;
+    event.preventDefault();
+    select(buttons[next].id.slice("admin-pay-tab-".length),{focus:true});
+  });
+})();
+
 /* Pusat Admin: admin-only actionable notifications, backed by a service-only
  * aggregate feed. No privileged credentials or unverified account IDs here.
  * The notification count is pending work, not a browser push subscription. */
@@ -589,22 +680,33 @@
     badge=get("admin-notify-count"),label=get("admin-notify-label"),
     toast=get("web-admin-alert"),toastText=get("web-admin-alert-text");
   if(!top||!tab||!view||!workspace||!list||!status||!more||!refresh||!badge||!label||!toast)return;
-  let loading=false,repeat=false,offset=0,total=0,initialized=false;
+  let loading=false,repeat=false,offset=0,total=0,rakanPending=null,
+    zipPending=null,setsPending=null,initialized=false;
+  const rakanShortcut=top.querySelector?.('[data-admin-shortcut="payment"]');
+  const transisiShortcut=top.querySelector?.('[data-admin-shortcut="transisi"]');
+  if(rakanShortcut?.dataset?.adminShortcut==="payment"&&transisiShortcut?.dataset?.adminShortcut==="transisi"){
+    rakanShortcut.dataset.adminShortcut="billing";
+    rakanShortcut.replaceChildren(document.createTextNode("💳 Bayaran "),get("admin-notify-payment"));
+    transisiShortcut.remove();
+  }
+  const countExtras=()=>(zipPending??0)+(setsPending??0);
+  const compact=n=>n>99?"99+":String(n);
   const types={
     chat:{icon:"💬",title:"Chat pengguna belum dibaca",action:"Buka Chat",section:"chat"},
     payment:{icon:"💳",title:"Bayaran menunggu pengesahan",action:"Semak Bayaran",section:"payment"},
     feedback:{icon:"📝",title:"Komen pengguna baharu",action:"Urus Komen",section:"feedback"},
     affiliate:{icon:"🎁",title:"Tuntutan affiliate menunggu",action:"Semak Tuntutan",section:"affiliate"}
   };
-  const counts={chat:"admin-notify-chat",payment:"admin-notify-payment",
+  const counts={chat:"admin-notify-chat",
     feedback:"admin-notify-feedback",affiliate:"admin-notify-affiliate"};
   function syncAlert(){
-    const active=total>0;
+    const count=total+countExtras();
+    const active=count>0;
     top.classList.toggle("has-notifications",active);
     badge.hidden=label.hidden=!active;
-    badge.textContent=total>99?"99+":String(total);
-    toast.hidden=!active||top.open||workspace.hidden||top.hidden;
-    toastText.textContent=total+" perkara memerlukan tindakan admin";
+    badge.textContent=count>99?"99+":String(count);
+    toast.hidden=!active||!view.hidden||workspace.hidden||top.hidden;
+    toastText.textContent=(count>99?"99+":count)+" perkara memerlukan tindakan admin";
   }
   function itemNode(item){
     const type=types[item.kind];
@@ -633,6 +735,30 @@
     row.append(details,open);
     return row;
   }
+  async function readReceiptCount(path){
+    try{
+      const res=await fetch(path,{
+        credentials:"same-origin",cache:"no-store",redirect:"error",signal:AbortSignal.timeout(3500)});
+      if(!res.ok)return null;
+      const data=await res.json();
+      return Number.isInteger(data.pending)&&data.pending>=0&&data.pending<=100?data.pending:null;
+    }catch(_){return null;}
+  }
+  function paintBillingNotice(){
+    const n=(rakanPending??0)+countExtras();
+    const incomplete=[rakanPending,zipPending,setsPending].some(x=>x===null);
+    get("admin-notify-payment").textContent=incomplete?(n>0?compact(n)+"*":"—"):compact(n);
+    if(countExtras()===0)return;
+    const li=document.createElement("li"),info=document.createElement("div");
+    const title=document.createElement("strong");title.textContent="Bayaran ZIP menunggu semakan";
+    const text=document.createElement("p");
+    text.textContent=[[zipPending,"ZIP Transisi"],[setsPending,"Set ZIP RPH"]]
+      .filter(([count])=>count>0).map(([count,label])=>label+": "+compact(count)).join(" · ");
+    info.append(title,text);
+    const open=document.createElement("button");open.type="button";open.textContent="Semak Bayaran";
+    open.addEventListener("click",()=>void window.cikgulajuOpenAdminSection?.(zipPending>0?"transisi":"sets"));
+    li.append(info,open);list.append(li);
+  }
   async function load(reset=true){
     if(top.hidden||workspace.hidden||document.hidden)return;
     if(loading){if(reset)repeat=true;return;}
@@ -641,10 +767,14 @@
     const wanted=reset?0:offset;
     if(reset)status.textContent="Menyemak semua notifikasi…";
     try{
-      const res=await fetch("/api/web/admin/notifications?offset="+wanted,
-        {credentials:"same-origin",cache:"no-store",redirect:"error"});
+      const [res,zipNow,setsNow]=await Promise.all([
+        fetch("/api/web/admin/notifications?offset="+wanted,
+          {credentials:"same-origin",cache:"no-store",redirect:"error"}),
+        reset?readReceiptCount("/transisi-tahun-1/zip/admin/pending-count"):null,
+        reset?readReceiptCount("/api/web/rph/zip-sale/admin/pending-count"):null
+      ]);
       if(res.status===401||res.status===403){
-        top.open=false;top.hidden=true;tab.hidden=true;
+        top.hidden=true;tab.hidden=true;view.hidden=true;
         throw Error("Sesi admin sudah tamat. Sila log masuk semula.");
       }
       const data=await res.json().catch(()=>({}));
@@ -652,7 +782,8 @@
       if(!Array.isArray(data.items)||!data.counts||
          !Number.isSafeInteger(data.total)||typeof data.more!=="boolean")
         throw Error("Format notifikasi tidak lengkap.");
-      if(reset){offset=0;list.replaceChildren();}
+      rakanPending=Number.isSafeInteger(data.counts.payment)&&data.counts.payment>=0?data.counts.payment:null;
+      if(reset){offset=0;list.replaceChildren();zipPending=zipNow;setsPending=setsNow;paintBillingNotice();}
       for(const item of data.items){
         const node=itemNode(item);
         if(node)list.append(node);
@@ -668,9 +799,12 @@
         newToday.toLocaleString("ms-MY"):"—";
       more.hidden=!data.more;
       syncAlert();
-      status.textContent=total===0?"Tiada perkara menunggu tindakan admin.":
-        "Memaparkan "+offset.toLocaleString("ms-MY")+" daripada "+
-        total.toLocaleString("ms-MY")+" perkara yang masih memerlukan tindakan.";
+      const incomplete=[rakanPending,zipPending,setsPending].some(x=>x===null);
+      status.textContent=(total+countExtras())===0&&!incomplete?"Tiada perkara menunggu tindakan admin.":
+        (total>0?"Memaparkan "+offset.toLocaleString("ms-MY")+" daripada "+
+        total.toLocaleString("ms-MY")+" notifikasi lain. ":"")+
+        (countExtras()>0?"Resit ZIP menunggu semakan. ":"")+
+        (incomplete?"* Sebahagian kiraan bayaran belum tersedia.":"");
     }catch(error){
       status.textContent=error.message||"Notifikasi belum dapat dimuatkan.";
       if(reset&&offset===0)list.replaceChildren();
@@ -681,28 +815,42 @@
   }
   function reveal(){
     if(top.hidden||tab.hidden)return false;
-    const wasClosed=!top.open,wasHidden=view.hidden;
-    top.open=true;
-    view.hidden=false;
-    if(wasClosed||wasHidden)tab.click(); // Existing admin loaders
-    return true;
+    if(view.hidden)tab.click(); // Navigate via the same entry as other menu items.
+    return !view.hidden;
   }
   window.cikgulajuOpenAdminSection=async (kind,id)=>{
     if(!reveal())return;
+    if(kind==="billing")kind=rakanPending>0?"payment":zipPending>0?"transisi":setsPending>0?"sets":"payment";
     let destination;
     if(kind==="chat"){
+      const disclosure=get("admin-chat-disclosure");
+      if(disclosure)disclosure.open=true;
       if(id&&typeof window.cikgulajuOpenAdminChat==="function")
         return window.cikgulajuOpenAdminChat(String(id));
       destination=get("web-chat-admin-heading");
+    }else if(kind==="transisi"){
+      const ZIP=get("admin-transisi-status");if(ZIP)ZIP.value="pending";
+      window.cikgulajuSelectAdminPayment?.("zip",{focus:true});
+      await window.cikgulajuPaymentsAdminLoad?.();
+      destination=get("admin-transisi-orders");
+    }else if(kind==="sets"){
+      const filter=get("admin-rph-sale-filter");if(filter)filter.value="pending";
+      window.cikgulajuSelectAdminPayment?.("sets",{focus:true});
+      destination=get("admin-pay-pane-sets");
     }else if(kind==="payment"){
       get("admin-payment-filter").value="pending";
+      window.cikgulajuSelectAdminPayment?.("rakan",{focus:true});
       await window.cikgulajuPaymentsAdminLoad?.();
       destination=get("admin-payments");
     }else if(kind==="feedback"){
+      const disclosure=get("admin-feedback-disclosure");
+      if(disclosure)disclosure.open=true;
       get("web-feedback-admin-filter").value="baru";
       await window.cikgulajuFeedbackAdminLoad?.();
       destination=get("web-feedback-admin-heading");
     }else if(kind==="affiliate"){
+      const disclosure=get("admin-affiliate-disclosure");
+      if(disclosure)disclosure.open=true;
       get("affiliate-admin-filter").value="pending";
       await window.cikgulajuAffiliateAdminLoad?.();
       destination=get("affiliate-admin");
@@ -712,6 +860,8 @@
       window.cikgulajuUsersAdminLoad?.();
       destination=directory;
     }else if(kind==="analytics"){
+      const disclosure=get("admin-analytics-disclosure");
+      if(disclosure)disclosure.open=true;
       destination=view.querySelector(".admin-stats-grid");
     }
     if(destination&&!destination.hidden)
@@ -723,16 +873,9 @@
     if(!initialized){initialized=true;}
     void load(true);
   };
-  top.addEventListener("toggle",()=>{
-    if(top.open){
-      if(top.hidden||tab.hidden){top.open=false;return;}
-      const needsOpen=view.hidden;
-      view.hidden=false;
-      if(needsOpen)tab.click();
-      void load(true);
-    }else view.hidden=true;
-    syncAlert();
-  });
+  tab.addEventListener("click",()=>{if(!view.hidden)void load(true);syncAlert();});
+  if(typeof MutationObserver!=="undefined")
+    new MutationObserver(syncAlert).observe(view,{attributes:true,attributeFilter:["hidden"]});
   toast.addEventListener("click",()=>{void window.cikgulajuOpenAdminSection("notifications");});
   refresh.addEventListener("click",()=>void load(true));
   more.addEventListener("click",()=>void load(false));

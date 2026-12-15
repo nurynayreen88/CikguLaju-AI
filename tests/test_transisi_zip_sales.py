@@ -1,0 +1,208 @@
+import hashlib,io,os,re,sys,unittest
+from pathlib import Path
+from unittest.mock import patch
+from flask import Flask,jsonify
+ROOT=Path(__file__).resolve().parents[1]
+ROOT_REPO=ROOT.parent/'kssr-pelengkap/release-arab/repo'
+if ROOT_REPO.exists():
+    sys.path.insert(0,str(ROOT_REPO))
+    import web
+    web.__path__=[str(ROOT/'web'),*web.__path__]
+from web import transisi_zip_sales as sale
+
+PROOF=b'%PDF-1.7\n'+b'A'*980
+ALT=b'%PDF-1.7\n'+b'B'*980
+QR=b'\x89PNG\r\n\x1a\n'+b'Q'*970
+DIGEST=hashlib.sha256(QR).hexdigest()
+BASE=sale.HOME
+ORIGIN={'Origin':sale.BASE}
+
+class Flow(unittest.TestCase):
+    def setUp(self):
+        self.rows=[];self.objects={};self.actor=None;self.reader_calls=0;self.rakan_existing=set()
+        self.known_partner={44}
+        app=Flask(__name__)
+        app.register_blueprint(sale.bp)
+        self.client=app.test_client()
+        self.state=patch.dict(os.environ,{
+            sale.READY_ENV:'1',sale.PARTNER_ENV:'1',sale.SALE_ENV:'1',sale.QR_ENV:DIGEST
+        })
+        self.state.start();self.addCleanup(self.state.stop)
+        def mock_auth(*,return_account=False):
+            if self.actor is None:return None,None,(jsonify(error="Login"),401)
+            return {},({'telegram_user_id':self.actor,'rakan_pembangun':self.actor in self.known_partner}
+                       if return_account else self.actor), None
+        def mock_rest(_conf,method,where,data=None):
+            keys={'sku','buyer_id','receipt_sha','id','status','amount_sen'}
+            found=[r for r in self.rows if all(str(r[k])==str(w)[3:]
+                     for k,w in where.items() if k in keys)]
+            if method=='GET':
+                offset=int(where.get('offset',0))
+                return list(reversed(found))[offset:offset+int(where.get('limit',50))]
+            if method=='POST':
+                if any(x['receipt_sha']==data['receipt_sha'] or (
+                    x['buyer_id']==data['buyer_id'] and x['status'] in ('approved','pending')) for x in self.rows):
+                    raise sale.Conflict()
+                self.rows.append(data.copy());return [data]
+            if method=='PATCH':
+                if data['bank_ref'] and any(r.get('bank_ref')==data['bank_ref'] for r in self.rows):
+                    raise sale.Conflict()
+                for row in found:row.update(data)
+                return found
+            raise AssertionError(method)
+        def mock_receipt(_conf,method,path,raw=None,mime=None):
+            assert path.startswith('transisi-zip-receipts/')
+            if method=='POST':
+                assert path not in self.objects
+                self.objects[path]=raw
+                return b'{}'
+            return self.objects[path]
+        def mock_download(_conf):
+            self.reader_calls+=1
+            return io.BytesIO(b'PK-test')
+        for name,value in [('_auth',mock_auth),('allowed_admin_ids',lambda:{99}),('_rest',mock_rest),
+            ('_receipt',mock_receipt),('_rakan_receipt_exists',lambda conf,digest:digest in self.rakan_existing),
+            ('_source',lambda route,expect:(QR,'image/png')),('_pin',lambda:{'object':'test.zip'}),('_delivery_pin',lambda:{'name':'test.zip','bytes':7}),('_download_file',mock_download)]:
+            p=patch.object(sale,name,value);p.start();self.addCleanup(p.stop)
+    def upload(self,payload=PROOF,headers=ORIGIN,extra=None):
+        d={'receipt':(io.BytesIO(payload),'receipt.pdf'),**(extra or {})}
+        return self.client.post(BASE+'/resit',headers=headers,data=d)
+    def review(self,row,decision='approved',bankref='ref-987654',**override):
+        return self.client.post(BASE+'/admin/'+row['id']+'/semak',headers=ORIGIN,
+           data={'decision':decision,'bank_ref':bankref,'proof':row['receipt_sha'],'confirm':'1',**override})
+    def assert_zip_button(self, *, available):
+        res = self.client.get(BASE)
+        html = res.get_data(as_text=True)
+        self.assertNotRegex(html, r'<a[^>]*?href="[^"]+/zip/muat-turun"')
+        self.assertEqual(html.count('>ZIP Bahan Transisi</span>'), int(available))
+        self.assertEqual(html.count('aria-label="Muat Turun ZIP Bahan Transisi">Muat Turun</button>'), int(available))
+        self.assertEqual(html.count('method="get" action="' + BASE + '/muat-turun"'), int(available))
+
+    def test_guest_ineligible_and_partner_bypass_checkout(self):
+        self.assertEqual(self.client.get(BASE+'/muat-turun').status_code,401)
+        self.actor=12
+        self.assertEqual(self.client.get(BASE+'/muat-turun').status_code,403)
+        self.assertIn(b'RM10 sekali bayar',self.client.get(BASE).data)
+        self.assert_zip_button(available=False)
+        self.assertEqual(self.client.get(BASE+'/qr').status_code,200)
+        self.actor=44
+        self.assertIn(b'Tiada caj tambahan',self.client.get(BASE).data)
+        self.assert_zip_button(available=True)
+        self.assertNotIn(b'Hantar resit',self.client.get(BASE).data)
+        self.assertEqual(self.client.get(BASE+'/qr').status_code,409)
+        self.assertEqual(self.upload().status_code,303)
+        self.assertEqual(self.rows,[])
+        self.assertEqual(self.client.get(BASE+'/muat-turun').data,b'PK-test')
+    def test_rm10_pending_review_isolated_and_unique(self):
+        self.actor=12
+        self.assertEqual(self.upload(headers={}).status_code,403)
+        self.assertEqual(self.upload(extra={'amount':'1'}).status_code,400)
+        self.assertEqual(self.upload().status_code,303)
+        row=self.rows[0]
+        self.assert_zip_button(available=False)
+        self.assertEqual((row['status'],row['amount_sen'],row['sku']),('pending',1000,sale.SKU))
+        self.assertEqual(self.client.get(BASE+'/muat-turun').status_code,403)
+        self.assertEqual(self.client.get(BASE+'/admin').status_code,403)
+        self.assertEqual(self.client.get(BASE+'/admin/'+row['id']+'/resit').status_code,403)
+        self.assertEqual(self.review(row).status_code,403)
+        self.actor=13
+        self.assertEqual(self.upload().status_code,409)
+        self.assertEqual(self.upload(ALT).status_code,303)
+        second=self.rows[-1]
+        self.actor=99
+        self.assertEqual(self.client.get(BASE+'/admin/'+row['id']+'/resit').data,PROOF)
+        self.assertEqual(self.review(row,confirm='0').status_code,400)
+        self.assertEqual(self.review(row,proof='0'*64).status_code,409)
+        self.assertEqual(self.review(row).status_code,303)
+        self.assertEqual(self.review(row).status_code,409)
+        self.assertEqual(self.review(second,bankref='REF 987654').status_code,409)
+        self.actor=13
+        self.assertEqual(self.client.get(BASE+'/muat-turun').status_code,403)
+        self.actor=12
+        self.assertEqual(self.client.get(BASE+'/muat-turun').data,b'PK-test')
+        self.assertNotIn(b'Rakan Pembangun sudah aktif',self.client.get(BASE).data)
+        self.assert_zip_button(available=True)
+    def test_disable_sales_gate_still_respects_partner_and_approved_grants(self):
+        self.actor=15
+        self.rakan_existing.add(hashlib.sha256(PROOF).hexdigest())
+        self.assertEqual(self.upload().status_code,409)
+        self.assertEqual(self.upload(ALT).status_code,303)
+        row=self.rows[0]
+        self.actor=99
+        self.assertEqual(self.review(row).status_code,303)
+        self.actor=15
+        with patch.dict(os.environ,{sale.SALE_ENV:'0'}):
+            self.assertEqual(self.upload().status_code,404)
+            self.assertEqual(self.client.get(BASE+'/muat-turun').status_code,200)
+        self.actor=16
+        with patch.dict(os.environ,{sale.QR_ENV:'1'*64}):
+            self.assertEqual(self.client.get(BASE+'/qr').status_code,503)
+        with patch.dict(os.environ,{sale.READY_ENV:'0'}):
+            self.assertIn(b'Jualan ZIP Transisi belum dibuka',self.client.get(BASE).data)
+            self.assertEqual(self.client.get(BASE+'/muat-turun').status_code,404)
+    def test_admin_status_filters_and_read_only_history(self):
+        from uuid import uuid4
+        states=('pending','approved','rejected')
+        seeded={}
+        for state,uid in zip(states,(16,17,18)):
+            r={'id':str(uuid4()),'buyer_id':uid,'sku':sale.SKU,'status':state,'receipt_sha':'a'*64}
+            self.rows.append(r);seeded[state]=r['id'].encode()
+        self.actor=16
+        self.assertEqual(self.client.get(BASE+'/admin?status=approved').status_code,403)
+        self.actor=99
+        for state in states:
+            res=self.client.get(BASE+'/admin',query_string={'status':state})
+            self.assertEqual(res.status_code,200)
+            self.assertIn(seeded[state],res.data)
+            for other in set(states)-{state}:self.assertNotIn(seeded[other],res.data)
+            self.assertEqual(b'Luluskan ZIP' in res.data,state=='pending')
+            self.assertEqual(b'Tolak resit' in res.data,state=='pending')
+        self.assertEqual(self.client.get(BASE+'/admin/pending-count').json['pending'],1)
+        for q in ('status=unknown','status=pending&status=approved','page=-1','page=1000'):
+            self.assertEqual(self.client.get(BASE+'/admin?'+q).status_code,400)
+        self.assertEqual([x['status'] for x in self.rows],list(states))
+
+    def test_checkout_does_not_display_admin_review_link(self):
+        self.actor=99
+        res=self.client.get(BASE)
+        self.assertEqual(res.status_code,200)
+        self.assertNotIn(b'Semak resit ZIP Transisi (admin)',res.data)
+        self.assertNotIn(b'href="'+BASE.encode()+b'/admin"',res.data)
+        self.assertEqual(self.client.get(BASE+'/admin').status_code,200)
+
+    def test_admin_history_pagination(self):
+        from uuid import uuid4
+        self.actor=99
+        self.rows.extend([{'id':str(uuid4()),'buyer_id':25,'sku':sale.SKU,'status':'approved','receipt_sha':'a'*64} for _ in range(31)])
+        first=self.client.get(BASE+'/admin?status=approved')
+        second=self.client.get(BASE+'/admin?status=approved&page=1')
+        self.assertIn(b'Halaman Seterusnya',first.data)
+        self.assertNotIn(self.rows[0]['id'].encode(),first.data)
+        self.assertIn(self.rows[0]['id'].encode(),second.data)
+        self.assertIn(b'Halaman Sebelum',second.data)
+
+    def test_transisi_notification_count_is_private(self):
+        self.assertEqual(self.client.get(BASE+'/admin/pending-count').status_code,401)
+        self.actor=16
+        self.assertEqual(self.client.get(BASE+'/admin/pending-count').status_code,403)
+        with patch.object(sale,'gate',return_value=({},100)),patch.object(sale,'ready',return_value=True),patch.object(sale,'_rest',return_value=[{'id':'one'},{'id':'two'}]) as rest:
+            res=self.client.get(BASE+'/admin/pending-count')
+            self.assertEqual(res.json,{'pending':2,'capped':False})
+            self.assertEqual(rest.call_args.args[2]['status'],'eq.pending')
+            self.assertEqual(self.client.get(BASE+'/admin/pending-count?mode=all').status_code,400)
+        with patch.object(sale,'gate',return_value=({},100)),patch.object(sale,'ready',return_value=True),patch.object(sale,'_rest',return_value=[{}]*101):
+            self.assertEqual(self.client.get(BASE+'/admin/pending-count').json,{'pending':100,'capped':True})
+    def test_checkout_ui_has_two_plans_bottom_card_and_no_second_zip_href(self):
+        html=(ROOT/'web_v1_static_preview/index.html').read_text()
+        js=(ROOT/'web_v1_static_preview/transisi-panel.js').read_text()
+        self.assertIn('1. Rakan Pembangun',html)
+        self.assertIn('2. ZIP Transisi sahaja',html)
+        self.assertIn('transisiPlan=denied&&name==="transisi"',html)
+        self.assertIn('id="transisi-zip-bottom"',html)
+        self.assertIn('new FormData(form)',html)
+        self.assertNotIn('grid.after(sale)',js)
+        self.actor=16
+        self.assertIn(b'id="transisi-zip-checkout"',self.client.get(BASE).data)
+        self.assertEqual(sale.AMOUNT,1000)
+
+if __name__=='__main__':unittest.main()

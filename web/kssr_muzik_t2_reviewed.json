@@ -1,0 +1,638 @@
+{
+  "edition": "muzik-sk-t2-kssr-2027-v1",
+  "batches": {
+    "01": {
+      "bytes": 284230,
+      "sha256": "59a29d8e5956b8ca2d5a44b97748f4e7ef7d391538969b8b3f27fe391fceef15"
+    },
+    "02": {
+      "bytes": 285004,
+      "sha256": "bb81de42b030671cbda602268aa3b0d71aba162dca7819178fe5116300773063"
+    },
+    "03": {
+      "bytes": 284471,
+      "sha256": "5b464f53d9440a8a80a5655068fdb573fe56a7a2af5d6d0af3d9812c0b7866ad"
+    },
+    "04": {
+      "bytes": 284628,
+      "sha256": "0cc22c53d3eb99de8ea8ae04a1181b96a40d83f32cb3feb5ebf5d98e1b2e8277"
+    },
+    "05": {
+      "bytes": 285126,
+      "sha256": "d707ed1ce8306ce78b7abe5f28364ebd9660ae9086ecd213dd14e2355fa8e9b5"
+    },
+    "06": {
+      "bytes": 284637,
+      "sha256": "acf41a5c3e71c4dec6daab828910a738e237fa98e71e6fe0adabf837dadaed54"
+    },
+    "07": {
+      "bytes": 284289,
+      "sha256": "edb395c0aaeea87690b878fea8fc1fc6ca48dedb9893dbbd2b71537529f1584b"
+    },
+    "08": {
+      "bytes": 284434,
+      "sha256": "1c02ecd3cd9415cf921441e087fd858d58bdc08217be19ae25024dfe44adb534"
+    },
+    "09": {
+      "bytes": 214345,
+      "sha256": "3d7cc8ae2f5ff490b37a346b29abee8c1cd9a45859902a8b9f42a4e08fec2196"
+    }
+  },
+  "lessons": [
+    {
+      "no": "001",
+      "unit": "u01",
+      "unit_label": "Unit 1: KAMI SUKA SAYUR",
+      "title": "Nyanyian dua tempo",
+      "assets": {
+        "docx": {
+          "bytes": 38052,
+          "sha256": "45b26498fcc99b8a865b7d8c38160e59b398bf32d625845086f557c3a8148200"
+        },
+        "pdf": {
+          "bytes": 57176,
+          "sha256": "6d4f85e935b04da3572c804d8ed065ecd7679a465742982464a03f90786b5a02"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "002",
+      "unit": "u01",
+      "unit_label": "Unit 1: KAMI SUKA SAYUR",
+      "title": "Mengecam dan melakukan tempo",
+      "assets": {
+        "docx": {
+          "bytes": 38088,
+          "sha256": "5296a50028eddc92a9338fbe9a8f2e20aca499255b2b0fb01b6a18d53745b8af"
+        },
+        "pdf": {
+          "bytes": 57196,
+          "sha256": "b86e8f6defa8e40c7dc0b2ec9e0226f22af9b043e985c10e9a073854305e62dc"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "003",
+      "unit": "u01",
+      "unit_label": "Unit 1: KAMI SUKA SAYUR",
+      "title": "Bunyi daripada Bahan Improvisasi",
+      "assets": {
+        "docx": {
+          "bytes": 38169,
+          "sha256": "778030f1724782d4c1795eccb2a4665a9ffee0bf577e2a5924598a7eef2045d1"
+        },
+        "pdf": {
+          "bytes": 55994,
+          "sha256": "332c14b477366e62af80f7c38da9ab7d39809711e7236b6eacec2c2e2308a6d8"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "004",
+      "unit": "u02",
+      "unit_label": "Unit 2: BERSIH PASTI CANTIK",
+      "title": "Postur dan pic nyanyian",
+      "assets": {
+        "docx": {
+          "bytes": 38080,
+          "sha256": "0f410e6d77db301906ec72e0b8ae04a3dba2743097b4eaae897500d47098b650"
+        },
+        "pdf": {
+          "bytes": 57235,
+          "sha256": "67c30765a749c9d7d3a02b0d8c567c4ac864051563843cde50ee2b9b87629c70"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "005",
+      "unit": "u02",
+      "unit_label": "Unit 2: BERSIH PASTI CANTIK",
+      "title": "Cipta dan main corak irama",
+      "assets": {
+        "docx": {
+          "bytes": 38101,
+          "sha256": "4d631743324994395d0bb393a8d3de2697c2468a9325aaa7b3822475da0dd313"
+        },
+        "pdf": {
+          "bytes": 57239,
+          "sha256": "ff1ae53713b39f250a97bc560c0fc92dd6f9c3b6903a674f10a4a9dfd1a5d7c4"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "006",
+      "unit": "u03",
+      "unit_label": "Unit 3: SAYA JUARA",
+      "title": "Ajuk pic langkah demi langkah",
+      "assets": {
+        "docx": {
+          "bytes": 38080,
+          "sha256": "9590eb6700dedf0376b96ba1121fce6507196019b72fa5faa6659cee935a428e"
+        },
+        "pdf": {
+          "bytes": 56900,
+          "sha256": "bc39d7b6e0ea9acf593f3c58b803096bc5981fdc4090e2545ade1e7856b9ff96"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "007",
+      "unit": "u03",
+      "unit_label": "Unit 3: SAYA JUARA",
+      "title": "Orkes sorak daripada bahan terpakai",
+      "assets": {
+        "docx": {
+          "bytes": 38151,
+          "sha256": "4dec9881b154771adae3bd3cd8bbca12baf7345069bf28a421ea0aab4c1aba12"
+        },
+        "pdf": {
+          "bytes": 57268,
+          "sha256": "16e4d71b7f740591c0cb9870dd5bf37571f1407047b70719606995fac0d05e41"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "008",
+      "unit": "u03",
+      "unit_label": "Unit 3: SAYA JUARA",
+      "title": "Tempo dan kontur melodi",
+      "assets": {
+        "docx": {
+          "bytes": 38164,
+          "sha256": "d1f46fbc747c1c456251524a36133cc0502640046b308c624a613ff4b04799a8"
+        },
+        "pdf": {
+          "bytes": 57493,
+          "sha256": "1b1b79cab2645b6a466c6986048ce4f2d2ddd1d237622e6946a92d9a524b1418"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "009",
+      "unit": "u04",
+      "unit_label": "Unit 4: PUSING GASING PUSING",
+      "title": "Nyanyian pusingan gasing",
+      "assets": {
+        "docx": {
+          "bytes": 38109,
+          "sha256": "999fbfbe67f08a6f3d9c78468365fa14baadf85f686fa964125571071fb369f3"
+        },
+        "pdf": {
+          "bytes": 57173,
+          "sha256": "66e05312f3ffbd5cfba53867dcc58fd9170c22e1e62cd6011fb4fb413f2053b5"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "010",
+      "unit": "u04",
+      "unit_label": "Unit 4: PUSING GASING PUSING",
+      "title": "Eksplorasi bunyi gasing",
+      "assets": {
+        "docx": {
+          "bytes": 38079,
+          "sha256": "737189859070512edad2c3f229bde15f03ba82befcd37c12d8f8a6bcf1ac108e"
+        },
+        "pdf": {
+          "bytes": 56843,
+          "sha256": "b9e5d126b74b7b0a513600dced51fb7243769fe7101c9a2c4144053338a507a8"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "011",
+      "unit": "u04",
+      "unit_label": "Unit 4: PUSING GASING PUSING",
+      "title": "Detik dan corak skor ikon",
+      "assets": {
+        "docx": {
+          "bytes": 38092,
+          "sha256": "15a3c1f083c21a0782e0473ad5856fffcd877965ecc3c3ce10da5096541d5dbe"
+        },
+        "pdf": {
+          "bytes": 57268,
+          "sha256": "19d74222d08f25c754f4fc95a3b0f48c5e1bfc4e531f2c9539a0102045dc9b54"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "012",
+      "unit": "x2cda773a31ab",
+      "unit_label": "Projek Seni Muzik 1",
+      "title": "Merancang Projek Seni Muzik 1",
+      "assets": {
+        "docx": {
+          "bytes": 38036,
+          "sha256": "8aa85b982f4fa646c40b975a0e327bcde5b0de0cd1ef2b215c1352852880fa78"
+        },
+        "pdf": {
+          "bytes": 56727,
+          "sha256": "084b0759ba8981c1b1b40a80c3593d77da3490a6871dfdd89be3aef96dcbf1ed"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "013",
+      "unit": "x2cda773a31ab",
+      "unit_label": "Projek Seni Muzik 1",
+      "title": "Mempersembahkan Projek Seni Muzik 1",
+      "assets": {
+        "docx": {
+          "bytes": 38082,
+          "sha256": "18fb2ab009d14d5d6f6ebf5f165995b82f75ccbc015743d44294f4e4ce961a70"
+        },
+        "pdf": {
+          "bytes": 56934,
+          "sha256": "95b51163e52122e16259f95fbc0de53817b0aa88eae618fefbf1d57da4a532b6"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "014",
+      "unit": "u05",
+      "unit_label": "Unit 5: BERSUKAN BADAN SIHAT",
+      "title": "Perkusi mengikut tempo sukan",
+      "assets": {
+        "docx": {
+          "bytes": 38068,
+          "sha256": "fce03887116157f8fb54af7ab03dd4246a3966d4ded5c18bf7a8879d7875976c"
+        },
+        "pdf": {
+          "bytes": 56707,
+          "sha256": "5447fcf2b382542adcc2bf7dfa0de084844b5b5ddb8c7a201b694bb7ccd320a1"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "015",
+      "unit": "u05",
+      "unit_label": "Unit 5: BERSUKAN BADAN SIHAT",
+      "title": "Corak sorakan perlawanan",
+      "assets": {
+        "docx": {
+          "bytes": 38083,
+          "sha256": "9e10b7b95d1ee43dbf5042901016eaf5e9b659fbdbfaf1b495d1ad8aab5beb7b"
+        },
+        "pdf": {
+          "bytes": 57408,
+          "sha256": "65be7e62eb8a5d41a98342c8c988308053e7c55a8c572fd0a713069004606e56"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "016",
+      "unit": "u05",
+      "unit_label": "Unit 5: BERSUKAN BADAN SIHAT",
+      "title": "Apresiasi iringan tarian singa",
+      "assets": {
+        "docx": {
+          "bytes": 38149,
+          "sha256": "ea0c35294856135735bd935849e63ae12ca7dfcd98a080527123872bbf8c9308"
+        },
+        "pdf": {
+          "bytes": 57098,
+          "sha256": "46157cd5319a40a2eca4d6778094c239ae81b6086302ae13ba4847b09b8bf9c6"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "017",
+      "unit": "u06",
+      "unit_label": "Unit 6: CANTIK MENAWAN",
+      "title": "Dengar tempo, nyanyi kontur",
+      "assets": {
+        "docx": {
+          "bytes": 38155,
+          "sha256": "37b71a5365a770aaf548c8d4752a1ef4153834b63fdc56ce061897a9db899fc5"
+        },
+        "pdf": {
+          "bytes": 57979,
+          "sha256": "1eb480d952627c597e412aa6431855db095736bdef6a84fe85323937d5d0d853"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "018",
+      "unit": "u06",
+      "unit_label": "Unit 6: CANTIK MENAWAN",
+      "title": "Irama anyaman dua warna",
+      "assets": {
+        "docx": {
+          "bytes": 38078,
+          "sha256": "6fa4f0eac40c8acc86b7940202c3ef1e3f7155e5a51be6667861443c4fd63fa9"
+        },
+        "pdf": {
+          "bytes": 57468,
+          "sha256": "3da4a926576507324beabb432c1c9c820fab0a6542eb639158f5acdeccaa26c7"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "019",
+      "unit": "u06",
+      "unit_label": "Unit 6: CANTIK MENAWAN",
+      "title": "Ubah dan persembah corak irama",
+      "assets": {
+        "docx": {
+          "bytes": 38115,
+          "sha256": "7af148f93ff231ad1c48c796f261a996f29601f5e6f8a05b61f1eb5a74fa16e1"
+        },
+        "pdf": {
+          "bytes": 57290,
+          "sha256": "0ed9fc0e73bdaa6f97020b57cab0ffe32241a064d85f6a6c4ad4b9349746f7c7"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "020",
+      "unit": "u07",
+      "unit_label": "Unit 7: BURUNG KENEK-KENEK",
+      "title": "Bunyi sayap dan burung melalui bahan",
+      "assets": {
+        "docx": {
+          "bytes": 38092,
+          "sha256": "fc8763e7a4dbefc9441e0a035bab73701ee0e34f96bb1456562c72088aa821ef"
+        },
+        "pdf": {
+          "bytes": 56328,
+          "sha256": "3c4d125e89dccd41f7d7d27e4849f19c5b79bf4702d39c82abedbbe639d6130b"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "021",
+      "unit": "u07",
+      "unit_label": "Unit 7: BURUNG KENEK-KENEK",
+      "title": "Melodi pendek burung",
+      "assets": {
+        "docx": {
+          "bytes": 38062,
+          "sha256": "e55dba91e3844f2d538d8fe00e5a1637f903e5810a9ac28445f9473c6db15737"
+        },
+        "pdf": {
+          "bytes": 56998,
+          "sha256": "76eac2b16aa10a043d242c8c2d510e713d8b205b9f7cf7dbb462aa68b27add45"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "022",
+      "unit": "u07",
+      "unit_label": "Unit 7: BURUNG KENEK-KENEK",
+      "title": "Skor ikon panggilan burung",
+      "assets": {
+        "docx": {
+          "bytes": 38104,
+          "sha256": "c30bbd65e57a61b942806edf0a04d1a76be16c6faf534fb03da5af439272d433"
+        },
+        "pdf": {
+          "bytes": 56756,
+          "sha256": "8961a44ee0a925050294bf305c260f7cc277ef1ad0e331228c85cd33af72886a"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "023",
+      "unit": "u08",
+      "unit_label": "Unit 8: ULI-ULI TEMBIKAR",
+      "title": "Dua tempo dalam motif tembikar",
+      "assets": {
+        "docx": {
+          "bytes": 38150,
+          "sha256": "8e8c1a40f8ccd44f674194bd0f537ca0d7370e192ed7594aef5766c281f98e11"
+        },
+        "pdf": {
+          "bytes": 57806,
+          "sha256": "b2962bd26f4f6627e14982f5273a5e257cd601ba656a3e72ce8d46d2a8c16ae7"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "024",
+      "unit": "u08",
+      "unit_label": "Unit 8: ULI-ULI TEMBIKAR",
+      "title": "Mengekalkan tempo bersama rakan",
+      "assets": {
+        "docx": {
+          "bytes": 38073,
+          "sha256": "635374150dfec6f95a454f4d533ad85223e2391fed5218afd5f47547f7e1f619"
+        },
+        "pdf": {
+          "bytes": 56587,
+          "sha256": "479e24b93d0a8dda3ec56ddcc61b51e2d8a17e82d8d08213df03c44173bce4fa"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "025",
+      "unit": "u08",
+      "unit_label": "Unit 8: ULI-ULI TEMBIKAR",
+      "title": "Bunyi suasana bengkel tembikar",
+      "assets": {
+        "docx": {
+          "bytes": 38080,
+          "sha256": "cbf010c83223b8504c9abe928edbd516bb7cd76d8f009286b4dfdf5ec8c4098e"
+        },
+        "pdf": {
+          "bytes": 56631,
+          "sha256": "bd9e2f7a789b00743609970b372225187d5cd1b92ca375c2e810fe2b091e9ef4"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "026",
+      "unit": "xee7cb55d67b2",
+      "unit_label": "Projek Seni Muzik 2",
+      "title": "Merancang Projek Seni Muzik 2",
+      "assets": {
+        "docx": {
+          "bytes": 38068,
+          "sha256": "7b6de5e4d8087d1e4ffb24e03d9211ca7a1918d9a18f407db58847525ec55dc9"
+        },
+        "pdf": {
+          "bytes": 56799,
+          "sha256": "7c3fd85edc65f6d544d8e010bc1b202d3bec8735c1484585940458091e74b997"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "027",
+      "unit": "xee7cb55d67b2",
+      "unit_label": "Projek Seni Muzik 2",
+      "title": "Mempersembahkan Projek Seni Muzik 2",
+      "assets": {
+        "docx": {
+          "bytes": 38093,
+          "sha256": "0503d50c8eac64c0ac98ed29ab1dbf606f5aa26364d41821177d5fac62695742"
+        },
+        "pdf": {
+          "bytes": 57207,
+          "sha256": "cad824faca6c23f3aedc5d4f12e737a9fb266046c5e9c1c848d827a8b767d751"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "028",
+      "unit": "u09",
+      "unit_label": "Unit 9: JALAN-JALAN KE TAMAN RAMA-RAMA",
+      "title": "Pertukaran tempo di taman",
+      "assets": {
+        "docx": {
+          "bytes": 38096,
+          "sha256": "5dc056ea5953e074d586161ef78911b1233600e6fe46b4f21d48cd1ab24efd21"
+        },
+        "pdf": {
+          "bytes": 57006,
+          "sha256": "b08fc54b673d551ab9805fd132a1ba71d7f3db7741f5f82fe1de9b53e84444d5"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "029",
+      "unit": "u09",
+      "unit_label": "Unit 9: JALAN-JALAN KE TAMAN RAMA-RAMA",
+      "title": "Gerak cepat dan lambat di taman",
+      "assets": {
+        "docx": {
+          "bytes": 38063,
+          "sha256": "0df292e8b37b6d99e981caefeab969037276860fce745c0be8589f916ca6b8d9"
+        },
+        "pdf": {
+          "bytes": 56680,
+          "sha256": "9bd3dd46fd793f333fb93a4637122dcb7a562fdc4ec231a24face4a3821f0926"
+        }
+      },
+      "batch": "08"
+    },
+    {
+      "no": "030",
+      "unit": "u09",
+      "unit_label": "Unit 9: JALAN-JALAN KE TAMAN RAMA-RAMA",
+      "title": "Apresiasi iringan kulintangan",
+      "assets": {
+        "docx": {
+          "bytes": 38214,
+          "sha256": "12d2f8a2d9e239c3de6d85186c421c9caabb9063523af3086c309736d5961a38"
+        },
+        "pdf": {
+          "bytes": 57317,
+          "sha256": "ac50313b8cbe03bbda9c5393161800f5f85651d0248ab08cc6b907c4e81ef7db"
+        }
+      },
+      "batch": "08"
+    },
+    {
+      "no": "031",
+      "unit": "u10",
+      "unit_label": "Unit 10: SEGARNYA AIR TERJUN",
+      "title": "Nyanyian aliran air",
+      "assets": {
+        "docx": {
+          "bytes": 38125,
+          "sha256": "c58c1fad7007bd9a75a7427346799584f68f8d27afe35af9ce7f7cfdf7cad9d3"
+        },
+        "pdf": {
+          "bytes": 57186,
+          "sha256": "fc0beddc338b945bb2b5ada43a4074b8d1dfd297361a5cdeb5a8de246189ce0e"
+        }
+      },
+      "batch": "08"
+    },
+    {
+      "no": "032",
+      "unit": "u10",
+      "unit_label": "Unit 10: SEGARNYA AIR TERJUN",
+      "title": "Landskap bunyi air terjun",
+      "assets": {
+        "docx": {
+          "bytes": 38094,
+          "sha256": "4ded9efa140019d4eb109981f3405b0a09ff0d61a477e0c6c7931875a325a339"
+        },
+        "pdf": {
+          "bytes": 56484,
+          "sha256": "41a6dca9b05d35ed9c94be839393b713899d2faf8259f22b42ad21c6083d6891"
+        }
+      },
+      "batch": "08"
+    },
+    {
+      "no": "033",
+      "unit": "u10",
+      "unit_label": "Unit 10: SEGARNYA AIR TERJUN",
+      "title": "Apresiasi iringan Sumazau",
+      "assets": {
+        "docx": {
+          "bytes": 38207,
+          "sha256": "1316a29c53b5992d12dbee3a401256c34a6d184fb008faf38b9adc1e4b077054"
+        },
+        "pdf": {
+          "bytes": 57533,
+          "sha256": "ad5722cff07a5f95dc8d10490d28546168a56a41a2d3d94c15f77a54d502d33c"
+        }
+      },
+      "batch": "09"
+    },
+    {
+      "no": "034",
+      "unit": "x7435897c306c",
+      "unit_label": "Pengukuhan Akhir Tahun — Nyanyian dan Gerakan (cadangan)",
+      "title": "Gabung nyanyian dengan pergerakan",
+      "assets": {
+        "docx": {
+          "bytes": 38126,
+          "sha256": "3e04856c0d9af6ad4354302bdf4174e287ee8b4ce2711e78165cca362e304b99"
+        },
+        "pdf": {
+          "bytes": 57249,
+          "sha256": "460f9e576602e0daac7211f21719504583f387412497e537bcb69be8181f74ad"
+        }
+      },
+      "batch": "09"
+    },
+    {
+      "no": "035",
+      "unit": "xf230311c714f",
+      "unit_label": "Penilaian dan Refleksi Muzik Akhir Tahun (cadangan)",
+      "title": "Persembahan ciptaan dan ulasan muzik",
+      "assets": {
+        "docx": {
+          "bytes": 38229,
+          "sha256": "8afc7535a89406a6691cd4b9c528341f6c318b847da96eecd3f81cd54e43f118"
+        },
+        "pdf": {
+          "bytes": 57502,
+          "sha256": "12a025d087dfb8eeac5cdd1cd7e81ae57619238296caf4fafcc3addc01f59362"
+        }
+      },
+      "batch": "09"
+    }
+  ]
+}

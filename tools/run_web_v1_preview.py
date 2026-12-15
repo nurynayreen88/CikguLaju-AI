@@ -35,6 +35,22 @@ from web.unified_rph_web import create_blueprint as create_unified_rph_blueprint
 app.register_blueprint(create_unified_rph_blueprint())
 
 
+# The menu routes serve the same shell and never carry account or lesson data.
+# Native links can open or reload each menu without changing any API protections.
+_WEB_MENU_PATHS = frozenset(('panduan', 'profil', 'rph-pantas', 'sediakan-rph', 'set-zip-rph', 'rpt-2027', 'bayaran', 'dokumen-kurikulum', 'kalendar-akademik', 'lembaran-kerja', 'bbm-aktiviti', 'latihan-uasa', 'rekod-pbd', 'aktiviti-khas', 'komen', 'affiliate', 'pusat-admin', 'dashboard-harian', 'tugas-guru', 'transisi-tahun-1', 'chat-admin'))
+ 
+ 
+@app.get("/menu/<menu>", strict_slashes=False)
+def web_menu_page(menu):
+    if menu not in _WEB_MENU_PATHS:
+        return jsonify({"error": "Menu tidak dijumpai."}), 404
+    # Production adds the role-aware workspace and Transisi menu as decorators
+    # on the home endpoint. Exercise that same chain on each direct link.
+    response = app.make_response(app.view_functions["preview"]())
+    response.headers["X-Robots-Tag"] = "noindex"
+    return response
+
+
 @app.get("/")
 def preview():
     page = None
@@ -62,12 +78,36 @@ def preview():
         page = (page if page is not None else PREVIEW.read_text(encoding="utf-8")).replace(
             '<meta name="cikgulaju-alam-sjkc-enabled" content="0">',
             '<meta name="cikgulaju-alam-sjkc-enabled" content="1">', 1)
+    from web import kp2027_bm_sjkc_y1
+    if kp2027_bm_sjkc_y1.enabled():
+        page = (page if page is not None else PREVIEW.read_text(encoding="utf-8")).replace(
+            '<meta name="cikgulaju-bm-sjkc-enabled" content="0">',
+            '<meta name="cikgulaju-bm-sjkc-enabled" content="1">', 1)
+    from web import kp2027_tamil_sk_http
+    if kp2027_tamil_sk_http.enabled():
+        page = (page if page is not None else PREVIEW.read_text(encoding="utf-8")).replace(
+            '<meta name="cikgulaju-tamil-sk-enabled" content="0">',
+            '<meta name="cikgulaju-tamil-sk-enabled" content="1">', 1)
+    from web import kp2027_iban_sk_http
+    if kp2027_iban_sk_http.enabled():
+        page = (page if page is not None else PREVIEW.read_text(encoding="utf-8")).replace(
+            '<meta name="cikgulaju-iban-sk-enabled" content="0">',
+            '<meta name="cikgulaju-iban-sk-enabled" content="1">', 1)
+    from web import kp2027_bc_sjkc_http
+    if kp2027_bc_sjkc_http.enabled():
+        page = (page if page is not None else PREVIEW.read_text(encoding="utf-8")).replace(
+            '<meta name="cikgulaju-bc-sjkc-enabled" content="0">',
+            '<meta name="cikgulaju-bc-sjkc-enabled" content="1">', 1)
     if page is not None:
         response = app.response_class(page,mimetype="text/html")
     else:
         response = send_file(PREVIEW,mimetype="text/html",conditional=True)
     response.headers["Cache-Control"] = "no-store, private"
     return response
+
+
+from web.public_material_samples import bp as public_material_samples_bp
+app.register_blueprint(public_material_samples_bp)
 
 
 @app.get("/contoh-rph.pdf")
@@ -196,7 +236,7 @@ def options():
             return jsonify({"error": "invalid year"}), 400
         kind = request.args.get("kind", "")
         if kind not in ("subjects", "units", "pdp", "components",
-                        "bm-themes", "bm-units", "bm-topics", "bm-pdp"):
+                        "bm-themes", "bm-units", "bm-topics", "bm-pdp", "bm-unit-pdp"):
             return jsonify({"error": "invalid option kind"}), 400
         from web import native_telegram_ppki_client as ppki
         if request.args.get("curriculum") == "ppki" or request.args.get("subject") in ppki.SUBJECTS:
@@ -251,6 +291,17 @@ def options():
                 return jsonify({"error": f"Pilihan unit {school.LABEL} tidak sah"}), 400
             except school.NativeRPHUnavailable:
                 return jsonify({"error": f"Sumber PdP {school.LABEL} belum tersedia."}), 503
+        from web import kssr_bcsk_t2_reviewed as bcsk
+        if (request.args.get("subject") == bcsk.SUBJECT and kind in ("units", "pdp")):
+            if (year != 2 or request.args.get("component") or
+                    request.args.get("curriculum", "kssr") != "kssr"):
+                return jsonify({"error": "Pilihan Bahasa Cina SK tidak sah."}), 400
+            if not bcsk.ready(year):
+                return jsonify({"error": "Bahasa Cina SK belum diterbitkan."}), 503
+            unit = None if kind == "units" else request.args.get("unit", "")
+            if unit is not None and not any(o["value"] == unit for o in bcsk.choices()):
+                return jsonify({"error": "Unit Bahasa Cina SK tidak sah."}), 400
+            return jsonify(bcsk.choices(unit))
         # A versioned Web copy is opt-in and is never misrepresented as the
         # active Telegram database. Accounts/quota still use shared Supabase.
         catalog_mode = os.environ.get("CIKGULAJU_WEB_CATALOG_MODE", "telegram-api")
@@ -300,6 +351,10 @@ def options():
                             if row.get("value") == "ENGLISH" else row
                             for row in shared_subjects
                         ]
+                        if (year == 2 and request.args.get("curriculum", "kssr") == "kssr"
+                                and bcsk.ready(year)):
+                            items = [row for row in items if row.get("value") != bcsk.SUBJECT]
+                            items.append({"value": bcsk.SUBJECT, "label": bcsk.LABEL})
                         if year in (2, 3) and request.args.get("curriculum", "kssr") == "kssr":
                             # Preserve the original verified SK subject and offer DPK separately.
                             items = [{**row, "label": "Matematik SK"} if row.get("value") == "MATH" else row for row in items if row.get("value") != "MATH_DPK3"]
@@ -325,7 +380,10 @@ def options():
                                 list_rbt_units, NativeRPHUnavailable,
                             )
                             try:
-                                if list_rbt_units(year):
+                                from web import kssr_rbt_t4_reviewed as rbt4
+                                if rbt4.ready(year):
+                                    items.append({"value":"RBT","label":"Reka Bentuk dan Teknologi"})
+                                elif list_rbt_units(year):
                                     items.append({"value":"RBT","label":"Reka Bentuk dan Teknologi (DRAF)"})
                             except (NativeRPHUnavailable, ValueError):
                                 pass
@@ -343,6 +401,16 @@ def options():
                             from web.native_telegram_other_draft_client import (
                                 list_draft_units, NativeRPHUnavailable,
                             )
+                            from web import kssr_muzik_reviewed as music
+                            if music.ready(year):
+                                items = [row for row in items if row.get("value") != "MUZIK"]
+                                items.append({"value": "MUZIK", "label": "Pendidikan Muzik"})
+                            if year in range(2, 7):
+                                from web import kssr_arab_reviewed as arabic
+                                from web.english_rpt_2027_http import _has_paid_access
+                                if arabic.ready(year, account, _has_paid_access(account), config):
+                                    items = [row for row in items if row.get("value") != "ARAB"]
+                                    items.append({"value": "ARAB", "label": "Bahasa Arab"})
                             for draft_code, draft_label in (
                                 ("ARAB", "Bahasa Arab (DRAF)"),
                                 ("MUZIK", "Pendidikan Muzik (DRAF)"),
@@ -378,6 +446,9 @@ def options():
                         from web import bm_pkjr_catalogue_20261207 as pkjr
                         if kind == "bm-themes":
                             return jsonify(pkjr.append_theme(year, bm_release.add_themes(source, year)))
+                        if kind == "bm-unit-pdp":
+                            from web.bm_unit_options import unit_catalog
+                            return jsonify(unit_catalog(source, bm_release, pkjr, year, theme, unit))
                         if theme == pkjr.THEME:
                             return jsonify(pkjr.choices(year, kind, unit, topic))
                         if kind == "bm-units":
@@ -401,6 +472,9 @@ def options():
                         if year not in (4,5,6) or component not in (None,""):
                             return jsonify({"error":"Invalid RBT year/component"}), 400
                         try:
+                            from web import kssr_rbt_t4_reviewed as rbt4
+                            if rbt4.ready(year):
+                                return jsonify(rbt4.choices(None if kind=="units" else str(request.args.get("unit") or ""), year))
                             choices=(list_rbt_units(year) if kind=="units"
                                      else list_rbt_lessons(
                                          year,request.args.get("unit","")))
@@ -435,6 +509,17 @@ def options():
                         if year not in range(2,7) or component not in (None,""):
                             return jsonify({"error":"Invalid DRAF subject/year"}),400
                         try:
+                            if subject == "MUZIK":
+                                from web import kssr_muzik_reviewed as music
+                                if music.ready(year):
+                                    return jsonify(music.choices(
+                                        None if kind=="units" else str(request.args.get("unit") or ""), year))
+                            if subject == "ARAB":
+                                from web import kssr_arab_reviewed as arabic
+                                from web.english_rpt_2027_http import _has_paid_access
+                                if arabic.ready(year, account, _has_paid_access(account), config):
+                                    return jsonify(arabic.choices(
+                                        year, None if kind=="units" else str(request.args.get("unit") or "")))
                             choices=(list_draft_units(year,subject) if kind=="units"
                                      else list_draft_lessons(
                                          year,subject,request.args.get("unit","")))
@@ -933,4 +1018,3 @@ def preview_security_headers(response):
 
 if __name__ == "__main__":
     app.run(host="127.0.0.1", port=5055, debug=False)
-

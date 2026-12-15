@@ -760,3 +760,48 @@ class PpkiWebTest(unittest.TestCase):
         self.assertEqual(selection.status_code, 503)
         response = self.client.get("/api/rpt/2027/catalog")
         self.assertNotIn(ppki.RPT_CODE, [s["code"] for s in response.json["subjects"]])
+
+    def test_year_five_malay_routes_to_reviewed_local_catalog(self):
+        sample = [{"value": "1", "label": "Sayang Semua", "lessons": [
+            {"value": "001", "label": "Dengar dan respons", "formats": ["word", "pdf"]},
+        ]}]
+
+        def local(year, subject):
+            return sample if (year, subject) == (5, ppki.MALAY_SUBJECT) else []
+
+        with patch.object(ppki, "local_catalog", side_effect=local):
+            choices = self.client.get("/api/options", query_string={
+                "kind": "pdp", "year": 5, "subject": ppki.MALAY_SUBJECT, "unit": "1",
+            })
+            self.assertEqual(choices.status_code, 200)
+            self.assertEqual([row["value"] for row in choices.json], ["001"])
+            self.assertEqual(ppki.validate_selection(5, ppki.MALAY_SUBJECT, "1", "001")["value"], "001")
+            with self.assertRaises(ValueError):
+                ppki.validate_selection(5, ppki.MALAY_SUBJECT, "1", "999")
+    def test_kha_year_four_keeps_stable_jahitan_ids(self):
+        subject = "KEMAHIRAN_HIDUP_ASAS_PPKI"
+        sample = [{"value":"3","label":"Jahitan","lessons":[
+            {"value":f"{n:03d}","label":f"Jahitan {n}","formats":["word","pdf"]} for n in range(17,25)
+        ]}]
+        with patch.object(ppki, "local_catalog", side_effect=lambda y, s: sample if (y,s)==(4,subject) else []):
+            q = {"kind":"pdp","year":4,"subject":subject,"unit":"3"}
+            out = self.client.get("/api/options",query_string=q)
+            self.assertEqual(out.status_code,200)
+            self.assertEqual([z["value"] for z in out.json],[f"{n:03d}" for n in range(17,25)])
+            with self.assertRaises(ValueError):
+                ppki.validate_selection(4,subject,"3","016")
+
+
+    def test_year_six_malay_uses_reviewed_catalog_without_year_five_change(self):
+        sample = [{"value": "18", "label": "Mengurus Wang", "lessons": [
+            {"value": "141", "label": "Syair berjimat", "formats": ["word", "pdf"]},
+        ]}]
+        for year in (5, 6):
+            with patch.object(ppki, "local_catalog", side_effect=lambda y, s:
+                              sample if (y, s) == (year, ppki.MALAY_SUBJECT) else []):
+                query = {"kind": "pdp", "year": year, "subject": ppki.MALAY_SUBJECT, "unit": "18"}
+                response = self.client.get("/api/options", query_string=query)
+                self.assertEqual(response.status_code, 200)
+                self.assertEqual([x["value"] for x in response.json], ["141"])
+                with self.assertRaises(ValueError):
+                    ppki.validate_selection(year, ppki.MALAY_SUBJECT, "18", "142")

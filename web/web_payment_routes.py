@@ -42,6 +42,12 @@ def private_response(resp):
     return resp
 
 
+@bp.get("/api/web/rakan-price")
+def rakan_web_price():
+    """Stable public offer; no scheduled change after the owner's cancellation."""
+    return jsonify({"amount":"20.00", "switch_at":None})
+
+
 def _safe_host(value):
     parsed = urlsplit(value or "")
     if (parsed.scheme != "https" or not parsed.hostname or parsed.port is not None

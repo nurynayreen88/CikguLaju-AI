@@ -29,7 +29,10 @@ class UnifiedWebRPHTests(unittest.TestCase):
         self.assertEqual(set(SUBJECT_LABELS), {
             "ENGLISH", "BM", "MATH", "MATH_DPK3", "MATH_DLP", "MATH_SJKC", "MATH_SJKT",
             "SCIENCE", "SCIENCE_DLP", "PI",
-            "PJPK", "MORAL", "PSV", "SEJARAH", "ARAB", "MUZIK", "RBT", "PENGURUSAN_KEHIDUPAN_PPKI", "BAHASA_INGGERIS_PPKI", "BAHASA_MELAYU_PPKI",
+            "PJPK", "MORAL", "PSV", "SEJARAH", "ARAB", "BCSK", "MUZIK", "RBT", "PENGURUSAN_KEHIDUPAN_PPKI", "BAHASA_INGGERIS_PPKI", "BAHASA_MELAYU_PPKI",
+            "MATEMATIK_PPKI", "PENDIDIKAN_MORAL_PPKI", "PENDIDIKAN_JASMANI_PPKI",
+            "PENDIDIKAN_SENI_KREATIF_PPKI", "PENDIDIKAN_ISLAM_PPKI",
+            "PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI", "PENDIDIKAN_MUZIK_PPKI", "PENDIDIKAN_SAINS_SOSIAL_ALAM_SEKITAR_PPKI", "PENDIDIKAN_SENI_VISUAL_PPKI", "KEMAHIRAN_HIDUP_ASAS_PPKI",
         })
         self.assertEqual(sum(k.startswith("6/") for k in english_index()), 160)
         self.assertEqual(len(source_records(6, "ENGLISH")), 160)
@@ -43,6 +46,40 @@ class UnifiedWebRPHTests(unittest.TestCase):
         self.assertGreater(len(pk), 20)
         self.assertTrue(all(r["token"].startswith("p-2-PJ-") for r in pj))
         self.assertTrue(all(r["token"].startswith("p-2-PK-") for r in pk))
+
+    @patch("web.unified_rph_web._has_paid_access", return_value=True)
+    @patch("web.unified_rph_web._account", return_value=({"telegram_user_id": 123}, None))
+    def test_moral_m96_word_and_pdf_use_same_native_word(self, *_):
+        from docx import Document
+        from tests.test_moral_m96_web_reflection import _fixture, _selection
+        from web.moral_m96_reviewed_reflection import parts
+        from web.moral_rpt_rph_source import load_plan
+
+        row = source_records(2, "MORAL")[0]
+        args = {"year": 2, "subject": "MORAL", "unit": row["unit"], "lesson": row["token"]}
+
+        def read_reflection(raw):
+            doc = Document(BytesIO(raw))
+            self.assertIn("Kelas\t: 2 Cemerlang", doc.tables[0].cell(0, 1).text)
+            return doc.tables[3].cell(0, 1).text
+
+        def native(selected, fmt):
+            self.assertEqual(fmt, "word")
+            self.assertEqual(selected["selection"], "m96-2-001")
+            return _fixture(_selection(), reflection=selected["teacher"].get("reflection", "Sumber"))
+
+        with patch("web.native_telegram_rph_client.request_native_rph", side_effect=native), \
+                patch("web.rpt_word_master_remote.convert", return_value=b"%PDF-1.4 fixture") as convert:
+            word = self.client.get("/api/web/rph/word", query_string=args)
+            self.assertEqual(word.status_code, 200)
+            self.assertEqual(read_reflection(word.data), "\n".join(parts(load_plan(2, 1))))
+            pdf = self.client.get("/api/web/rph/pdf", query_string=args)
+            self.assertEqual(pdf.status_code, 200)
+            self.assertEqual(read_reflection(convert.call_args.args[0]), read_reflection(word.data))
+            manual = self.client.post("/api/web/rph/word", query_string=args,
+                                      json={"reflection": "Catatan guru.\nCatatan kedua."})
+            self.assertEqual(manual.status_code, 200)
+            self.assertEqual(read_reflection(manual.data), "Catatan guru.\nCatatan kedua.")
 
     def test_wrong_subject_year_and_unit_are_rejected(self):
         r = source_records(6, "ENGLISH")[0]

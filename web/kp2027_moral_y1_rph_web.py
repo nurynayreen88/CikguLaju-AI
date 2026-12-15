@@ -84,8 +84,12 @@ def render_pair(number, fields, *, converter_timeout=22):
     teacher = {"Kelas":parsed["Kelas:"], "Tarikh":parsed["Tarikh:"], "Masa":parsed["Masa:"],
                "Bil. Murid":parsed["Bil. Murid:"], "Refleksi":parsed["_reflection"]}
     target = BytesIO()
-    render_word(row, target, teacher)
+    house_order = os.getenv("CIKGULAJU_RPH_ORDER_KP2027_MORAL_SK", "0") == "1"
+    render_word(row, target, teacher, house_order=house_order)
     word = target.getvalue()
+    if house_order and os.getenv("CIKGULAJU_RPH_LINE_SPACING_KP2027_MORAL_SK") == "1":
+        from web.rph_table_spacing import apply_rph_line_spacing
+        word = apply_rph_line_spacing(word, line_spacing=1.4)
     pdf = rpt_word_master_remote.convert(word,1,timeout=converter_timeout)
     with fitz.open(stream=pdf,filetype="pdf") as d:
         page=d[0]
@@ -118,10 +122,15 @@ def check_production(*, full=True):
     except Exception as exc:
         log.warning("KP2027_MORAL_Y1_PILOT_PENDING %s",type(exc).__name__)
 
-def create_blueprint(*, sjkc=False, pj_sjkc=False, math_sjkc=False, alam_sjkc=False):
-    if sum((sjkc,pj_sjkc,math_sjkc,alam_sjkc))>1:
+def create_blueprint(*, sjkc=False, pj_sjkc=False, math_sjkc=False, alam_sjkc=False, bm_sjkc=False):
+    if sum((sjkc,pj_sjkc,math_sjkc,alam_sjkc,bm_sjkc))>1:
         raise ValueError("Choose only one SJKC edition")
-    if alam_sjkc:
+    if bm_sjkc:
+        from web import kp2027_bm_sjkc_y1 as textbook
+        bp=Blueprint("kp2027_bm_sjkc_y1_rph",__name__)
+        prefix="/api/kp2027/sjkc/tahun-1/bahasa-melayu-sjkc"
+        stem="CIKGULAJU_KP2027_BM_SJKC_T1"
+    elif alam_sjkc:
         from web import kp2027_alam_sjkc_y1 as textbook
         bp=Blueprint("kp2027_alam_sjkc_y1_rph",__name__)
         prefix="/api/kp2027/sjkc/tahun-1/alam-dan-manusia-sjkc"
@@ -141,8 +150,11 @@ def create_blueprint(*, sjkc=False, pj_sjkc=False, math_sjkc=False, alam_sjkc=Fa
         bp=Blueprint("kp2027_moral_sjkc_y1_rph" if sjkc else "kp2027_moral_y1_rph",__name__)
         prefix="/api/kp2027/sjkc/tahun-1/pendidikan-moral-sjkc" if sjkc else "/api/kp2027/sk/tahun-1/pendidikan-moral"
         stem="CIKGULAJU_KP2027_MORAL_SJKC_T1" if sjkc else "CIKGULAJU_KP2027_MORAL_Y1"
-    textbook_edition=sjkc or pj_sjkc or math_sjkc or alam_sjkc
-    flag=textbook.FLAG if textbook_edition else FLAG
+    textbook_edition=sjkc or pj_sjkc or math_sjkc or alam_sjkc or bm_sjkc
+    flag=textbook.FLAG if textbook_edition and not bm_sjkc else FLAG
+
+    def is_enabled():
+        return textbook.enabled() if bm_sjkc else os.getenv(flag)=="1"
     subject_label=textbook.LABEL if textbook_edition else "Pendidikan Moral KP2027"
 
     @bp.after_request
@@ -171,7 +183,7 @@ def create_blueprint(*, sjkc=False, pj_sjkc=False, math_sjkc=False, alam_sjkc=Fa
 
     @bp.get(prefix+"/available")
     def available():
-        if os.getenv(flag)!="1":
+        if not is_enabled():
             return error(f"RPH {subject_label} belum diaktifkan.",503,"PILOT_DISABLED")
         _,_,denied=account_for_request()
         if denied is not None:return denied
@@ -179,7 +191,7 @@ def create_blueprint(*, sjkc=False, pj_sjkc=False, math_sjkc=False, alam_sjkc=Fa
             if textbook_edition:
                 rows=textbook.inventory()
                 return jsonify({"lessons":sorted(rows),"items":textbook.public_items(rows),
-                    "source":"kp2027-alam-sjkc-y1-textbook" if alam_sjkc else "kp2027-math-sjkc-y1-textbook" if math_sjkc else "kp2027-pj-sjkc-y1-textbook" if pj_sjkc else "kp2027-moral-sjkc-y1-textbook","label":textbook.LABEL,
+                    "source":"kp2027-bm-sjkc-y1-curriculum" if bm_sjkc else "kp2027-alam-sjkc-y1-textbook" if alam_sjkc else "kp2027-math-sjkc-y1-textbook" if math_sjkc else "kp2027-pj-sjkc-y1-textbook" if pj_sjkc else "kp2027-moral-sjkc-y1-textbook","label":textbook.LABEL,
                     "academic_status":"SEMAKAN PELAKSANAAN"})
             rows={n:row for n,row in inventory().items() if released(n)}
         except (ValueError,KeyError,OSError):
@@ -190,7 +202,7 @@ def create_blueprint(*, sjkc=False, pj_sjkc=False, math_sjkc=False, alam_sjkc=Fa
 
     @bp.post(prefix+"/download")
     def download():
-        if os.getenv(flag)!="1":
+        if not is_enabled():
             return error(f"RPH {subject_label} belum diaktifkan.",503,"PILOT_DISABLED")
         if request.headers.get("Origin")!=ORIGIN:
             return error("Permintaan mesti daripada Web CikguLaju.",403,"ORIGIN_REQUIRED")
@@ -212,8 +224,12 @@ def create_blueprint(*, sjkc=False, pj_sjkc=False, math_sjkc=False, alam_sjkc=Fa
                 return error("Baki janaan tidak dapat disahkan.",503,"TRIAL_UNVERIFIED")
             if remaining==0:return error("10 janaan percuma telah habis.",403,"FREE_TRIAL_EXHAUSTED")
         try:
-            word,pdf=(textbook.render_pair if textbook_edition else render_pair)(number,{k:payload[k] for k in EXTRA_FIELDS if k in payload})
-            output=word if fmt=="word" else pdf
+            fields={k:payload[k] for k in EXTRA_FIELDS if k in payload}
+            if alam_sjkc and fmt=="word":
+                output=textbook.render_word(number,fields)
+            else:
+                word,pdf=(textbook.render_pair if textbook_edition else render_pair)(number,fields)
+                output=word if fmt=="word" else pdf
         except TeacherFieldError as exc:
             return error(str(exc),400,"INVALID_TEACHER_FIELDS")
         except Exception:

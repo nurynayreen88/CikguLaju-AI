@@ -1,0 +1,18 @@
+name: Sains unnumbered supplemental menu regression check
+on:
+  push:
+    branches: [qa/science-y23-supplement-menu-20261207]
+permissions:
+  contents: read
+jobs:
+  menu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tests/test_sains_y23_supplemental_menu_20261207.cjs

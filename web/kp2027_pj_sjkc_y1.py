@@ -1,11 +1,14 @@
 """Independent default-off textbook PJ SJKC adapter, loaded only on use."""
 from functools import lru_cache
 from io import BytesIO
+import os
 from web.kp2027_pilot_teacher_fields import parse_teacher_fields
 from web import rpt_word_master_remote
 
 FLAG="CIKGULAJU_KP2027_PJ_SJKC_Y1_ENABLED"
 RPT_FLAG="CIKGULAJU_KP2027_PJ_SJKC_Y1_RPT_ENABLED"
+ORDER_FLAG="CIKGULAJU_RPH_ORDER_KP2027_PJ_SJKC"
+BM_LAYOUT_FLAG="CIKGULAJU_RPH_BM_LAYOUT_KP2027_PJ_SJKC"
 CODE="pj_sjkc"
 LABEL="Pendidikan Jasmani SJKC"
 FILENAME="CIKGULAJU_KP2027_PJ_SJKC_T1_RPT"
@@ -39,8 +42,18 @@ def render_pair(number,fields,converter=None):
     out=BytesIO()
     b.rph_word(row,out,teacher)
     word=out.getvalue()
+    bm_layout=os.getenv(BM_LAYOUT_FLAG)=="1"
+    if bm_layout:
+        from web.kp2027_pj_sjkc_bm_layout import word_master
+        word=word_master(word,row,parsed)
+    elif os.getenv(ORDER_FLAG)=="1":
+        from web.kp2027_pj_sjkc_house_order import group_word_master
+        word=group_word_master(word)
     pdf=(converter or rpt_word_master_remote.convert)(word,1,timeout=28)
-    b.check_pdf(pdf,[row])
+    if bm_layout:
+        b.check_pdf(pdf,[row],bm_layout=True)
+    else:
+        b.check_pdf(pdf,[row])
     import fitz
     with fitz.open(stream=pdf,filetype="pdf") as d:
         text=b.norm(d[0].get_text())

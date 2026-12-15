@@ -1,0 +1,215 @@
+[
+  {
+    "value": "1",
+    "label": "Unit 1: Keluarga Saya",
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Dengar arahan, buat tindakan",
+        "textbook_ref": "Buku Teks hlm. 2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Dengar dan ceritakan semula mengikut turutan",
+        "textbook_ref": "Buku Teks hlm. 3",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "003",
+        "label": "PdP 3 · Baca satu suku kata tertutup",
+        "textbook_ref": "Buku Teks hlm. 4",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "004",
+        "label": "PdP 4 · Cantum dua suku kata tertutup",
+        "textbook_ref": "Buku Teks hlm. 5",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "005",
+        "label": "PdP 5 · Tanya dan jawab tentang rakan",
+        "textbook_ref": "Buku Teks hlm. 6",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "2",
+    "label": "Unit 2: Menziarahi Datuk",
+    "lessons": [
+      {
+        "value": "006",
+        "label": "PdP 6 · Lafazkan arahan dan permintaan",
+        "textbook_ref": "Buku Teks hlm. 7",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "007",
+        "label": "PdP 7 · Ceritakan semula lawatan keluarga",
+        "textbook_ref": "Buku Teks hlm. 8",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "008",
+        "label": "PdP 8 · Baca dua suku kata di kandang",
+        "textbook_ref": "Buku Teks hlm. 9",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "009",
+        "label": "PdP 9 · Baca bahagian tertutup dalam nama keluarga",
+        "textbook_ref": "Buku Teks hlm. 10",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "010",
+        "label": "PdP 10 · Salin perkataan satu suku kata tertutup",
+        "textbook_ref": "Buku Teks hlm. 11",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "011",
+        "label": "PdP 11 · Salin kata bersuku kata tertutup",
+        "textbook_ref": "Buku Teks hlm. 12",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "3",
+    "label": "Unit 3: Sayangi Keluarga",
+    "lessons": [
+      {
+        "value": "012",
+        "label": "PdP 12 · Ceritakan semula persediaan sambutan",
+        "textbook_ref": "Buku Teks hlm. 13",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "013",
+        "label": "PdP 13 · Baca suku kata tertutup dalam lagu",
+        "textbook_ref": "Buku Teks hlm. 14",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "014",
+        "label": "PdP 14 · Tulis suku kata tertutup berpandu situasi",
+        "textbook_ref": "Buku Teks hlm. 15",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "015",
+        "label": "PdP 15 · Tulis suku kata tertutup dalam label",
+        "textbook_ref": "Buku Teks hlm. 15",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "016",
+        "label": "PdP 16 · Semak penguasaan Tema Kekeluargaan",
+        "textbook_ref": "Buku Teks hlm. 16",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "4",
+    "label": "Unit 4: Kebun Sekolah",
+    "lessons": [
+      {
+        "value": "017",
+        "label": "PdP 17 · Dengar arahan di kebun sekolah",
+        "textbook_ref": "Buku Teks hlm. 18",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "018",
+        "label": "PdP 18 · Baca label satu suku kata di stor",
+        "textbook_ref": "Buku Teks hlm. 19",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "019",
+        "label": "PdP 19 · Baca dua suku kata tertutup di kebun",
+        "textbook_ref": "Buku Teks hlm. 20",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "020",
+        "label": "PdP 20 · Salin label hasil kebun",
+        "textbook_ref": "Buku Teks hlm. 21",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "021",
+        "label": "PdP 21 · Tanya tempat tinggal watak rekaan",
+        "textbook_ref": "Buku Teks hlm. 22",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]

@@ -1,4 +1,5 @@
 """Private KP2027 Pendidikan Moral Year 1 candidate print builder. Never grants access."""
+from copy import deepcopy
 import argparse
 import hashlib
 import json
@@ -53,7 +54,29 @@ def paragraph(cell, text, bold=False, first=False, size=11):
     r.font.size = Pt(size)
     return p
 
-def render_word(row, path, teacher=None):
+def _split_house_order(doc, table):
+    """Keep original Moral rows and existing table settings in the three house boxes."""
+    rows = tuple(table._tbl.findall(qn("w:tr")))
+    groups = ((0,1,2,3,4,10,11,12,13), (5,6,7), (8,9,14))
+    if len(rows) != 15:
+        raise ValueError("Unexpected Moral RPH layout")
+    for n, group in enumerate(groups):
+        if n:
+            gap = doc.add_paragraph()
+            fmt = gap.paragraph_format
+            fmt.space_before = fmt.space_after = Pt(0)
+            fmt.line_spacing = Pt(5)
+            table._tbl.addprevious(gap._p)
+        section = deepcopy(table._tbl)
+        for item in list(section.findall(qn("w:tr"))):
+            section.remove(item)
+        for index in group:
+            section.append(deepcopy(rows[index]))
+        table._tbl.addprevious(section)
+    table._tbl.getparent().remove(table._tbl)
+
+
+def render_word(row, path, teacher=None, *, house_order=False):
     teacher = teacher or {}
     doc = Document()
     doc.core_properties.title = row["title"]
@@ -86,14 +109,32 @@ def render_word(row, path, teacher=None):
     right = table.cell(0,2)
     shade(left,"EDE5F5")
     shade(right,"F4F7FA")
-    # Same hierarchy as the approved BM/Math/Alam/PJ sample.
-    paragraph(left,"PENDIDIKAN MORAL",bold=True,first=True,size=11)
-    paragraph(left,"Tahun 1",size=10)
-    paragraph(left,"Tajuk: "+row["title"],size=10)
-    paragraph(left,"Kandungan: "+row["content_standard"]["text"],size=10)
-    paragraph(right,"Maklumat PdP",bold=True,first=True,size=10)
-    for label in ("Kelas","Tarikh","Masa","Bil. Murid"):
-        paragraph(right, f"{label}: {teacher.get(label, '') or '________________'}",size=10)
+    def metadata_line(cell, label, value="", first=False, stop=65):
+        p = paragraph(cell, label+"\t:"+(" "+value if value else ""),
+                      first=first, size=10)
+        p.paragraph_format.tab_stops.add_tab_stop(Pt(stop))
+        p.paragraph_format.space_before = Pt(0)
+        p.paragraph_format.space_after = Pt(1)
+        p.paragraph_format.left_indent = Pt(stop+7)
+        p.paragraph_format.first_line_indent = Pt(-stop-7)
+    metadata_line(left, "Subjek", "Pendidikan Moral", True)
+    metadata_line(left, "Tahun", "1")
+    metadata_line(left, "Tajuk", row["title"])
+    metadata_line(left, "Kandungan", row["content_standard"]["text"])
+    p = paragraph(right,"Maklumat Kelas",bold=True,first=True,size=10)
+    p.paragraph_format.space_after = Pt(1)
+    day = teacher.get("Hari") or ""
+    if not day and teacher.get("Tarikh"):
+        from datetime import datetime
+        try:
+            weekday = datetime.strptime(teacher["Tarikh"], "%d/%m/%Y").weekday()
+        except ValueError:
+            pass
+        else:
+            day = ("Isnin", "Selasa", "Rabu", "Khamis", "Jumaat", "Sabtu", "Ahad")[weekday]
+    for label in ("Kelas","Tarikh","Hari","Masa","Bil. Murid"):
+        value = day if label == "Hari" else teacher.get(label,"") or ""
+        metadata_line(right, label, value, stop=62)
     def add(label, values):
         cells = table.add_row().cells
         for cell, width in zip(cells,(42,84,56)):
@@ -119,12 +160,20 @@ def render_word(row, path, teacher=None):
     add("Pengayaan",[(row["enrichment"],False)])
     for label,key in (("EMK","cross_curricular_element"),("PAK21","pak21"),("BBM","materials"),("Pentaksiran","assessment")):
         add(label,[(row[key],False)])
-    add("Refleksi",[(teacher.get("Refleksi") or row["reflection"],False)])
+    manual = teacher.get("Refleksi")
+    criterion = " ".join(row["success_criteria"].split())
+    reflection = manual or (criterion + "\nBilangan murid menguasai: "
+                            "\nBilangan murid belum menguasai:     Susulan: bimbingan mengikut aktiviti pemulihan.")
+    add("Refleksi",[(reflection,False)])
     for tr in table.rows:
         pr = tr._tr.get_or_add_trPr()
         pr.append(OxmlElement("w:cantSplit"))
         for cell in tr.cells:
             cell.vertical_alignment = WD_CELL_VERTICAL_ALIGNMENT.CENTER
+    if house_order:
+        _split_house_order(doc, table)
+        from web.rph_black_type import apply
+        apply(doc)
     doc.save(path)
 
 def normalized(text):

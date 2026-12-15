@@ -1,0 +1,638 @@
+{
+  "edition": "muzik-sk-t6-kssr-2027-v1",
+  "batches": {
+    "01": {
+      "bytes": 292387,
+      "sha256": "7c0835c5bbfcf473dfe20aeb6b4bab76f13831964ff48076b80f8c2db29d5b48"
+    },
+    "02": {
+      "bytes": 292070,
+      "sha256": "e17a31b96f1b1ec10d5cfed0e4162c7d7871cda2f97923064c4537b7b6e561cf"
+    },
+    "03": {
+      "bytes": 292762,
+      "sha256": "a90c1968ee847a2f7a00a2c271636c22aafe8d31d728a642d0f9340d89702da1"
+    },
+    "04": {
+      "bytes": 292441,
+      "sha256": "2c0482f8e57554106e4e191902f3e90d87f734348741f505200bcc167212f6e5"
+    },
+    "05": {
+      "bytes": 293454,
+      "sha256": "0d57fc71df2cb5c7db484151cdfb5be21a4f33a5431bb4873a4cd4d162c13a29"
+    },
+    "06": {
+      "bytes": 292144,
+      "sha256": "26126933d1fca975f4a49516c1b9fe5ef9ca49e844d39a6f5277346b2dc4346a"
+    },
+    "07": {
+      "bytes": 292820,
+      "sha256": "e758ef65665e18306b272ee2d3f3c9c6b0f5cfb6b9779d02ca256414acb203a8"
+    },
+    "08": {
+      "bytes": 292601,
+      "sha256": "a94067bd246cf8d3599c745d0f16e0ac1ec0410533ae6307046265a1338a5ab7"
+    },
+    "09": {
+      "bytes": 220546,
+      "sha256": "7fb6f06405824e4ed2eef3fa6586bf7b6459cdaaed7f027ce4e1dbde25c1dd4b"
+    }
+  },
+  "lessons": [
+    {
+      "no": "001",
+      "unit": "u01",
+      "unit_label": "Unit 1: SETIA KAWAN",
+      "title": "Pic, tempo dan perubahan dinamik",
+      "assets": {
+        "docx": {
+          "bytes": 38192,
+          "sha256": "4f3b85157bc6c352e184d17bed9fe59b9fab8737195d5ae831de7a23b821845d"
+        },
+        "pdf": {
+          "bytes": 45051,
+          "sha256": "be8cfec2653f41d9683211702b2a03a95dc407874192072072b0b64f2c17b471"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "002",
+      "unit": "u01",
+      "unit_label": "Unit 1: SETIA KAWAN",
+      "title": "Perkusi berlapis daripada skor",
+      "assets": {
+        "docx": {
+          "bytes": 38194,
+          "sha256": "0933eb9b7f2c391e2639b9d119578438d1468ac293ec792ad516ce051908ff54"
+        },
+        "pdf": {
+          "bytes": 45063,
+          "sha256": "4dbf90d8262e1e3855a5e05e77f5994855ced9cc5e153d47d4f6b9d9a43df013"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "003",
+      "unit": "u02",
+      "unit_label": "Unit 2: GERBANG ILMU",
+      "title": "Nyanyian Gerbang Ilmu: p dan f",
+      "assets": {
+        "docx": {
+          "bytes": 38185,
+          "sha256": "0d4b7b24b974046c42b65ecb8cdb30b894dd117532b778bed030c7f0df0b7c8a"
+        },
+        "pdf": {
+          "bytes": 45055,
+          "sha256": "d9e21f20eab70a9a0a3a7369b2560d9655811907a6e012ca03cad377876890f4"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "004",
+      "unit": "u02",
+      "unit_label": "Unit 2: GERBANG ILMU",
+      "title": "Cipta dan main jawapan melodi",
+      "assets": {
+        "docx": {
+          "bytes": 38139,
+          "sha256": "7100005d639cc2863ecd2113044d811642492279311c433114b18c15f3b35b8d"
+        },
+        "pdf": {
+          "bytes": 44936,
+          "sha256": "f1a73296f89bf48ea96fea5e9ecb4eb4ec111476c011e283c64df6bdd092eca0"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "005",
+      "unit": "u02",
+      "unit_label": "Unit 2: GERBANG ILMU",
+      "title": "Pergerakan bertema pada dua tempo",
+      "assets": {
+        "docx": {
+          "bytes": 38084,
+          "sha256": "306140943663cf9a65d8a7f120674494ce88da71257f01b24a6584e594563747"
+        },
+        "pdf": {
+          "bytes": 44849,
+          "sha256": "53f42f7ba012afbba83ed0cf693da77c93b237ff5769c44784221c7066c606fe"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "006",
+      "unit": "u03",
+      "unit_label": "Unit 3: TUDUNG PERIUK",
+      "title": "Dinamik bertahap dalam satu frasa",
+      "assets": {
+        "docx": {
+          "bytes": 38161,
+          "sha256": "d3cf341fac5b1a11164d291160f3565831398aa7b51f75568c8b6de6edbbdb79"
+        },
+        "pdf": {
+          "bytes": 45027,
+          "sha256": "5428a331553bede371802dcf0a1cdba1a8b40d56666c3ac0e9bcf11720ab794f"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "007",
+      "unit": "u03",
+      "unit_label": "Unit 3: TUDUNG PERIUK",
+      "title": "Perkusi dengan rehat separuh detik",
+      "assets": {
+        "docx": {
+          "bytes": 38173,
+          "sha256": "38d686d5a7600e9ffae7ee1b07d07098ae4a0e6ed696ea662c5dfea7270aed23"
+        },
+        "pdf": {
+          "bytes": 45090,
+          "sha256": "478a94f26bb6527457db3e21d5c3b16f3cfe567611c124aec2006a3c2e9c7c13"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "008",
+      "unit": "u03",
+      "unit_label": "Unit 3: TUDUNG PERIUK",
+      "title": "Melodi dua bar dan persembahan",
+      "assets": {
+        "docx": {
+          "bytes": 38148,
+          "sha256": "e6a6b27a0515c748ac74322bdfaf092c973c81f8abe1c325974005d609e2e387"
+        },
+        "pdf": {
+          "bytes": 44983,
+          "sha256": "0cd51f4243021907491279477410487456259b7cc151fc71a04752af98fffdcc"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "009",
+      "unit": "u04",
+      "unit_label": "Unit 4: RANGKAIAN GLOBALISASI",
+      "title": "Stesen nyanyian dinamik dan rekoder",
+      "assets": {
+        "docx": {
+          "bytes": 38293,
+          "sha256": "a9261d5d60f91c61d8affe73e4d464faccfae0ad828e75c5835a9a9ef867f2be"
+        },
+        "pdf": {
+          "bytes": 45324,
+          "sha256": "d4f4972e743e10940dc351ff325c4f7d6a1fc07c1960a7e111b0dad807d5f462"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "010",
+      "unit": "u04",
+      "unit_label": "Unit 4: RANGKAIAN GLOBALISASI",
+      "title": "Kontur dalam ciptaan melodi dua bar",
+      "assets": {
+        "docx": {
+          "bytes": 38163,
+          "sha256": "5432071336b10b5d0f599fbbaee27ef2d097eb30629fa5753e7d6a8d4ae96eda"
+        },
+        "pdf": {
+          "bytes": 44975,
+          "sha256": "ae9c8c33a33a844a880c2cae05836041e6374129c52921d6125cea961314d81c"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "011",
+      "unit": "u04",
+      "unit_label": "Unit 4: RANGKAIAN GLOBALISASI",
+      "title": "Apresiasi zaman Classical",
+      "assets": {
+        "docx": {
+          "bytes": 38192,
+          "sha256": "f9f5f175511b7eacf5295bb10667f40d0cf33aa80f03c9f05c0f065d8a9f3b77"
+        },
+        "pdf": {
+          "bytes": 45106,
+          "sha256": "fb8231da2e9263270d1cff752d2fb4b7e9e14b503ecb9e9cc44f692b989e8898"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "012",
+      "unit": "xb013a5467a67",
+      "unit_label": "Projek Seni Muzik 1 — Perancangan",
+      "title": "Rancangan dan persediaan Projek Seni Muzik 1",
+      "assets": {
+        "docx": {
+          "bytes": 38141,
+          "sha256": "7f0a4ab0bbf641af7144c2dbe5d6ef7d702acd3acfa7c8fa05fd4ba88c4651d6"
+        },
+        "pdf": {
+          "bytes": 44984,
+          "sha256": "d1c48dddcd17c4152fa741def0d11eca98f83810607e7adbbef1434fde402950"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "013",
+      "unit": "xcd3d92a921db",
+      "unit_label": "Projek Seni Muzik 1 — Persembahan",
+      "title": "Sedia dan persembah Projek Seni Muzik 1",
+      "assets": {
+        "docx": {
+          "bytes": 38149,
+          "sha256": "3e14d2f38f61810ea10ada97a748438253771e3ff25396dba3c7e7a642154c43"
+        },
+        "pdf": {
+          "bytes": 44883,
+          "sha256": "161b4a83b26bf4c76d411d459bcf35e7a1bd8952b0d3d32478fa6a0312d6a402"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "014",
+      "unit": "u05",
+      "unit_label": "Unit 5: MIKROORGANISMA",
+      "title": "Nyanyian Mikroorganisma: p dan f",
+      "assets": {
+        "docx": {
+          "bytes": 38176,
+          "sha256": "3124cdf3d1fc5ebd914d1d5e506573b6e364be5b0f68c8cc4f5c6e3254191b39"
+        },
+        "pdf": {
+          "bytes": 45089,
+          "sha256": "726cdfe426275ee9f17596851ed1e6a363c64d7dd9933a15f04f046eb2c47310"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "015",
+      "unit": "u05",
+      "unit_label": "Unit 5: MIKROORGANISMA",
+      "title": "Rekoder not rendah C/D dan melodi kaunter",
+      "assets": {
+        "docx": {
+          "bytes": 38237,
+          "sha256": "b3be007c5d836d57ed9a134ae8ffd641f4a7c5bebada014ef7852422a7b3e9b5"
+        },
+        "pdf": {
+          "bytes": 45183,
+          "sha256": "d754bd7cbc3dc1509413d665cbfbb282d051f9c9571a88250975126b4fa80727"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "016",
+      "unit": "u06",
+      "unit_label": "Unit 6: MEMORI INDAH",
+      "title": "Pic, tempo dan decrescendo",
+      "assets": {
+        "docx": {
+          "bytes": 38170,
+          "sha256": "6568efab8484e5ce350a543bb6d4732e204cc6be4fc621049ded3fcd37702d40"
+        },
+        "pdf": {
+          "bytes": 45018,
+          "sha256": "a353d44c12a73b2d2a618ed4ab69b5b30b29591c15c16970039d64b96647591f"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "017",
+      "unit": "u06",
+      "unit_label": "Unit 6: MEMORI INDAH",
+      "title": "Rekoder pada skor utama dan kaunter",
+      "assets": {
+        "docx": {
+          "bytes": 38244,
+          "sha256": "41ec1da22bce9f75c04400f5aa782f961f101912761f99ab0d3305c984830ec3"
+        },
+        "pdf": {
+          "bytes": 45177,
+          "sha256": "2461afac6c7af3d19ed317fd8c2bab18591fb51d2c9819a26fd162608058268e"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "018",
+      "unit": "u06",
+      "unit_label": "Unit 6: MEMORI INDAH",
+      "title": "Not bertitik dan gerak bertema kenangan",
+      "assets": {
+        "docx": {
+          "bytes": 38204,
+          "sha256": "eec83cd85437648c2dd798c33327244c485926725fa2b226d2f48a8c3866a142"
+        },
+        "pdf": {
+          "bytes": 45240,
+          "sha256": "e71273fdcc1355042cfba766cbd82135289c3e888add2fcabbea1473de75b3b1"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "019",
+      "unit": "u07",
+      "unit_label": "Unit 7: PUTERI LEGENDA LANGKAWI",
+      "title": "Fermata dan dinamik pada skor nyanyian",
+      "assets": {
+        "docx": {
+          "bytes": 38264,
+          "sha256": "5392b94c5b391db440a9be21833dbbc184f42526bc970596ab294afa7a39bcb1"
+        },
+        "pdf": {
+          "bytes": 45364,
+          "sha256": "d0c28ac32e0fcef57c0a78b5374e2451f7c088ce280a6538bd92511df9c284b2"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "020",
+      "unit": "u07",
+      "unit_label": "Unit 7: PUTERI LEGENDA LANGKAWI",
+      "title": "Skor perkusi dengan bunyi beransur kuat",
+      "assets": {
+        "docx": {
+          "bytes": 38200,
+          "sha256": "a091d1f823b2e5a1e733d9c3034af334116bf6289a53c982bc8503d9f487ba5c"
+        },
+        "pdf": {
+          "bytes": 45173,
+          "sha256": "5cfeaf7c3509ce8f855a30b57331f377d7c7abe5fcd8f0ca28ac9e6ef47b100d"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "021",
+      "unit": "u07",
+      "unit_label": "Unit 7: PUTERI LEGENDA LANGKAWI",
+      "title": "Dinamik perkusi dalam ensembel",
+      "assets": {
+        "docx": {
+          "bytes": 38198,
+          "sha256": "082100a034c4ee7860e5c5ae9b6e553f9eb8cf21f5a4030dbda2c05abb838362"
+        },
+        "pdf": {
+          "bytes": 45143,
+          "sha256": "3a4ae40837dd18b87e50a3b9811aae90daa92b3414974e0496ae2498b8e44bb3"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "022",
+      "unit": "u08",
+      "unit_label": "Unit 8: WARNA WARNI MALAYSIA",
+      "title": "Nyanyian Warna-warni Malaysia",
+      "assets": {
+        "docx": {
+          "bytes": 38113,
+          "sha256": "90769c22c66f48a7e0d8e6b25239bcad375c4566e61ea8d4a591238540fa695a"
+        },
+        "pdf": {
+          "bytes": 44949,
+          "sha256": "b299415bd39108231a8bce0e491e7ea9bf3b3ce8844c92f9420652cdf4a8794d"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "023",
+      "unit": "u08",
+      "unit_label": "Unit 8: WARNA WARNI MALAYSIA",
+      "title": "Pergerakan bertema kepelbagaian",
+      "assets": {
+        "docx": {
+          "bytes": 38109,
+          "sha256": "e7dc5753bbe2cae4aa72f16adbdd9134e52b8ddafea1fb0f2e25fd137af44e52"
+        },
+        "pdf": {
+          "bytes": 44894,
+          "sha256": "41d56260b5d13d8fd37d528bacbe056b1169d932afb62eb17bfd33517060cfb9"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "024",
+      "unit": "u08",
+      "unit_label": "Unit 8: WARNA WARNI MALAYSIA",
+      "title": "Cipta dan persembahkan jawapan dua bar",
+      "assets": {
+        "docx": {
+          "bytes": 38151,
+          "sha256": "1213c456af3aabb43a9d448dae886c75b1e303af2d754a84a2d06ea452ee31a9"
+        },
+        "pdf": {
+          "bytes": 45056,
+          "sha256": "5fca96da7e8f7d40c36cc14ff1bcb893ca7a063243c09b5efb22c540751568c0"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "025",
+      "unit": "u09",
+      "unit_label": "Unit 9: KELESTARIAN ALAM",
+      "title": "Nyanyian dinamik dan gerak bertema alam",
+      "assets": {
+        "docx": {
+          "bytes": 38239,
+          "sha256": "0a14e910d652c4b195923c1f8503f6b2a5f1fdea89050cca1185289343788304"
+        },
+        "pdf": {
+          "bytes": 45243,
+          "sha256": "46c99f12e65581a3d610b56572efbec900ea38a866abcefea829a0ead75d2f5d"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "026",
+      "unit": "x383ba5cd626a",
+      "unit_label": "Projek Seni Muzik 2 — Perancangan",
+      "title": "Pelan Projek Seni Muzik 2 dan nilai",
+      "assets": {
+        "docx": {
+          "bytes": 38177,
+          "sha256": "0ec947e858ba20c90db9ea05f7ddd7d116171cfb06730048fb37dadf4afdf43e"
+        },
+        "pdf": {
+          "bytes": 45024,
+          "sha256": "27c8018b6ec20a68a6cee68ce1724ab37f1fcf7533a13a1266b8d494cc922c9d"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "027",
+      "unit": "x1a0b9981da4b",
+      "unit_label": "Projek Seni Muzik 2 — Persembahan",
+      "title": "Persediaan dan persembahan Projek Seni Muzik 2",
+      "assets": {
+        "docx": {
+          "bytes": 38111,
+          "sha256": "1176b718114990f0a02b639d4beaf0fe42d7a888b36e2a38e255eaa4b3d90eee"
+        },
+        "pdf": {
+          "bytes": 44872,
+          "sha256": "c35057f557510f849c029ef1c87cdfe79a7e9dccfc544db547c40bc46653a22d"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "028",
+      "unit": "u09",
+      "unit_label": "Unit 9: KELESTARIAN ALAM",
+      "title": "Stesen rekoder dan dinamik perkusi",
+      "assets": {
+        "docx": {
+          "bytes": 38286,
+          "sha256": "4c9de9ad9fcaedcc374d298414c9d438a65c7d1f556a8aa5fbb7de3d8e549448"
+        },
+        "pdf": {
+          "bytes": 45320,
+          "sha256": "a19e9e77be1a4a1f50892e9dea2bce8398d3130dc868c398d040953c25b06ff4"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "029",
+      "unit": "u09",
+      "unit_label": "Unit 9: KELESTARIAN ALAM",
+      "title": "Teknik rekoder dan melodi kaunter",
+      "assets": {
+        "docx": {
+          "bytes": 38206,
+          "sha256": "f77b3637fb8acdff2f37b2c8898fa1d6b9d231cb8190c943c8da8e3d4f410d1f"
+        },
+        "pdf": {
+          "bytes": 45092,
+          "sha256": "2b66f933523a5859c4414f1da63defc75cc08c3e0ba15cb70a674f4483e968f4"
+        }
+      },
+      "batch": "08"
+    },
+    {
+      "no": "030",
+      "unit": "u10",
+      "unit_label": "Unit 10: RINDU",
+      "title": "Pic dan dinamik pada frasa Rindu",
+      "assets": {
+        "docx": {
+          "bytes": 38153,
+          "sha256": "b0359ae5712659078f7920d6dc0f9bc6d2688085451be42f0954bb4a14891cc2"
+        },
+        "pdf": {
+          "bytes": 44988,
+          "sha256": "6f203f5ff8e4364c53465bb63801a0b3be7bfe50893b74fb12d9558e06ec52d4"
+        }
+      },
+      "batch": "08"
+    },
+    {
+      "no": "031",
+      "unit": "u10",
+      "unit_label": "Unit 10: RINDU",
+      "title": "Pelan gerak bertema rindu",
+      "assets": {
+        "docx": {
+          "bytes": 38106,
+          "sha256": "bc4a286497da210c0086ea653742c046792f9b131d8bf482e68115ec8342c248"
+        },
+        "pdf": {
+          "bytes": 44871,
+          "sha256": "b6c254926a3cd0e40c7d77b9d6f7f27288c88d1545060c83dfd4f34a9a5ba55e"
+        }
+      },
+      "batch": "08"
+    },
+    {
+      "no": "032",
+      "unit": "u10",
+      "unit_label": "Unit 10: RINDU",
+      "title": "Rekoder dan perkusi berasaskan skor",
+      "assets": {
+        "docx": {
+          "bytes": 38278,
+          "sha256": "59c750809957889b190329df9a25aa3cd9aae3324d5a1885e3b5c73756255595"
+        },
+        "pdf": {
+          "bytes": 45388,
+          "sha256": "c0e89fcdfaa0d3f764ee07e3136908a7d75037063fb7411c1be1807b5327c91e"
+        }
+      },
+      "batch": "08"
+    },
+    {
+      "no": "033",
+      "unit": "u10",
+      "unit_label": "Unit 10: RINDU",
+      "title": "Ensembel Rindu: nyanyian, perkusi dan rekoder",
+      "assets": {
+        "docx": {
+          "bytes": 38414,
+          "sha256": "0b3ebfea58cb52fb1158463dd4734267499579a03487f3f18fc6f4c03029349d"
+        },
+        "pdf": {
+          "bytes": 45605,
+          "sha256": "7c81db165a612813603c3eaf53a7f9e3b3c5bee70999bc86bcf2cebdc37c704c"
+        }
+      },
+      "batch": "09"
+    },
+    {
+      "no": "034",
+      "unit": "x11c00a11b6c6",
+      "unit_label": "Pengukuhan Akhir Tahun — Rekoder Ensemble (cadangan)",
+      "title": "Pengukuhan rekoder dan kaunter",
+      "assets": {
+        "docx": {
+          "bytes": 38217,
+          "sha256": "e57bf7950d7494c79062094046dd9e8f40d7b1daf03c803d22afc7ecdf76b822"
+        },
+        "pdf": {
+          "bytes": 45113,
+          "sha256": "65fa457ac3dee7b4301fa54cec8d87e400c3b35c2752d0808da38df012549ef0"
+        }
+      },
+      "batch": "09"
+    },
+    {
+      "no": "035",
+      "unit": "xbd10925f120a",
+      "unit_label": "Penilaian dan Refleksi Akhir — Muzik Klasik Barat (cadangan)",
+      "title": "Ulang kaji apresiasi zaman Classical",
+      "assets": {
+        "docx": {
+          "bytes": 38266,
+          "sha256": "60af570b78de0d60d4fa6868306383d2e7b7b0d49c7ee2d9cdf1d9a11b7484b9"
+        },
+        "pdf": {
+          "bytes": 45246,
+          "sha256": "1f60562638eaf2760a63a9df328770d2ca8cceb4ada5c66e53242d622379a055"
+        }
+      },
+      "batch": "09"
+    }
+  ]
+}

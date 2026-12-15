@@ -15,6 +15,8 @@ from tools.import_materials_universal import PrivateStorage
 from web.rph_teacher_reflection import clean_reflection, valid_teacher_fields
 
 FLAG = "CIKGULAJU_UNIVERSAL_MATH_DELIVERY_YEARS"
+TYPE_FLAG = "CIKGULAJU_RPH_BLACK_TYPE_MATH_UNIVERSAL"
+ORDER_FLAG = "CIKGULAJU_RPH_ORDER_MATH_UNIVERSAL"
 LABELS = ("Kelas", "Tarikh", "Hari", "Masa", "Bilangan Murid")
 
 def eligible(year, subject, lesson, route):
@@ -33,7 +35,34 @@ def eligible(year, subject, lesson, route):
 def enabled(year):
     return str(year) in os.getenv(FLAG, "").split(",")
 
-def personalize(raw, teacher):
+def _compact_reviewed_math_tables(doc):
+    """Keep the 9.5 pt house font without splitting the known one-A4 master."""
+    from docx.oxml.ns import qn
+    if [len(t.rows) for t in doc.tables] != [1, 9, 4, 2]:
+        return
+    # Only the verified original 1.10 line spacing is tightened to 1.00.
+    # Table widths, padding, styles, text and reflections remain unchanged.
+    for s in doc.element.xpath(".//w:tbl//w:pPr/w:spacing"):
+        if s.get(qn("w:lineRule")) == "auto" and s.get(qn("w:line")) == "264":
+            s.set(qn("w:line"), "240")
+
+def _order_reviewed_math_fields(doc):
+    """Reorder only exact approved masters; unknown structures stay unchanged."""
+    shape = [len(t.rows) for t in doc.tables]
+    if shape not in ([1, 8, 4, 2], [1, 9, 4, 2]):
+        return
+    body = doc.tables[1]
+    labels = tuple(r.cells[0].text.strip() for r in body.rows)
+    common = ("Standard Kandungan", "Standard Pembelajaran", "Objektif Pembelajaran", "Kriteria Kejayaan")
+    if shape[1] == 9:
+        common += ("Pengetahuan Sedia Ada",)
+    if labels != common + ("Bahan Bantu Mengajar", "EMK / NILAI", "KBAT / PAK21", "Pentaksiran"):
+        return
+    rows = {r.cells[0].text.strip(): r for r in body.rows}
+    rows["Pentaksiran"]._tr.addprevious(rows["Bahan Bantu Mengajar"]._tr)
+
+
+def personalize(raw, teacher, *, year=None):
     from docx import Document
     if not valid_teacher_fields(teacher):
         raise ValueError("Invalid teacher fields")
@@ -41,7 +70,10 @@ def personalize(raw, teacher):
     day = ("Isnin", "Selasa", "Rabu", "Khamis", "Jumaat", "Sabtu", "Ahad")[date.fromisoformat(when).weekday()] if when else ""
     values = tuple(str(x or "") for x in (teacher["class"], when, day, teacher["time"], teacher["students"]))
     reflection = clean_reflection(teacher.get("reflection") or "")
-    if not any(values) and not reflection:
+    style = os.getenv(TYPE_FLAG, "1") == "1"
+    reorder = os.getenv(ORDER_FLAG, "0") == "1"
+    house_header = year in (2, 3, 4, 5, 6)
+    if not any(values) and not reflection and not style and not reorder and not house_header:
         return raw
     doc = Document(BytesIO(raw))
     fields = doc.tables[0].cell(0, 1).paragraphs
@@ -55,6 +87,15 @@ def personalize(raw, teacher):
         if row.cells[0].text.strip() != "Refleksi" or len(paragraphs) != 1 or len(paragraphs[0].runs) != 1:
             raise ValueError("Unexpected reflection panel")
         paragraphs[0].runs[0].text = reflection
+    if reorder:
+        _order_reviewed_math_fields(doc)
+    if style:
+        from web.rph_black_type import apply as apply_house_type
+        apply_house_type(doc)
+        _compact_reviewed_math_tables(doc)
+    if house_header:
+        from web.math_sk_house_header import align_reviewed_math_header
+        align_reviewed_math_header(doc, year)
     out = BytesIO()
     doc.save(out)
     return out.getvalue()
@@ -72,7 +113,7 @@ def render(year, lesson, fmt, teacher, *, authorize, storage=None, store=None, c
         raise MaterialUnavailable("Pair unavailable")
     storage = storage or PrivateStorage(secret)
     word = download(catalog, storage, prefix + "word", authorize,
-                    lambda key, raw: personalize(raw, teacher))
+                    lambda key, raw: personalize(raw, teacher, year=year))
     if fmt == "word":
         return BytesIO(word)
     if converter is None:
@@ -85,3 +126,4 @@ def render(year, lesson, fmt, teacher, *, authorize, storage=None, store=None, c
     if not isinstance(pdf, bytes) or not pdf.startswith(b"%PDF-"):
         raise MaterialUnavailable("Conversion failed")
     return BytesIO(pdf)
+

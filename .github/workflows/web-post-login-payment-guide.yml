@@ -1,0 +1,21 @@
+name: Web post-login payment guide browser QA
+on:
+  pull_request:
+    paths:
+      - 'web_v1_static_preview/index.html'
+      - 'web_v1_static_preview/web-payment.js'
+      - 'tests/test_web_post_login_payment_guide.py'
+      - '.github/workflows/web-post-login-payment-guide.yml'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: python -m unittest discover -s tests -p test_web_post_login_payment_guide.py -v

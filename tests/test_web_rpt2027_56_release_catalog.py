@@ -18,6 +18,10 @@ from web.rpt_2027_all_http import (
 
 class WebRPT2027FiftySixQA(unittest.TestCase):
     def setUp(self):
+        # The 56-source fixture builds only SK, SJK and DLP files.
+        extensions = patch("web.rpt_2027_all_http.PPKI_FIXED_RPT", {})
+        extensions.start()
+        self.addCleanup(extensions.stop)
         self.tmp=tempfile.TemporaryDirectory()
         self.root=Path(self.tmp.name)
         self.pdf=b"%PDF-"+b"x"*9000

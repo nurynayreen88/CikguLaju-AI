@@ -1,0 +1,27 @@
+name: Pendidikan Moral SK PPKI 30 and 60 min mobile gate
+on:
+  pull_request:
+    branches: [production/cikgulaju-web-20261105]
+    paths:
+      - web/ppki_pm_duration_release.py
+      - web/ppki_pm_duration_manifest.json
+      - web/ppki_kp2027_reference_v1.py
+      - web_v1_static_preview/index.html
+      - tests/test_ppki_pm_sk_duration_browser.py
+      - .github/workflows/ppki-pm-sk-duration-20261212.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  teacher-menu:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install 'playwright==1.55.0'
+          python -m playwright install --with-deps chromium
+      - run: python -m unittest discover -s tests -p test_ppki_pm_sk_duration_browser.py -v

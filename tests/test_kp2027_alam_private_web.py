@@ -8,7 +8,7 @@ import os
 from pathlib import Path
 import unittest
 from unittest.mock import patch
-from zipfile import ZipFile, ZIP_DEFLATED
+from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 from web import kp2027_alam_private_web as c
 
 
@@ -17,14 +17,14 @@ def sample(fmt='pdf',lesson=1):
     else:
         stream=BytesIO()
         with ZipFile(stream,'w',ZIP_DEFLATED) as z:
-            z.writestr('word/document.xml','<document>'+('A'*2800)+'</document>')
-            z.writestr('docProps/test.bin',bytes(range(256))*8)
+            z.writestr(ZipInfo('word/document.xml'),'<document>'+('A'*2800)+'</document>', compress_type=ZIP_DEFLATED)
+            z.writestr(ZipInfo('docProps/test.bin'),bytes(range(256))*8, compress_type=ZIP_DEFLATED)
         data=stream.getvalue()
         if len(data)<1000:
             stream=BytesIO()
             with ZipFile(stream,'w',ZIP_DEFLATED) as z:
-                z.writestr('word/document.xml', '<document>'+('A'*2800)+'</document>')
-                z.writestr('docProps/test.bin',bytes([x%251 for x in range(3000)]),compress_type=0)
+                z.writestr(ZipInfo('word/document.xml'), '<document>'+('A'*2800)+'</document>', compress_type=ZIP_DEFLATED)
+                z.writestr(ZipInfo('docProps/test.bin'),bytes([x%251 for x in range(3000)]),compress_type=0)
             data=stream.getvalue()
     return {'subject':'ALAM','kumpulan':'A','lesson':lesson,'format':fmt,
             'content_base64':base64.b64encode(data).decode('ascii'),'byte_size':len(data),

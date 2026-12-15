@@ -1,0 +1,203 @@
+[
+  {
+    "value": "1",
+    "label": "Unit 1: Penggunaan Teknologi",
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Kenal perkakasan, sistem dan aplikasi",
+        "textbook_ref": "Buku Teks hlm. 2–4",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Terangkan fungsi alat bantu komunikasi",
+        "textbook_ref": "Buku Teks hlm. 5–6",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "003",
+        "label": "PdP 3 · Jelaskan kegunaan Internet dan amal keselamatan",
+        "textbook_ref": "Buku Teks hlm. 7–10",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "004",
+        "label": "PdP 4 · Berinteraksi melalui ruang sosial kelas",
+        "textbook_ref": "Buku Teks hlm. 11–13",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "2",
+    "label": "Unit 2: Maklumat dan Komunikasi dalam Talian",
+    "lessons": [
+      {
+        "value": "005",
+        "label": "PdP 5 · Teroka teks, imej dan video daripada sumber terpilih",
+        "textbook_ref": "Buku Teks hlm. 16–19",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "006",
+        "label": "PdP 6 · Muat turun dan muat naik bahan latihan",
+        "textbook_ref": "Buku Teks hlm. 20–23",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "007",
+        "label": "PdP 7 · Hasilkan dokumentari digital ringkas",
+        "textbook_ref": "Buku Teks hlm. 24",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "008",
+        "label": "PdP 8 · Kongsi dokumentari kepada khalayak dibenarkan",
+        "textbook_ref": "Buku Teks hlm. 25–28",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "009",
+        "label": "PdP 9 · Bentangkan dokumentari secara interaktif",
+        "textbook_ref": "Buku Teks hlm. 29–30",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "3",
+    "label": "Unit 3: Multimedia",
+    "lessons": [
+      {
+        "value": "010",
+        "label": "PdP 10 · Fungsi ikon dan kelebihan PowerPoint",
+        "textbook_ref": "Buku Teks hlm. 32–35",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "011",
+        "label": "PdP 11 · Terangkan elemen multimedia interaktif",
+        "textbook_ref": "Buku Teks hlm. 36–38",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "012",
+        "label": "PdP 12 · Bangunkan slaid penyampaian interaktif",
+        "textbook_ref": "Buku Teks hlm. 39–43",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "013",
+        "label": "PdP 13 · Bentangkan PowerPoint interaktif",
+        "textbook_ref": "Buku Teks hlm. 43–46",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "4",
+    "label": "Unit 4: Penggunaan Data",
+    "lessons": [
+      {
+        "value": "014",
+        "label": "PdP 14 · Terangkan pangkalan data dan berikan contoh",
+        "textbook_ref": "Buku Teks hlm. 48–52",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "015",
+        "label": "PdP 15 · Tentukan jadual, rekod dan medan",
+        "textbook_ref": "Buku Teks hlm. 53–55",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "016",
+        "label": "PdP 16 · Lakar pangkalan data di atas kertas",
+        "textbook_ref": "Buku Teks hlm. 56–58",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "5",
+    "label": "Unit 5: Pengaturcaraan",
+    "lessons": [
+      {
+        "value": "017",
+        "label": "PdP 17 · Konsep dan bahasa pengaturcaraan",
+        "textbook_ref": "Buku Teks hlm. 60–63",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "018",
+        "label": "PdP 18 · Jejak peranti dan input–proses–output",
+        "textbook_ref": "Buku Teks hlm. 64–67",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "019",
+        "label": "PdP 19 · Bina dan uji program ringkas",
+        "textbook_ref": "Buku Teks hlm. 68–71",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]

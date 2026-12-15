@@ -1,0 +1,101 @@
+[
+  {
+    "value": "7",
+    "label": "Unit 7: Saya Sayang Ibu Bapa",
+    "lessons": [
+      {
+        "value": "019",
+        "label": "PdP 19 · Cara saya menunjukkan kasih sayang",
+        "textbook_ref": "Buku Teks hlm. 25–26",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "020",
+        "label": "PdP 20 · Kesan tindakan yang penyayang",
+        "textbook_ref": "Buku Teks hlm. 26–28",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "021",
+        "label": "PdP 21 · Lakonkan tindakan penyayang",
+        "textbook_ref": "Buku Teks hlm. 25–28",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "9",
+    "label": "Unit 9: Saya Berani Menyatakan Kehendak",
+    "lessons": [
+      {
+        "value": "025",
+        "label": "PdP 25 · Kenal cara menyatakan kehendak",
+        "textbook_ref": "Buku Teks hlm. 33, 35",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "026",
+        "label": "PdP 26 · Bila bercakap, orang boleh membantu",
+        "textbook_ref": "Buku Teks hlm. 34–35",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "027",
+        "label": "PdP 27 · Tunjukkan cara meminta, memilih dan menolak",
+        "textbook_ref": "Buku Teks hlm. 35–36",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "10",
+    "label": "Unit 10: Kejujuran",
+    "lessons": [
+      {
+        "value": "028",
+        "label": "PdP 28 · Sebut perlakuan jujur di rumah",
+        "textbook_ref": "Buku Teks hlm. 37–38, 40",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "029",
+        "label": "PdP 29 · Mengapa keluarga perlu bercakap benar?",
+        "textbook_ref": "Buku Teks hlm. 37–39",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "030",
+        "label": "PdP 30 · Lakonkan amalan jujur di rumah",
+        "textbook_ref": "Buku Teks hlm. 38–42",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]

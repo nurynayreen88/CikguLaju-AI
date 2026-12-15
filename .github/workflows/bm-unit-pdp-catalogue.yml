@@ -1,0 +1,27 @@
+name: BM unit PdP catalogue timing regression
+on:
+  push:
+    branches: [codex/bm-unit-pdp-latency-20261211]
+  pull_request:
+    paths:
+      - "web/bm_unit_options.py"
+      - "tests/test_bm_unit_options.py"
+      - "tests/test_bm_unit_options.cjs"
+      - ".github/workflows/bm-unit-pdp-catalogue.yml"
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: python -m unittest discover -s tests -p test_bm_unit_options.py
+      - run: python -m py_compile tools/run_web_v1_preview.py
+      - run: node tests/test_bm_unit_options.cjs

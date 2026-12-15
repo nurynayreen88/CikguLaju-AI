@@ -32,19 +32,23 @@ class TransisiReleaseTests(unittest.TestCase):
         for phrase in ["Transisi Tahun 1","RPT 2027","RPH Aktiviti Khas"]:self.assertIn(phrase,root)
         menu = self.c.get(m.BASE,query_string=dict(self.args,bahan="rph-pdf")).get_data(as_text=True)
         self.assertIn("RUANG GURU",menu)
-        for phrase in ("RPH Word","RPH PDF","Muat Turun Semua","Bank templat"):self.assertIn(phrase,menu)
+        for phrase in ("RPH Word","RPH PDF"):self.assertIn(phrase,menu)
+        self.assertNotIn("Muat Turun Semua",menu)
+        self.assertNotIn("Bank templat",menu)
         raw = BytesIO()
         with ZipFile(raw,"w") as archive:
             archive.writestr("RPH.pdf",b"%PDF-1.4\n")
         with patch.object(m,"_verified_blob",return_value=raw.getvalue()) as get:
-            for suffix in ["/muat-turun-pdp","/muat-turun-semua","/bank-templat"]:
+            for suffix in ["/muat-turun-pdp"]:
                 self.assertEqual(self.c.get(m.BASE+suffix,query_string=dict(self.args,bahan="rph-pdf")).status_code,200)
-            self.assertEqual([x.args[0] for x in get.call_args_list],[self.row["file"],m.FULL,m.BANK])
+            self.assertEqual(self.c.get(m.BASE+"/muat-turun-semua").status_code,404)
+            self.assertEqual(self.c.get(m.BASE+"/bank-templat").status_code,404)
+            self.assertEqual([x.args[0] for x in get.call_args_list],[self.row["file"]])
             for self.paid in [401,403]:
                 for suffix in ["","/muat-turun-pdp","/muat-turun-semua","/bank-templat"]:
                     self.assertEqual(self.c.get(m.BASE+suffix,query_string=dict(self.args,bahan="rph-pdf")).status_code,self.paid)
                 self.assertNotIn("Transisi Tahun 1",self.c.get("/").get_data(as_text=True))
-            self.assertEqual(get.call_count,3)
+            self.assertEqual(get.call_count,1)
 
     def test_reject_duplicate_member_and_missing_file(self):
         from warnings import catch_warnings,simplefilter
@@ -63,4 +67,4 @@ class TransisiReleaseTests(unittest.TestCase):
         self.assertEqual(self.c.get(m.BASE+"/muat-turun-pdp",query_string=dict(self.args,tema="Tema salah",bahan="rph-pdf")).status_code,404)
         with patch.object(m,"_verified_blob",side_effect=ValueError("bad content")):
             self.assertEqual(self.c.get(m.BASE+"/muat-turun-pdp",query_string=dict(self.args,bahan="rph-pdf")).status_code,503)
-            self.assertEqual(self.c.get(m.BASE+"/muat-turun-semua").status_code,503)
+            self.assertEqual(self.c.get(m.BASE+"/muat-turun-semua").status_code,404)

@@ -1,0 +1,239 @@
+[
+  {
+    "value": "1",
+    "label": "Unit 1: Main Lompat-lompat",
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Lompat sebelah kaki terkawal",
+        "textbook_ref": "Buku Teks hlm. 2–3",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Lompat sebelah kaki, mendarat dua kaki",
+        "textbook_ref": "Buku Teks hlm. 4–7",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "003",
+        "label": "PdP 3 · Lompat merentasi dua tanda tali",
+        "textbook_ref": "Buku Teks hlm. 6–10",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "2",
+    "label": "Unit 2: Jom Sihat",
+    "lessons": [
+      {
+        "value": "004",
+        "label": "PdP 4 · Rebah, bangkit dan kilas selamat",
+        "textbook_ref": "Buku Teks hlm. 12–15",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "005",
+        "label": "PdP 5 · Rangkaian gerak dan semangat sukan",
+        "textbook_ref": "Buku Teks hlm. 16–20",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "3",
+    "label": "Unit 3: Seronoknya Bermain",
+    "lessons": [
+      {
+        "value": "006",
+        "label": "PdP 6 · Lambung dan sambut sendiri",
+        "textbook_ref": "Buku Teks hlm. 22–23",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "007",
+        "label": "PdP 7 · Baling dan sambut dengan pasangan",
+        "textbook_ref": "Buku Teks hlm. 24–25",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "008",
+        "label": "PdP 8 · Tendang dan tangkap dengan selamat",
+        "textbook_ref": "Buku Teks hlm. 26–30",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "4",
+    "label": "Unit 4: Mari Berenang",
+    "lessons": [
+      {
+        "value": "009",
+        "label": "PdP 9 · Apungan lentang dan meniarap",
+        "textbook_ref": "Buku Teks hlm. 32–35",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "010",
+        "label": "PdP 10 · Meluncur dengan bantuan",
+        "textbook_ref": "Buku Teks hlm. 36–37",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "011",
+        "label": "PdP 11 · Keribas duduk di tebing",
+        "textbook_ref": "Buku Teks hlm. 38",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "012",
+        "label": "PdP 12 · Keribas tiarap dengan sokongan tebing",
+        "textbook_ref": "Buku Teks hlm. 39",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "013",
+        "label": "PdP 13 · Keribas dengan alat atau bantuan",
+        "textbook_ref": "Buku Teks hlm. 40–42",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "5",
+    "label": "Unit 5: Tangkap Dia",
+    "lessons": [
+      {
+        "value": "014",
+        "label": "PdP 14 · Belalang dan Belatuk",
+        "textbook_ref": "Buku Teks hlm. 44–47",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "015",
+        "label": "PdP 15 · Anak Ayam dengan Musang",
+        "textbook_ref": "Buku Teks hlm. 48–52",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "6",
+    "label": "Unit 6: Cerianya Pagi Ini",
+    "lessons": [
+      {
+        "value": "016",
+        "label": "PdP 16 · Kenal perubahan selepas bergerak",
+        "textbook_ref": "Buku Teks hlm. 54–57",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "017",
+        "label": "PdP 17 · Perhati nadi sebelum dan selepas",
+        "textbook_ref": "Buku Teks hlm. 56–60",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "7",
+    "label": "Unit 7: Berjalan Menyihatkan Badan",
+    "lessons": [
+      {
+        "value": "018",
+        "label": "PdP 18 · Jalan tiga tempo mengikut kemampuan",
+        "textbook_ref": "Buku Teks hlm. 62–64",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "019",
+        "label": "PdP 19 · Litar tempo bersama rakan",
+        "textbook_ref": "Buku Teks hlm. 64–66",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "8",
+    "label": "Unit 8: Kenali Fizikal Kita",
+    "lessons": [
+      {
+        "value": "020",
+        "label": "PdP 20 · Ukur tinggi dan timbang secara peribadi",
+        "textbook_ref": "Buku Teks hlm. 68–71",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "021",
+        "label": "PdP 21 · Rekod dan nyatakan ukuran secara berhemah",
+        "textbook_ref": "Buku Teks hlm. 70–73",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]

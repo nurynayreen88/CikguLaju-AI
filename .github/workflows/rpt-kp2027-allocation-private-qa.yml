@@ -1,0 +1,21 @@
+name: RPT SK allocation private release guard
+on:
+  pull_request:
+    branches: [production/cikgulaju-web-20261105]
+    paths:
+      - 'web/rpt_kp2027_core_allocation*'
+      - 'web/rpt_kp2027_core_transisi.py'
+      - 'tests/test_rpt_kp2027_core_allocation.py'
+      - '.github/workflows/rpt-kp2027-allocation-private-qa.yml'
+permissions:
+  contents: read
+jobs:
+  release-guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -p test_rpt_kp2027_core_allocation.py -v

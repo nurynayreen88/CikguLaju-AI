@@ -236,9 +236,11 @@ def rpt_word(rows,target,identity=None):
 def norm(s):
     s=s.replace("\u00ad","")
     s=re.sub(r"(?<=\w)-[ \t]*\r?\n[ \t]*(?=\w)","-",s)
+    s=re.sub(r"(?<=\d)[ \t]*\r?\n[ \t]*(?=–\d)","",s)
+    s=re.sub(r"(?<=\d–)[ \t]*\r?\n[ \t]*(?=\d)","",s)
     return " ".join(s.split())
 
-def check_pdf(path,rows,rpt=False,teacher=None):
+def check_pdf(path,rows,rpt=False,teacher=None,*,bm_layout=False):
     import fitz
     with (fitz.open(stream=path,filetype="pdf") if isinstance(path,bytes) else fitz.open(path)) as d:
         if not rpt and len(d)!=1:raise ValueError(f"RPH {rows[0]['number']:03d}: {len(d)} pages")
@@ -262,9 +264,12 @@ def check_pdf(path,rows,rpt=False,teacher=None):
             checks.append(("task",r["activities"][1]["steps"][0]))
             checks.append(("criteria",r["success_criteria"]))
             if not rpt:
-                checks.extend((x,x) for x in ("Aktiviti 1:","Aktiviti 2:","Aktiviti 3:","Pemulihan","Pengayaan","Refleksi"))
+                headings=tuple(f"Aktiviti {n} –" if bm_layout else f"Aktiviti {n}:" for n in (1,2,3))
+                labels=("Pemulihan","Pengayaan","Refleksi")
+                if bm_layout:labels+=("Maklumat Kelas","Pentaksiran / PBD","Pemulihan / Pengayaan")
+                checks.extend((x,x) for x in (*headings,*labels))
                 checks.append(("objektif khusus",r["objective"]))
-                checks.append(("refleksi", (teacher or {}).get("Refleksi") or reflection_text(r)))
+                checks.append(("refleksi", (teacher or {}).get("Refleksi") or ("Bilangan murid belum menguasai: ______" if bm_layout else reflection_text(r))))
             if rpt:
                 checks.append(("kandungan pembelajaran",dk_content(r)))
             for k,v in checks:

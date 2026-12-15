@@ -271,7 +271,7 @@ def pdf_layout_text(text):
     text = re.sub(r"(?<=\w)-[ \t]*\r?\n[ \t]*(?=\w)", "-", text)
     return normalized(text)
 
-def verify_rph(path, row):
+def verify_rph(path, row, *, bm_layout=False):
     import fitz
     with (fitz.open(stream=path,filetype="pdf") if isinstance(path,bytes) else fitz.open(path)) as pdf:
         if len(pdf) != 1:
@@ -281,11 +281,13 @@ def verify_rph(path, row):
             raise ValueError("RPH not A4")
         text = pdf_layout_text(p.get_text())
         for key, expected in (("title",row["title"]),("sp",row["learning_standard"]["text"]),
-                ("textbook_task",row["textbook_task"]),("activity1","Aktiviti 1:"),
-                ("activity2","Aktiviti 2:"),("activity3","Aktiviti 3:"),
+                ("textbook_task",row["textbook_task"]),("activity1","Aktiviti 1 –" if bm_layout else "Aktiviti 1:"),
+                ("activity2","Aktiviti 2 –" if bm_layout else "Aktiviti 2:"),("activity3","Aktiviti 3 –" if bm_layout else "Aktiviti 3:"),
                 ("reflection","Refleksi"),("pages","hlm. "+row["textbook_pages"])):
             if pdf_layout_text(expected) not in text:
                 raise ValueError(f"RPH {row['number']:03d}: missing {key}")
+        if bm_layout and not all(x in text for x in ("Maklumat Kelas","Pentaksiran / PBD","Pemulihan / Pengayaan")):
+            raise ValueError("Kedudukan medan BM tidak sepadan")
         for b in p.get_text("blocks"):
             if b[0]<4 or b[1]<4 or b[2]>p.rect.width-4 or b[3]>p.rect.height-4:
                 raise ValueError("RPH bounds")

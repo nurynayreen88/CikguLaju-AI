@@ -66,10 +66,20 @@ class AllSubjectRPTTests(unittest.TestCase):
                 layout = layouts[f"{subject}:{year}"]
                 self.assertEqual(layout["source_sha256_by_subject_year"], {f"{subject}:{year}": digest})
 
+    @patch("web.rpt_pengurusan_kehidupan_ppki_kp2027.enabled", return_value=False)
+    @patch("web.rpt_adm_ppki_kp2027.enabled", return_value=False)
+    @patch("web.ppki_kp2027_reference_v1.rpt_entries", return_value=[])
+    @patch("web.rpt_2027_all_http.PPKI_FIXED_RPT", {})
+    @patch("web.rpt_2027_all_http.ppki.YEARS", ())
     @patch("web.rpt_2027_all_http._has_paid_access", return_value=False)
     @patch("web.rpt_2027_all_http._account", return_value=({"authenticated": True}, None))
     def test_free_user_sees_catalog_and_downloads_without_cover(self, *_mocks):
-        r = self.client.get("/api/rpt/2027/catalog")
+        # This fixture covers the 56-file SK catalogue, not independently
+        # published PPKI references that don't use the temporary storage root.
+        app = Flask(__name__)
+        app.register_blueprint(create_all_rpt_blueprint(root=self.root))
+        with app.test_client() as client:
+            r = client.get("/api/rpt/2027/catalog")
         self.assertEqual(r.status_code, 200)
         data = r.get_json()
         self.assertEqual(len(data["subjects"]), 17)

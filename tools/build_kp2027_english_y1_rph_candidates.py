@@ -88,14 +88,32 @@ def render_word(row, path, teacher=None):
     right = table.cell(0,2)
     shade(left,"E8F0F8")
     shade(right,"F4F7FA")
-    # Same hierarchy as the approved BM/Math/Alam/PJ sample.
-    paragraph(left,"ENGLISH SK",bold=True,first=True,size=11)
-    paragraph(left,"Year 1",size=10)
-    paragraph(left,"Topic: "+row["title"],size=10)
-    paragraph(left,"Content: "+row["content_standard"]["text"],size=10)
-    paragraph(right,"Lesson Information",bold=True,first=True,size=10)
-    for label in ("Class","Date","Time","Number of pupils"):
-        paragraph(right, f"{label}: {teacher.get(label, '') or '________'}",size=10)
+    def metadata_line(cell, label, value="", first=False, stop=65):
+        p = paragraph(cell, label+"\t:"+(" "+value if value else ""),
+                      first=first, size=10)
+        p.paragraph_format.tab_stops.add_tab_stop(Pt(stop))
+        p.paragraph_format.space_before = Pt(0)
+        p.paragraph_format.space_after = Pt(1)
+        p.paragraph_format.left_indent = Pt(stop+7)
+        p.paragraph_format.first_line_indent = Pt(-stop-7)
+    metadata_line(left, "Subject", "English SK", True)
+    metadata_line(left, "Year", "1")
+    metadata_line(left, "Topic", row["title"])
+    metadata_line(left, "Content", row["content_standard"]["text"])
+    heading = paragraph(right,"Class Information",bold=True,first=True,size=10)
+    heading.paragraph_format.space_after = Pt(1)
+    day = teacher.get("Day") or ""
+    if not day and teacher.get("Date"):
+        from datetime import datetime
+        try:
+            weekday = datetime.strptime(teacher["Date"], "%d/%m/%Y").weekday()
+        except ValueError:
+            pass
+        else:
+            day = ("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday")[weekday]
+    for label in ("Class","Date","Day","Time","Number of pupils"):
+        value = day if label == "Day" else teacher.get(label,"") or ""
+        metadata_line(right, label, value, stop=84)
     def add(label, values):
         cells = table.add_row().cells
         for cell, width in zip(cells,(42,84,56)):
@@ -121,7 +139,12 @@ def render_word(row, path, teacher=None):
     add("Enrichment",[(row["enrichment"],False)])
     for label,key in (("Cross-curricular Elements","cross_curricular_element"),("21st Century Learning","pak21"),("Teaching Aids","materials"),("Assessment","assessment")):
         add(label,[(row[key],False)])
-    add("Reflection",[(teacher.get("Reflection") or row["reflection"],False)])
+    criterion = " ".join(row["success_criteria"].split())
+    reflection = teacher.get("Reflection") or (
+        criterion + "\nPupils who met the criteria: "
+        "\nPupils who need more practice:     Follow-up: remedial activity and reassessment."
+    )
+    add("Reflection",[(reflection,False)])
     for tr in table.rows:
         pr = tr._tr.get_or_add_trPr()
         pr.append(OxmlElement("w:cantSplit"))

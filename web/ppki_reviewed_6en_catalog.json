@@ -1,0 +1,890 @@
+[
+  {
+    "value": "1",
+    "label": "Unit 1: Making New Friends",
+    "component": "English",
+    "printed_unit": 1,
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Listen to a new neighbour's story",
+        "textbook_ref": "Textbook pp. 1",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.1; 1.2.2; 1.2.4"
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Introduce a fictional new friend or yourself",
+        "textbook_ref": "Textbook pp. 2–3",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "2.1.1; 2.1.4"
+      },
+      {
+        "value": "003",
+        "label": "PdP 3 · Read and retell a welcoming party",
+        "textbook_ref": "Textbook pp. 4",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.1; 3.1.2; 2.2.1"
+      },
+      {
+        "value": "004",
+        "label": "PdP 4 · Read a short diary entry and ask about its characters",
+        "textbook_ref": "Textbook pp. 5",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.2; 3.2.1; 5.2.1"
+      },
+      {
+        "value": "005",
+        "label": "PdP 5 · Edit a short paragraph about meeting friends",
+        "textbook_ref": "Textbook pp. 5",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.2.1; 4.2.3"
+      },
+      {
+        "value": "006",
+        "label": "PdP 6 · Present a friendship bookmark",
+        "textbook_ref": "Textbook pp. 6 (creative context)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "5.3.1"
+      }
+    ]
+  },
+  {
+    "value": "2",
+    "label": "Unit 2: Family Time",
+    "component": "English",
+    "printed_unit": 2,
+    "lessons": [
+      {
+        "value": "007",
+        "label": "PdP 7 · Listen to a family or friends activity report",
+        "textbook_ref": "Textbook pp. 7",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.1; 1.2.2; 1.2.4"
+      },
+      {
+        "value": "008",
+        "label": "PdP 8 · Ask about routines and a past experience",
+        "textbook_ref": "Textbook pp. 7–8",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "2.1.2(i); 2.1.2(ii)"
+      },
+      {
+        "value": "009",
+        "label": "PdP 9 · Read a short outing story",
+        "textbook_ref": "Textbook pp. 9–10",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.1; 3.1.2; 3.2.1"
+      },
+      {
+        "value": "010",
+        "label": "PdP 10 · Write an everyday routine",
+        "textbook_ref": "Textbook pp. 7–8, 11 (activity context)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.1.2; 4.2.3"
+      },
+      {
+        "value": "011",
+        "label": "PdP 11 · Write a simple choice and reason",
+        "textbook_ref": "Textbook pp. 11–12 (decision context)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.1.1"
+      },
+      {
+        "value": "012",
+        "label": "PdP 12 · Present a paper chain about time together",
+        "textbook_ref": "Textbook pp. 12",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "5.3.1"
+      }
+    ]
+  },
+  {
+    "value": "3",
+    "label": "Unit 3: Canteen Day",
+    "component": "English",
+    "printed_unit": 3,
+    "lessons": [
+      {
+        "value": "013",
+        "label": "PdP 13 · Listen to a Canteen Day announcement",
+        "textbook_ref": "Textbook pp. 13",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.1; 1.2.2; 1.2.4"
+      },
+      {
+        "value": "014",
+        "label": "PdP 14 · Ask a partner about future canteen plans",
+        "textbook_ref": "Textbook pp. 14",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "2.1.3"
+      },
+      {
+        "value": "015",
+        "label": "PdP 15 · Read a short event poster",
+        "textbook_ref": "Textbook pp. 15–16",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.1; 3.1.2"
+      },
+      {
+        "value": "016",
+        "label": "PdP 16 · Read and retell setting up a classroom booth",
+        "textbook_ref": "Textbook pp. 18",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.2.1; 2.2.1"
+      },
+      {
+        "value": "017",
+        "label": "PdP 17 · Write about a booth item and a preference",
+        "textbook_ref": "Textbook pp. 14, 16",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.1.1; 4.1.3(ii)"
+      },
+      {
+        "value": "018",
+        "label": "PdP 18 · Draft an ordered account of a model canteen day",
+        "textbook_ref": "Textbook pp. 18–19",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.2.3; 4.2.2"
+      },
+      {
+        "value": "019",
+        "label": "PdP 19 · Present a pretend canteen menu board",
+        "textbook_ref": "Textbook pp. 20",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "5.3.1"
+      }
+    ]
+  },
+  {
+    "value": "4",
+    "label": "Unit 4: Health is Wealth",
+    "component": "English",
+    "printed_unit": 4,
+    "lessons": [
+      {
+        "value": "020",
+        "label": "PdP 20 · Listen to a fictional daily routine",
+        "textbook_ref": "Textbook pp. 21",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.1; 1.2.2; 1.2.4"
+      },
+      {
+        "value": "021",
+        "label": "PdP 21 · Ask about routines in a role-play",
+        "textbook_ref": "Textbook pp. 22",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "2.1.2(i); 2.1.4"
+      },
+      {
+        "value": "022",
+        "label": "PdP 22 · Read a routine story for topic and details",
+        "textbook_ref": "Textbook pp. 23–26",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.1; 3.1.2; 3.2.1"
+      },
+      {
+        "value": "023",
+        "label": "PdP 23 · Write and check an ordinary school routine",
+        "textbook_ref": "Textbook pp. 27",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.1.2; 4.2.2"
+      },
+      {
+        "value": "024",
+        "label": "PdP 24 · Recite a poem about everyday care",
+        "textbook_ref": "Textbook pp. 28",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "5.1.1"
+      }
+    ]
+  },
+  {
+    "value": "5",
+    "label": "Unit 5: All About Sport",
+    "component": "English",
+    "printed_unit": 5,
+    "lessons": [
+      {
+        "value": "025",
+        "label": "PdP 25 · Listen to school sports descriptions",
+        "textbook_ref": "Textbook pp. 29",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.1; 1.2.2; 1.2.4"
+      },
+      {
+        "value": "026",
+        "label": "PdP 26 · Ask about future practice plans",
+        "textbook_ref": "Textbook pp. 30",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "2.1.3"
+      },
+      {
+        "value": "027",
+        "label": "PdP 27 · Use a picture dictionary for sports terms",
+        "textbook_ref": "Textbook pp. 31, 34",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.3"
+      },
+      {
+        "value": "028",
+        "label": "PdP 28 · Read about a team sport",
+        "textbook_ref": "Textbook pp. 32–33",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.1; 3.1.2; 3.2.1"
+      },
+      {
+        "value": "029",
+        "label": "PdP 29 · Write descriptions of sports participants and items",
+        "textbook_ref": "Textbook pp. 33–35",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.1.3(i); 4.1.3(ii); 4.2.3"
+      },
+      {
+        "value": "030",
+        "label": "PdP 30 · Recite a simple team poem",
+        "textbook_ref": "Textbook pp. 36",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "5.1.1"
+      }
+    ]
+  },
+  {
+    "value": "6",
+    "label": "Unit 6: Amazing Asia",
+    "component": "English",
+    "printed_unit": 6,
+    "lessons": [
+      {
+        "value": "031",
+        "label": "PdP 31 · Listen to an Asian class display report",
+        "textbook_ref": "Textbook pp. 37",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.1; 1.2.2; 1.2.4"
+      },
+      {
+        "value": "032",
+        "label": "PdP 32 · Introduce a fictional international visitor",
+        "textbook_ref": "Textbook pp. 38–39",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "2.1.1; 2.1.4"
+      },
+      {
+        "value": "033",
+        "label": "PdP 33 · Read an exhibit item information card",
+        "textbook_ref": "Textbook pp. 39–41, 43",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.1; 3.1.2; 3.2.1"
+      },
+      {
+        "value": "034",
+        "label": "PdP 34 · Write an opinion on a class display",
+        "textbook_ref": "Textbook pp. 40–43",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.1.1; 4.1.3(ii)"
+      },
+      {
+        "value": "035",
+        "label": "PdP 35 · Draft and punctuate a fictional postcard",
+        "textbook_ref": "Textbook pp. 42",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.2.1; 4.2.3"
+      },
+      {
+        "value": "036",
+        "label": "PdP 36 · Present a story-inspired travel display",
+        "textbook_ref": "Textbook pp. 42–44 (creative context)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "5.3.1"
+      }
+    ]
+  },
+  {
+    "value": "7",
+    "label": "Unit 7: Four Seasons",
+    "component": "English",
+    "printed_unit": 7,
+    "lessons": [
+      {
+        "value": "037",
+        "label": "PdP 37 · Listen to a four-seasons weather report",
+        "textbook_ref": "Textbook pp. 45–47",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.1; 1.2.2; 1.2.4"
+      },
+      {
+        "value": "038",
+        "label": "PdP 38 · Discuss a future class trip",
+        "textbook_ref": "Textbook pp. 46–49",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "2.1.3; 2.1.4"
+      },
+      {
+        "value": "039",
+        "label": "PdP 39 · Read a seasonal postcard",
+        "textbook_ref": "Textbook pp. 48–49",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.1; 3.1.2; 3.2.1"
+      },
+      {
+        "value": "040",
+        "label": "PdP 40 · Find and categorise seasonal items in a picture dictionary",
+        "textbook_ref": "Textbook pp. 50–51",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.3; 4.2.2"
+      },
+      {
+        "value": "041",
+        "label": "PdP 41 · Write an opinion about a season",
+        "textbook_ref": "Textbook pp. 46–49",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.1.1; 4.2.3"
+      },
+      {
+        "value": "042",
+        "label": "PdP 42 · Present a four-seasons story tree",
+        "textbook_ref": "Textbook pp. 52",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "5.3.1"
+      }
+    ]
+  },
+  {
+    "value": "8",
+    "label": "Unit 8: The Legend of Bajau",
+    "component": "English",
+    "printed_unit": 8,
+    "lessons": [
+      {
+        "value": "043",
+        "label": "PdP 43 · Listen to a fictional story-show announcement",
+        "textbook_ref": "Textbook pp. 53",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.1; 1.2.2; 1.2.4"
+      },
+      {
+        "value": "044",
+        "label": "PdP 44 · Listen to a local legend and retell its main events",
+        "textbook_ref": "Textbook pp. 54–56",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.3; 2.2.1"
+      },
+      {
+        "value": "045",
+        "label": "PdP 45 · Ask and answer about legend characters",
+        "textbook_ref": "Textbook pp. 56–58",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.2.1; 5.2.1"
+      },
+      {
+        "value": "046",
+        "label": "PdP 46 · Describe a legend character in writing",
+        "textbook_ref": "Textbook pp. 57–58",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.1.3(i); 4.2.3"
+      },
+      {
+        "value": "047",
+        "label": "PdP 47 · Write a short opinion on a legend excerpt",
+        "textbook_ref": "Textbook pp. 59 (short paragraph context)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.1.1; 4.2.1"
+      },
+      {
+        "value": "048",
+        "label": "PdP 48 · Recite an original poem about helping",
+        "textbook_ref": "Textbook pp. 60",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "5.1.1"
+      }
+    ]
+  },
+  {
+    "value": "9",
+    "label": "Unit 9: Save the Wildlife",
+    "component": "English",
+    "printed_unit": 9,
+    "lessons": [
+      {
+        "value": "049",
+        "label": "PdP 49 · Listen to a wildlife habitat report",
+        "textbook_ref": "Textbook pp. 61–63 (habitat context)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.1; 1.2.2; 1.2.4"
+      },
+      {
+        "value": "050",
+        "label": "PdP 50 · Describe a wildlife exhibit item",
+        "textbook_ref": "Textbook pp. 63, 68 (object context)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "2.1.4; 4.1.3(ii)"
+      },
+      {
+        "value": "051",
+        "label": "PdP 51 · Read an information card about a conservation centre",
+        "textbook_ref": "Textbook pp. 63, 67",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.1; 3.1.2; 3.2.1"
+      },
+      {
+        "value": "052",
+        "label": "PdP 52 · Retell a story about protecting habitats",
+        "textbook_ref": "Textbook pp. 64–66 (story theme)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.3; 2.2.1; 5.2.1"
+      },
+      {
+        "value": "053",
+        "label": "PdP 53 · Write an opinion about an exhibit plan",
+        "textbook_ref": "Textbook pp. 67–68 (exhibit context)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.1.1; 4.2.3"
+      },
+      {
+        "value": "054",
+        "label": "PdP 54 · Present a paper wildlife puppet",
+        "textbook_ref": "Textbook pp. 68 (craft context)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "5.3.1"
+      }
+    ]
+  },
+  {
+    "value": "10",
+    "label": "Unit 10: When Nature Strikes",
+    "component": "English",
+    "printed_unit": 10,
+    "lessons": [
+      {
+        "value": "055",
+        "label": "PdP 55 · Listen to a weather observation report",
+        "textbook_ref": "Textbook pp. 69",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.1; 1.2.2; 1.2.4"
+      },
+      {
+        "value": "056",
+        "label": "PdP 56 · Listen to and retell a story about a change of plans",
+        "textbook_ref": "Textbook pp. 70–71",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.3; 2.2.1"
+      },
+      {
+        "value": "057",
+        "label": "PdP 57 · Ask about past and future class activities",
+        "textbook_ref": "Textbook pp. 70–71",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "2.1.2(ii); 2.1.3"
+      },
+      {
+        "value": "058",
+        "label": "PdP 58 · Read reports about changing weather",
+        "textbook_ref": "Textbook pp. 72–75",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.1; 3.1.2; 3.2.1"
+      },
+      {
+        "value": "059",
+        "label": "PdP 59 · Punctuate a fictional school weather paragraph",
+        "textbook_ref": "Textbook pp. 75–76 (report context)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.2.1; 4.2.3"
+      },
+      {
+        "value": "060",
+        "label": "PdP 60 · Present an illustrated weather-change story",
+        "textbook_ref": "Textbook pp. 69–71 (story context)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "5.3.1"
+      }
+    ]
+  },
+  {
+    "value": "11",
+    "label": "Unit 11: Social Media",
+    "component": "English",
+    "printed_unit": 11,
+    "lessons": [
+      {
+        "value": "061",
+        "label": "PdP 61 · Listen to a communication timeline",
+        "textbook_ref": "Textbook pp. 77",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.1; 1.2.2; 1.2.4"
+      },
+      {
+        "value": "062",
+        "label": "PdP 62 · Ask about a past way of sending a message",
+        "textbook_ref": "Textbook pp. 78–79",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "2.1.2(ii); 2.1.4"
+      },
+      {
+        "value": "063",
+        "label": "PdP 63 · Read a teacher's mock message notice",
+        "textbook_ref": "Textbook pp. 79–81",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.1; 3.1.2; 3.2.1"
+      },
+      {
+        "value": "064",
+        "label": "PdP 64 · Ask and answer questions about an online story",
+        "textbook_ref": "Textbook pp. 82–83",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.2.1; 5.2.1; 2.2.1"
+      },
+      {
+        "value": "065",
+        "label": "PdP 65 · Write an opinion about a classroom communication choice",
+        "textbook_ref": "Textbook pp. 80–81",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.1.1; 4.2.1"
+      },
+      {
+        "value": "066",
+        "label": "PdP 66 · Present a pretend offline message organiser",
+        "textbook_ref": "Textbook pp. 84 (craft inspiration)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "5.3.1"
+      }
+    ]
+  },
+  {
+    "value": "12",
+    "label": "Unit 12: Planets and Space",
+    "component": "English",
+    "printed_unit": 12,
+    "lessons": [
+      {
+        "value": "067",
+        "label": "PdP 67 · Listen to a space museum announcement",
+        "textbook_ref": "Textbook pp. 85–86",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.1; 1.2.2; 1.2.4"
+      },
+      {
+        "value": "068",
+        "label": "PdP 68 · Say target sounds and check familiar spellings",
+        "textbook_ref": "Textbook pp. 86–87 (theme)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.1.1; 4.2.2"
+      },
+      {
+        "value": "069",
+        "label": "PdP 69 · Read a short Solar System information text",
+        "textbook_ref": "Textbook pp. 86–88",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.1; 3.1.2; 3.2.1"
+      },
+      {
+        "value": "070",
+        "label": "PdP 70 · Write a description of a model and one simple opinion",
+        "textbook_ref": "Textbook pp. 86–88",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.1.3(ii); 4.1.1"
+      },
+      {
+        "value": "071",
+        "label": "PdP 71 · Retell a fictional museum trip and draft a short account",
+        "textbook_ref": "Textbook pp. 89",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "2.2.1; 4.2.3"
+      },
+      {
+        "value": "072",
+        "label": "PdP 72 · Present a paper exhibit inspired by a space story",
+        "textbook_ref": "Textbook pp. 89–90",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "5.3.1; 5.2.1"
+      }
+    ]
+  }
+]

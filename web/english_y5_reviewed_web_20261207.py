@@ -71,15 +71,15 @@ def descriptor(number, unit, teacher, root=LESSON_ROOT):
         for phase, amount in zip(layout["phases"],(int(timing[0]),sum(map(int,timing[1:4])),int(timing[4]))):
             if not phase["notes"]:
                 phase["notes"]=f"{amount} min"
-    # Reuse the existing English layout and formatting. Set a concrete, editable
-    # reflection only when the teacher has not supplied their own.
+    # Apply the house reflection only to this exact, reviewed Web descriptor.
     if not teacher.get("reflection"):
-        criteria=str(dict(fields).get("KRITERIA KEJAYAAN") or "").strip().rstrip(".")
+        criteria = " ".join(str(dict(fields).get("KRITERIA KEJAYAAN") or "").split())
         if criteria:
             footer=data["telegram_layout"]["footer"][-1]
             footer["value"]=(
-                "____ / ____ pupils met the success criteria: "+criteria+".\n"
-                "____ pupils require further support. Follow-up: ____________________"
+                criteria + "\nNumber of pupils who met the success criteria: \n"
+                "Number of pupils who need further support: \n"
+                "Follow-up: Repeat the practice linked to the success criteria with guidance."
             )
     return data
 
@@ -88,7 +88,8 @@ def document(data, fmt):
         raise ValueError("Unsupported reviewed RPH selection")
     doc = BytesIO()
     render_word(data,doc)
-    doc.seek(0)
+    from web.rph_subject_palette import recolor_rph
+    doc = BytesIO(recolor_rph(doc.getvalue(), "ENGLISH", ("E7EFF7", "F2EAF6")))
     if fmt=="word":
         return doc
     if fmt=="pdf":
@@ -154,15 +155,31 @@ def render_word(data, target):
         left_fields.append(("Focus",focus))
     if proposal:
         left_fields.append(("Status","Draft · Teacher-choice suggestion"))
+    reviewed = data.get("source") == SOURCE and not proposal and not native_labels
+    if reviewed:
+        from docx.enum.table import WD_CELL_VERTICAL_ALIGNMENT
+        left.vertical_alignment = right.vertical_alignment = WD_CELL_VERTICAL_ALIGNMENT.TOP
+        line(left, "Subject Information", bold=True, first=True)
     for i,(label,value) in enumerate(left_fields):
-        p=line(left,label,bold=True,first=i==0,size=10)
+        p=line(left,label,bold=not reviewed,first=i==0 and not reviewed,size=10)
         p.paragraph_format.tab_stops.add_tab_stop(Pt(52))
-        p.add_run("\t: "+value).font.size=Pt(10)
+        if reviewed:
+            p.paragraph_format.tab_stops.add_tab_stop(Pt(61))
+            p.add_run("\t:"+("\t"+value if value else "")).font.size=Pt(10)
+        else:
+            p.add_run("\t: "+value).font.size=Pt(10)
     line(right,"Class Information",bold=True,first=True)
     for label,key in (("Class","Class"),("Date","Date"),("Day","Day"),("Time","Time"),
                       ("No. of Pupils","Number of Pupils")):
-        p=line(right,f"{label}\t: {hdr[key]}")
-        p.paragraph_format.tab_stops.add_tab_stop(Pt(63))
+        value = hdr[key]
+        if reviewed:
+            value = "" if re.fullmatch(r"[\s_–—-]*", value) else value
+            p=line(right,label+"\t:"+("\t"+value if value else ""))
+            p.paragraph_format.tab_stops.add_tab_stop(Pt(63))
+            p.paragraph_format.tab_stops.add_tab_stop(Pt(72))
+        else:
+            p=line(right,f"{label}\t: {value}")
+            p.paragraph_format.tab_stops.add_tab_stop(Pt(63))
 
     _gap(doc)
     keys=("Main Content Standard","Main Learning Standard","Complementary Content Standard",
@@ -211,4 +228,6 @@ def render_word(data, target):
         shade(row.cells[0])
         line(row.cells[0],section["label"],bold=True,first=True)
         line(row.cells[1],section["value"],first=True)
+    from web.rph_black_type import apply as apply_house_type
+    apply_house_type(doc)
     doc.save(target)

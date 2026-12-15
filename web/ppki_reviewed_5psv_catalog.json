@@ -1,0 +1,233 @@
+[
+  {
+    "value": "1",
+    "label": "Unit 1: Harmoni",
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Mencari harmoni di sekeliling",
+        "textbook_ref": "Buku Teks hlm. 4–7",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Kolaj bentuk yang serasi",
+        "textbook_ref": "Buku Teks hlm. 8–9",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "003",
+        "label": "PdP 3 · Galeri harmoni",
+        "textbook_ref": "Buku Teks hlm. 9–11",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "2",
+    "label": "Unit 2: Kontra",
+    "lessons": [
+      {
+        "value": "004",
+        "label": "PdP 4 · Mengesan kontra",
+        "textbook_ref": "Buku Teks hlm. 14–17",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "005",
+        "label": "PdP 5 · Poster yang jelas dilihat",
+        "textbook_ref": "Buku Teks hlm. 18–21",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "006",
+        "label": "PdP 6 · Galeri kontra",
+        "textbook_ref": "Buku Teks hlm. 21–23",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "3",
+    "label": "Unit 3: Penegasan",
+    "lessons": [
+      {
+        "value": "007",
+        "label": "PdP 7 · Fokus yang mula-mula dilihat",
+        "textbook_ref": "Buku Teks hlm. 27–30",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "008",
+        "label": "PdP 8 · Karya satu fokus",
+        "textbook_ref": "Buku Teks hlm. 31–33",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "009",
+        "label": "PdP 9 · Galeri penegasan",
+        "textbook_ref": "Buku Teks hlm. 36–37",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "4",
+    "label": "Unit 4: Imbangan",
+    "lessons": [
+      {
+        "value": "010",
+        "label": "PdP 10 · Seimbang kiri dan kanan",
+        "textbook_ref": "Buku Teks hlm. 40–44",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "011",
+        "label": "PdP 11 · Susunan yang tidak berat sebelah",
+        "textbook_ref": "Buku Teks hlm. 45–48",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "012",
+        "label": "PdP 12 · Galeri imbangan",
+        "textbook_ref": "Buku Teks hlm. 48–51",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "5",
+    "label": "Unit 5: Irama dan Pergerakan",
+    "lessons": [
+      {
+        "value": "013",
+        "label": "PdP 13 · Mencari irama dan pergerakan",
+        "textbook_ref": "Buku Teks hlm. 54–55",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "014",
+        "label": "PdP 14 · Motif bergerak pada kertas",
+        "textbook_ref": "Buku Teks hlm. 56–57",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "015",
+        "label": "PdP 15 · Galeri irama",
+        "textbook_ref": "Buku Teks hlm. 58–59",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "6",
+    "label": "Unit 6: Kepelbagaian",
+    "lessons": [
+      {
+        "value": "016",
+        "label": "PdP 16 · Mengesan kepelbagaian",
+        "textbook_ref": "Buku Teks hlm. 62–65",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "017",
+        "label": "PdP 17 · Kolaj pelbagai bahan",
+        "textbook_ref": "Buku Teks hlm. 66–68",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "018",
+        "label": "PdP 18 · Galeri kepelbagaian",
+        "textbook_ref": "Buku Teks hlm. 68–69",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "7",
+    "label": "Unit 7: Kesatuan",
+    "lessons": [
+      {
+        "value": "019",
+        "label": "PdP 19 · Unsur yang kelihatan bersatu",
+        "textbook_ref": "Buku Teks hlm. 72–74",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "020",
+        "label": "PdP 20 · Satu tema, beberapa bahagian",
+        "textbook_ref": "Buku Teks hlm. 75–77",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "021",
+        "label": "PdP 21 · Galeri kesatuan",
+        "textbook_ref": "Buku Teks hlm. 78–80",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]

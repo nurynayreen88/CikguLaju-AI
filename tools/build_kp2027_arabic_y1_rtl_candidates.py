@@ -1,4 +1,5 @@
 """Private Arabic-only RTL Word master; no delivery or access changes."""
+from copy import deepcopy
 import hashlib
 import json
 import subprocess
@@ -52,7 +53,29 @@ def rtl_paragraph(p,value,bold=False,size=12,center=False):
 def shade(cell):
     node=OxmlElement("w:shd");node.set(qn("w:fill"),"E2F1E9");cell._tc.get_or_add_tcPr().append(node)
 
-def render(row,path,teacher=None):
+def _split_house_order(doc, table):
+    """Keep original Arabic rows and RTL table settings in the three house boxes."""
+    rows = tuple(table._tbl.findall(qn("w:tr")))
+    groups = ((0,1,2,3,4,10,11,12,13), (5,6,7), (8,9,14))
+    if len(rows) != 15:
+        raise ValueError("Unexpected Arabic RPH layout")
+    for n, group in enumerate(groups):
+        if n:
+            gap = doc.add_paragraph()
+            fmt = gap.paragraph_format
+            fmt.space_before = fmt.space_after = Pt(0)
+            fmt.line_spacing = Pt(5)
+            table._tbl.addprevious(gap._p)
+        section = deepcopy(table._tbl)
+        for item in list(section.findall(qn("w:tr"))):
+            section.remove(item)
+        for index in group:
+            section.append(deepcopy(rows[index]))
+        table._tbl.addprevious(section)
+    table._tbl.getparent().remove(table._tbl)
+
+
+def render(row,path,teacher=None,*,house_order=False):
     teacher = teacher or {}
     d=Document();d.core_properties.title=row["title"];d.core_properties.subject="Arabic KP2027 Y1 private QA HOLD"
     sec=d.sections[0];sec.page_width=Mm(210);sec.page_height=Mm(297);sec.left_margin=sec.right_margin=Mm(14);sec.top_margin=sec.bottom_margin=Mm(12)
@@ -84,10 +107,19 @@ def render(row,path,teacher=None):
     add("الأنشطة الرئيسة",lines)
     add("الختام",[("١. "+row["closure"],False)])
     for label,k in (("العلاج","remedial"),("الإثراء","enrichment"),("القيم","cross_curricular_element"),("التعلم في القرن الحادي والعشرين","pak21"),("الوسائل التعليمية","materials"),("التقويم","assessment"),("التأمل","reflection")):
-        add(label,[((teacher.get("_reflection") or row[k]) if k=="reflection" else row[k],False)])
+        value = row[k]
+        if k == "reflection":
+            manual = teacher.get("_reflection")
+            value = manual or value
+            criterion = " ".join(row["success_criteria"].split())
+            if house_order and not manual and criterion and criterion not in " ".join(value.split()):
+                value += "\nمعيار النجاح: " + criterion
+        add(label,[(value,False)])
     for tr in t.rows:
         tr._tr.get_or_add_trPr().append(OxmlElement("w:cantSplit"))
         for cell in tr.cells:cell.vertical_alignment=WD_CELL_VERTICAL_ALIGNMENT.CENTER
+    if house_order:
+        _split_house_order(d, t)
     d.save(path)
 
 def main():
@@ -113,3 +145,4 @@ def main():
         results.append({"id":key,"ready":False,"status":"QA_HOLD","single_a4":True,"pdf_from_word":True,"word_sha256":hashlib.sha256(w.read_bytes()).hexdigest(),"pdf_sha256":hashlib.sha256(f.read_bytes()).hexdigest(),"visual_review_pending":True})
     (out/"manifest.json").write_text(json.dumps({"ready":False,"records":results},indent=2)+"\n")
 if __name__=="__main__":main()
+

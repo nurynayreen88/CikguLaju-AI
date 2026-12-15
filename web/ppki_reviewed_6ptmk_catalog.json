@@ -1,0 +1,185 @@
+[
+  {
+    "value": "1",
+    "label": "Unit 1: Penggunaan Teknologi",
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Kenal teknologi peranti dan fungsinya",
+        "textbook_ref": "Buku Teks hlm. 2–5",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Jelaskan kepentingan peranti dalam kehidupan",
+        "textbook_ref": "Buku Teks hlm. 6–7",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "003",
+        "label": "PdP 3 · Berhubung dengan selamat",
+        "textbook_ref": "Buku Teks hlm. 8–11",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "2",
+    "label": "Unit 2: Maklumat dan Komunikasi dalam Talian",
+    "lessons": [
+      {
+        "value": "004",
+        "label": "PdP 4 · Kenal komuniti maya dan maksudnya",
+        "textbook_ref": "Buku Teks hlm. 14–17",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "005",
+        "label": "PdP 5 · Muat naik dan turun bahan komuniti",
+        "textbook_ref": "Buku Teks hlm. 18–20",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "006",
+        "label": "PdP 6 · Reka dokumentari untuk komuniti maya",
+        "textbook_ref": "Buku Teks hlm. 21–22",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "007",
+        "label": "PdP 7 · Kongsi dan bentangkan dokumentari komuniti",
+        "textbook_ref": "Buku Teks hlm. 23–25",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "3",
+    "label": "Unit 3: Multimedia",
+    "lessons": [
+      {
+        "value": "008",
+        "label": "PdP 8 · Kenal perisian grafik dan audio serta fungsinya",
+        "textbook_ref": "Buku Teks hlm. 28–31",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "009",
+        "label": "PdP 9 · Sunting grafik dan audio untuk blog",
+        "textbook_ref": "Buku Teks hlm. 32–36",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "010",
+        "label": "PdP 10 · Bangunkan persembahan blog interaktif",
+        "textbook_ref": "Buku Teks hlm. 37–40",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "011",
+        "label": "PdP 11 · Bentangkan dan muat naik blog latihan",
+        "textbook_ref": "Buku Teks hlm. 40–42",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "4",
+    "label": "Unit 4: Penggunaan Data",
+    "lessons": [
+      {
+        "value": "012",
+        "label": "PdP 12 · Kenal format dan unsur data Excel",
+        "textbook_ref": "Buku Teks hlm. 44–48",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "013",
+        "label": "PdP 13 · Terangkan kegunaan Excel dalam kehidupan",
+        "textbook_ref": "Buku Teks hlm. 48–50",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "014",
+        "label": "PdP 14 · Bina data Excel dan bentangkan dapatan",
+        "textbook_ref": "Buku Teks hlm. 51–57",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "5",
+    "label": "Unit 5: Pengaturcaraan",
+    "lessons": [
+      {
+        "value": "015",
+        "label": "PdP 15 · Kenal Scratch dan fungsi asasnya",
+        "textbook_ref": "Buku Teks hlm. 60–63",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "016",
+        "label": "PdP 16 · Bina permainan mudah dalam Scratch",
+        "textbook_ref": "Buku Teks hlm. 66–71",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "017",
+        "label": "PdP 17 · Kongsi projek Scratch dengan rakan",
+        "textbook_ref": "Buku Teks hlm. 70–72",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]

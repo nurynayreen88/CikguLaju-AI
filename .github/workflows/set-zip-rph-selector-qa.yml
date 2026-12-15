@@ -1,0 +1,20 @@
+name: Set ZIP RPH cascading selector QA
+on:
+  pull_request:
+    branches: [production/cikgulaju-web-20261105]
+    paths:
+      - 'web_v1_static_preview/index.html'
+      - 'tests/test_rph_zip_catalog_filters_20261214.mjs'
+      - '.github/workflows/set-zip-rph-selector-qa.yml'
+permissions:
+  contents: read
+jobs:
+  zip-filters:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/test_rph_zip_catalog_filters_20261214.mjs tests/test_rph_zip_ready_partner_20261214.mjs

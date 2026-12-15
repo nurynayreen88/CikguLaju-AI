@@ -13,13 +13,15 @@ assert.doesNotMatch(source,/id="view-upcoming"/,
  "The old bucket must not remain as a hidden orphan");
 
 const features=[
- ["worksheet","Lembaran Kerja"],
- ["bbm","BBM &amp; Aktiviti"],
- ["uasa","Latihan UASA"],
+ ["worksheet","Lembaran Kerja","lembaran-kerja"],
+ ["bbm","BBM &amp; Aktiviti","bbm-aktiviti"],
+ ["uasa","Latihan UASA","latihan-uasa"],
 ];
-const locations=features.map(([id,label])=>{
- const re=new RegExp('<button type="button" class="sidebar-tab sidebar-tab--planned" data-web-view="'+id+'" aria-controls="view-'+id+'">([^<]*|[\\s\\S]*?)<\\/button>');
- const match=nav.match(re);
+const locations=features.map(([id,label,path])=>{
+ const re=new RegExp('<a class="sidebar-tab sidebar-tab--planned" data-web-view="'+id+'" aria-controls="view-'+id+'" href="/menu/'+path+'"[^>]*>[\\s\\S]*?<\\/a>','g');
+ const matches=[...nav.matchAll(re)];
+ assert.equal(matches.length,1,"Expected one planned-feature link: "+id);
+ const match=matches[0];
  assert.ok(match,"Separate sidebar tab missing: "+id);
  assert.ok(match[0].includes(label), "Wrong label for "+id);
  assert.match(match[0],/<span class="sidebar-coming-status">Akan Datang<\/span>/,
@@ -40,7 +42,30 @@ assert.ok(pos("rph")<pos("worksheet") && pos("worksheet")<pos("bbm") &&
  pos("bbm")<pos("uasa") && pos("uasa")<pos("pbd") &&
  pos("pbd")<pos("special"),"Teaching-material features should follow Sediakan RPH");
 assert.doesNotMatch(source,/id="view-kp2027"|data-web-view="kp2027"/);
-assert.match(source,/<select id="curriculum">.*<option value="kssr">KSSR<\/option><option value="kp2027">KP2027<\/option><option value="ppki">Pendidikan Khas<\/option><\/select>/);
+const selector=source.match(/<select id="curriculum">([\s\S]*?)<\/select>/);
+assert.ok(selector,"Curriculum selector remains available");
+const schoolCurricula=[...selector[1].matchAll(/<option value="([^"]*)"([^>]*)>([^<]*)<\/option>/g)]
+ .map(([,value,attrs,textContent])=>({value,hidden:/\bhidden\b/.test(attrs),textContent}));
+assert.deepEqual(schoolCurricula,[
+ {value:"",hidden:false,textContent:"Pilih Kurikulum"},
+ {value:"kssr",hidden:false,textContent:"KSSR"},
+ {value:"kp2027",hidden:false,textContent:"KP2027"},
+ {value:"ppki",hidden:false,textContent:"Pendidikan Khas"},
+ {value:"ppki_kp2027",hidden:true,textContent:"KP2027 Pendidikan Khas"},
+]);
+const streamCode=source.slice(source.indexOf("function streamFor("),source.indexOf('rphStream.addEventListener("change"'));
+const stream={value:""};
+const streamMenu=vm.runInNewContext(streamCode+"\nsyncMaterialsStream",{
+ rphStream:stream,curriculum:{options:schoolCurricula},
+});
+const visibleCurricula=()=>schoolCurricula.filter(o=>o.value&&!o.hidden).map(o=>o.value);
+streamMenu();
+assert.deepEqual(visibleCurricula(),["kssr","kp2027","ppki"]);
+stream.value="perdana";streamMenu();
+assert.deepEqual(visibleCurricula(),["kssr","kp2027"]);
+stream.value="pendidikan-khas";streamMenu();
+assert.deepEqual(visibleCurricula(),["ppki","ppki_kp2027"]);
+assert.equal(schoolCurricula.find(o=>o.value==="ppki").textContent,"KSSR Pendidikan Khas");
 assert.doesNotMatch(source,/<option value="(?:sjkc|sjkt)">KSSR/);
 assert.match(source,/<select id="year" hidden disabled>/);
 assert.match(source,/<select id="subject" hidden disabled>/);
@@ -89,16 +114,30 @@ for(const name of ["today","rph","special","rpt","account","payment","referral",
  "Existing navigation changed unexpectedly: "+name);
 }
 assert.match(nav,/id="web-admin-tab"[^>]*hidden/);
-assert.match(nav,/id="web-referral-tab"[^>]*hidden/);
+assert.doesNotMatch(nav,/id="web-referral-tab"[^>]*hidden/);
+assert.match(source,/id="menu-access-payment" href="\/menu\/bayaran"/);
 assert.match(source,/id="show-materials"/,"Existing RPH options remain");
-assert.match(source,/function showWebView\(name\)/);
+assert.match(source,/function showWebView\(name,\{record=true\}=\{\}\)/);
+const gate=source.slice(source.indexOf("function canActivateWebView("),source.indexOf("function showWebView("));
+assert.ok(gate,"Navigation access guard must exist");
+const context={webViews:new Map([["guide",1],["admin",1],["referral",1]]),
+ webViewLinks:new Map([["guide",{hidden:false}],["admin",{hidden:true}],["referral",{hidden:true}]]),workspacePanel:{hidden:false}};
+const canActivate=vm.runInNewContext(gate+"\ncanActivateWebView",context);
+assert.equal(canActivate("guide"),true);
+assert.equal(canActivate("admin"),false);
+assert.equal(canActivate("referral"),false);
+context.workspacePanel.hidden=true;
+assert.equal(canActivate("guide"),false);
+assert.equal(canActivate("missing"),false);
+
 const scripts=[...source.matchAll(/<script>([\s\S]*?)<\/script>/g)];
 assert.equal(scripts.length,1,"Keep one native inline JS script");
 new vm.Script(scripts[0][1],"web JS must parse");
 const code=scripts[0][1];
 const unitLabelCode=code.slice(code.indexOf("function kp2027UnitDisplayLabel("),code.indexOf("function kp2027DisplayUnits("));
 const navLabelCode=code.slice(code.indexOf("function sourceNavigationLabel("),code.indexOf("function numberedPdpLabel("));
-const labels=vm.runInNewContext(unitLabelCode+"\n"+navLabelCode+"\n({kp2027UnitDisplayLabel,sourceNavigationLabel})");
+const specialReferenceNames=code.slice(code.indexOf("const kp2027PkReferenceNames="),code.indexOf("const kp2027PkSubjectNames="));
+const labels=vm.runInNewContext(specialReferenceNames+"\n"+unitLabelCode+"\n"+navLabelCode+"\n({kp2027UnitDisplayLabel,sourceNavigationLabel})");
 assert.equal(labels.kp2027UnitDisplayLabel("ALAM_KP2027","Diri Saya dan Keluarga","1.1.1"),"Unit 1: Diri Saya dan Keluarga");
 assert.equal(labels.kp2027UnitDisplayLabel("ALAM_KP2027","Inspirasi Alam","4.1.7"),"Unit 4: Inspirasi Alam");
 assert.equal(labels.kp2027UnitDisplayLabel("ALAM_KP2027","Mercu Tanda","5.2.1"),"Unit 6: Mercu Tanda");
@@ -130,13 +169,13 @@ for(const n of [2,3,4,5,6]){
 
 const listeners={};
 function mockSelect(name){
- return {value:"",options:[],addEventListener(event,fn){listeners[name+"."+event]=fn;}};
+ return {value:"",options:[],before(){},addEventListener(event,fn){listeners[name+"."+event]=fn;}};
 }
 const curriculum=mockSelect("curriculum"),year=mockSelect("year"),subject=mockSelect("subject"),unit=mockSelect("unit");
 const lesson=mockSelect("lesson"),theme=mockSelect("theme"),topic=mockSelect("topic"),component=mockSelect("component");
 const catalogueCalls=[];
 const catalogStatus={textContent:"",children:[],replaceChildren(...items){this.children=items;this.textContent=items.map(x=>x.textContent||"").join(" ");}};
-const makeNode=()=>({textContent:"",children:[],append(...items){this.children.push(...items);},replaceChildren(){this.children=[];}});
+const makeNode=()=>({textContent:"",children:[],addEventListener(){},append(...items){this.children.push(...items);},replaceChildren(){this.children=[];}});
 assert.doesNotMatch(source,/id="dlp-review-data"|id="dlp-rph-preview"/);
 const variantRpt={hidden:true,dataset:{}}, materials={hidden:true,disabled:true};
 const materialAccessNotice={hidden:true,textContent:""};
@@ -147,12 +186,14 @@ const kpPilotPdf={disabled:true,dataset:{kp2027Format:"pdf"},addEventListener(ev
 const kpPilotRequests=[];
 let checkedRph=0;
 let useThemeBank=false;
+let bmSjkcEnabled=false;
 let englishV2Enabled=false;
 let englishSjkEnabled=false;
 let moralSjkcEnabled=false;
 let pjSjkcEnabled=false;
 let mathSjkcEnabled=false;
 let alamSjkcEnabled=false;
+let tamilSkEnabled=false;
 const bmLegacySwitch={hidden:true,textContent:"",addEventListener(event,fn){listeners["bmLegacy."+event]=fn;}};
 const thematicItems=[
  [1,1,"Kekeluargaan","Mendengar"],[2,1,"Kekeluargaan","Bertutur"],[34,2,"Kemasyarakatan","Mendengar"],[68,3,"Kesihatan dan Kebersihan","Mendengar"],[101,4,"Keselamatan","Mendengar"],[130,5,"Perpaduan","Mendengar"],[153,6,"Kebudayaan, Kesenian dan Estetika","Mendengar"]
@@ -177,11 +218,14 @@ const ctx={
  window:{cikgulajuSubjectVariants:variants},rphSubjectPicker:{sync(){}},
  document:{createElement:makeNode,createTextNode:text=>({textContent:text}),
   querySelector(selector){
+    if(selector==='meta[name="cikgulaju-bm-sjkc-enabled"]')return {content:bmSjkcEnabled?"1":"0"};
     if(selector==='meta[name="cikgulaju-english-v2-enabled"]')return {content:englishV2Enabled?"1":"0"};
     if(selector==='meta[name="cikgulaju-english-sjk-enabled"]')return {content:englishSjkEnabled?"1":"0"};
     if(selector==='meta[name="cikgulaju-moral-sjkc-enabled"]')return {content:moralSjkcEnabled?"1":"0"};
     if(selector==='meta[name="cikgulaju-math-sjkc-enabled"]')return {content:mathSjkcEnabled?"1":"0"};
     if(selector==='meta[name="cikgulaju-alam-sjkc-enabled"]')return {content:alamSjkcEnabled?"1":"0"};
+    if(selector==='meta[name="cikgulaju-tamil-sk-enabled"]')return {content:tamilSkEnabled?"1":"0"};
+    if(selector==='meta[name="cikgulaju-iban-sk-enabled"]'||selector==='meta[name="cikgulaju-bc-sjkc-enabled"]')return {content:"0"};
     assert.equal(selector,'meta[name="cikgulaju-pj-sjkc-enabled"]');
     return {content:pjSjkcEnabled?"1":"0"};
   },
@@ -194,6 +238,10 @@ const ctx={
  async fetch(url,options){
   kpPilotRequests.push({url,options});
   if(url==="/api/web/teacher/profile")return {ok:true,json:async()=>({})};
+  if(url.endsWith("/bahasa-melayu-sjkc/available")){
+   const lessons=Array.from({length:158},(_,i)=>i+1);
+   return {ok:true,json:async()=>({label:"Bahasa Melayu SJKC",lessons,items:lessons.map(no=>({no,unit:`Tema ${Math.ceil(no/27)}: Pilihan`,tajuk:`Tajuk ${no}`,sp:"1.1.1"}))})};
+  }
   if(url.endsWith("/matematik-sjkc/available")){
    const lessons=Array.from({length:125},(_,i)=>i+1);
    return {ok:true,json:async()=>({label:"Matematik SJKC",lessons,items:lessons.map(no=>({no,unit:no<=24?"Unit 1: Nombor":"Unit 2: Operasi",tajuk:`Tajuk ${no}`,sp:no<=24?"1.1.1":"2.1.1"}))})};
@@ -211,6 +259,7 @@ const ctx={
    }
   })};
   if(useThemeBank&&url.endsWith("/bahasa-melayu-sk/available"))return {ok:true,json:async()=>({catalog_mode:"bm-theme-v1",groups:{A:thematicItems.map(e=>e.no),B:[]},items:{A:thematicItems,B:[]},legacy_five_p_available:true,rph_variants:["lengkap"],five_p_groups:{A:[],B:[]}})};
+  if(url.endsWith("/pendidikan-jasmani/lesson-30/available"))return {ok:false,status:503,json:async()=>({code:"PJ30_NOT_READY"})};
   if(url.includes("/bahasa-melayu-sk/available")||url.endsWith("/pendidikan-jasmani/available")){
     const bm=url.includes("/bahasa-melayu-sk/available"),last=bm?178:64;
     return {ok:true,json:async()=>({groups:{A:[1,last],B:[]},items:{
@@ -268,6 +317,7 @@ const ctx={
  async checkRphAvailability(){checkedRph++;},
 };
 vm.runInNewContext(code.slice(code.indexOf("const subjectVariants="),code.indexOf("async function loadOptions("))
+ +"\n"+code.slice(code.indexOf("function isPkYearOne("),code.indexOf("function streamFor("))
  +"\n"+code.slice(code.indexOf('curriculum.addEventListener("change"'),code.indexOf('const MATERIAL_CATEGORIES'))
  +"\n"+code.slice(code.indexOf("function syncRphMaterialsAccess("),code.indexOf("function materialRow("))
 ,ctx);
@@ -286,6 +336,13 @@ vm.runInNewContext(code.slice(code.indexOf("const subjectVariants="),code.indexO
  assert.match(ctx.help,/Download Word\/PDF/i);
  assert.match(ctx.catalogStatus.textContent,/Alam dan Manusia/);
  assert.deepEqual(catalogueCalls,[]);
+ assert.ok(!subject.options.some(x=>x.value==="TAMIL_SK_KP2027"),"Tamil SK hidden with draft backing assets");
+ tamilSkEnabled=true;
+ await listeners["year.change"]();
+ assert.equal(subject.options.find(x=>x.value==="TAMIL_SK_KP2027")?.label,"Bahasa Tamil SK (Berasaskan Dokumen Kurikulum)");
+ tamilSkEnabled=false;
+ await listeners["year.change"]();
+ assert.ok(!subject.options.some(x=>x.value==="TAMIL_SK_KP2027"),"Tamil SK removed after its release switch closes");
  englishV2Enabled=true;
  await listeners["year.change"]();
  assert.ok(subject.options.some(x=>x.value==="ENGLISH_SK_KP2027_V2"),"English V2 visible when release switch is on");
@@ -295,7 +352,7 @@ vm.runInNewContext(code.slice(code.indexOf("const subjectVariants="),code.indexO
  assert.ok(!subject.options.some(x=>x.value==="ENGLISH_SJK_KP2027"),"SJK hidden by default");
  englishSjkEnabled=true;
  await listeners["year.change"]();
- assert.equal(subject.options.find(x=>x.value==="ENGLISH_SJK_KP2027")?.label,"Bahasa Inggeris SJK");
+ assert.equal(subject.options.find(x=>x.value==="ENGLISH_SJK_KP2027")?.label,"Bahasa Inggeris SJK (DK + Buku Teks)");
  assert.ok(!subject.options.some(x=>x.value==="ENGLISH_SK_KP2027_V2"),"SJK does not enable SK V2");
  englishV2Enabled=true;
  await listeners["year.change"]();
@@ -308,7 +365,7 @@ vm.runInNewContext(code.slice(code.indexOf("const subjectVariants="),code.indexO
  assert.ok(!subject.options.some(x=>x.value==="MORAL_SJKC_KP2027"));
  moralSjkcEnabled=true;
  await listeners["year.change"]();
- assert.equal(subject.options.find(x=>x.value==="MORAL_SJKC_KP2027")?.label,"Pendidikan Moral SJKC");
+ assert.equal(subject.options.find(x=>x.value==="MORAL_SJKC_KP2027")?.label,"Pendidikan Moral SJKC (DK + Buku Teks)");
  assert.ok(subject.options.some(x=>x.value==="MORAL_KP2027"),"SK remains available");
  moralSjkcEnabled=false;
  await listeners["year.change"]();
@@ -316,16 +373,32 @@ vm.runInNewContext(code.slice(code.indexOf("const subjectVariants="),code.indexO
  assert.ok(!subject.options.some(x=>x.value==="PJ_SJKC_KP2027"));
  pjSjkcEnabled=true;
  await listeners["year.change"]();
- assert.equal(subject.options.find(x=>x.value==="PJ_SJKC_KP2027")?.label,"Pendidikan Jasmani SJKC");
+ assert.equal(subject.options.find(x=>x.value==="PJ_SJKC_KP2027")?.label,"Pendidikan Jasmani SJKC (DK + Buku Teks)");
  assert.ok(subject.options.some(x=>x.value==="PJ_KP2027"));
  assert.ok(!subject.options.some(x=>x.value==="MORAL_SJKC_KP2027"));
  pjSjkcEnabled=false;
  await listeners["year.change"]();
  assert.ok(!subject.options.some(x=>x.value==="PJ_SJKC_KP2027"));
+ assert.ok(!subject.options.some(x=>x.value==="BM_SJKC_KP2027"));
+ bmSjkcEnabled=true;
+ await listeners["year.change"]();
+ assert.equal(subject.options.find(x=>x.value==="BM_SJKC_KP2027")?.label,"Bahasa Melayu SJKC (KP2027)");
+ assert.ok(subject.options.some(x=>x.value==="BM_SK_KP2027"));
+ subject.value="BM_SJKC_KP2027";
+ await listeners["subject.change"]();
+ assert.equal(kpPilotRequests.at(-1).url,"/api/kp2027/sjkc/tahun-1/bahasa-melayu-sjkc/available");
+ assert.equal(kpPilotGroup.hidden,true);
+ assert.equal(unit.options.length,7);
+ unit.value="Tema 1: Pilihan";
+ await listeners["unit.change"]();
+ assert.equal(lesson.options.length,28);
+ bmSjkcEnabled=false;
+ await listeners["year.change"]();
+ assert.ok(!subject.options.some(x=>x.value==="BM_SJKC_KP2027"));
  assert.ok(!subject.options.some(x=>x.value==="MATH_SJKC_KP2027"));
  mathSjkcEnabled=true;
  await listeners["year.change"]();
- assert.equal(subject.options.find(x=>x.value==="MATH_SJKC_KP2027")?.label,"Matematik SJKC");
+ assert.equal(subject.options.find(x=>x.value==="MATH_SJKC_KP2027")?.label,"Matematik SJKC (DK + Buku Teks)");
  assert.ok(subject.options.some(x=>x.value==="MATH_KP2027"));
  assert.ok(!subject.options.some(x=>x.value==="PJ_SJKC_KP2027"));
  subject.value="MATH_SJKC_KP2027";
@@ -343,7 +416,7 @@ vm.runInNewContext(code.slice(code.indexOf("const subjectVariants="),code.indexO
  assert.ok(!subject.options.some(x=>x.value==="ALAM_SJKC_KP2027"));
  alamSjkcEnabled=true;
  await listeners["year.change"]();
- assert.equal(subject.options.find(x=>x.value==="ALAM_SJKC_KP2027")?.label,"Alam dan Manusia SJKC");
+ assert.equal(subject.options.find(x=>x.value==="ALAM_SJKC_KP2027")?.label,"Alam dan Manusia SJKC (DK + Buku Teks)");
  assert.ok(subject.options.some(x=>x.value==="ALAM_KP2027"));
  assert.ok(!subject.options.some(x=>x.value==="PJ_SJKC_KP2027"));
  subject.value="ALAM_SJKC_KP2027";

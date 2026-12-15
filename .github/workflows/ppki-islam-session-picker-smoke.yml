@@ -1,0 +1,95 @@
+name: PPKI Islam session picker smoke
+on:
+  push:
+    branches: [codex/ppki-kp2027-pi-tempoh-pilot-20261211]
+permissions:
+  contents: read
+jobs:
+  picker:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - run: |
+          python - <<'PY'
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          from playwright.sync_api import sync_playwright, expect
+          
+          ROOT = 'http://cikgulaju-test.local'
+          HTML = Path('web_v1_static_preview/index.html').read_text()
+          ASSETS = {}
+          for folder in [Path('web_v1_static_preview'), Path('web')]:
+              for asset in folder.rglob('*.js'):
+                  ASSETS.setdefault(asset.name, asset)
+          WEEKS = [5, *range(7,18), *range(20,39), 40]
+          ITEMS = [dict(id=i*6+j,field=f'Minggu {w}',title=f'Tajuk {w}-{j}',sp='1.1.1',week=w,slot=j)
+                   for i,w in enumerate(WEEKS) for j in range(1,7)]
+          INVENTORY = dict(stream='pendidikan-khas',curriculum='kp2027',year=1,
+                           subject='Pendidikan Islam (Rujukan sementara)',duration_options=[30,60],items=ITEMS)
+          
+          with sync_playwright() as p:
+              browser = p.chromium.launch(headless=True)
+              for available in (False, True):
+                  page = browser.new_page(viewport=dict(width=390,height=800))
+                  page.on('pageerror',lambda e: print('Page exception:', e))
+                  def serve(route):
+                      path = route.request.url.removeprefix(ROOT)
+                      if path.startswith('/api/auth/telegram/session'):
+                          route.fulfill(json=dict(rph_access_mode='paid', display_name='Guru Ujian'))
+                      elif path.endswith('/pendidikan-islam-bertempoh/available'):
+                          route.fulfill(status=200 if available else 404,json=INVENTORY if available else {})
+                      elif path == '/menu/sediakan-rph':
+                          route.fulfill(content_type='text/html; charset=utf-8',body=HTML)
+                      elif path.startswith('/assets/'):
+                          key = Path(urlsplit(path).path).name
+                          src = ASSETS.get(key)
+                          payload = src.read_bytes() if src else b''
+                          route.fulfill(content_type='application/javascript',body=payload)
+                      elif path.startswith('/'):
+                          route.fulfill(json={})
+                      else:
+                          route.abort()
+                  page.route('**/*',serve)
+                  page.goto(ROOT+'/menu/sediakan-rph',wait_until='domcontentloaded')
+                  expect(page.locator('#workspace')).to_be_visible()
+                  page.locator('[data-web-view=rph]').click()
+                  expect(page.locator('#rph-stream')).to_be_visible()
+                  page.select_option('#rph-stream','pendidikan-khas')
+                  page.select_option('#curriculum','ppki_kp2027')
+                  with page.expect_response('**/pendidikan-islam-bertempoh/available'):
+                      page.select_option('#year','1')
+                  expect(page.locator('#subject option[value="PI_PK_KP2027"]')).to_have_count(1)
+                  expect(page.locator('#pi-ref-minutes')).to_be_hidden()
+                  new = page.locator('#subject option[value="PI_PK_RUJUKAN"]')
+                  expect(new).to_have_count(int(available))
+                  if not available:
+                      page.close()
+                      continue
+                  page.select_option('#subject','PI_PK_RUJUKAN',force=True)
+                  page.select_option('#unit','Minggu 40')
+                  minutes = page.locator('#pi-ref-minutes')
+                  expect(minutes).to_be_visible()
+                  assert minutes.locator('option').all_text_contents() == ['30 minit','60 minit']
+                  expect(page.locator('#pi-ref-schedule')).to_have_count(0)
+                  choices = page.locator('#lesson option')
+                  expect(choices).to_have_count(7)
+                  minutes.select_option('60')
+                  expect(choices).to_have_count(6)
+                  expect(choices.nth(2)).to_contain_text('Waktu 2 + 3')
+                  page.select_option('#pi-ref-school','SJK')
+                  expect(choices).to_have_count(4)
+                  minutes.select_option('30')
+                  expect(choices).to_have_count(5)
+                  assert page.locator('#unit option').all_text_contents()[-1] == 'Minggu 40'
+                  page.select_option('#year','')
+                  expect(minutes).to_be_hidden()
+                  page.close()
+              browser.close()
+          PY

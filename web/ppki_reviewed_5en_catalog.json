@@ -1,0 +1,901 @@
+[
+  {
+    "value": "1",
+    "label": "Unit 1: Day and Night",
+    "component": "English",
+    "printed_unit": 1,
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Listen to a day's routine",
+        "textbook_ref": "Textbook pp. 1",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.1; 1.2.2"
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Ask about a daily activity",
+        "textbook_ref": "Textbook pp. 2, 4",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "2.1.2"
+      },
+      {
+        "value": "003",
+        "label": "PdP 3 · Read and match time statements",
+        "textbook_ref": "Textbook pp. 3",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.1; 3.1.2"
+      },
+      {
+        "value": "004",
+        "label": "PdP 4 · Read a short timetable",
+        "textbook_ref": "Textbook pp. 4–5",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.1; 3.1.2; 3.2.1"
+      },
+      {
+        "value": "005",
+        "label": "PdP 5 · Punctuate routine sentences",
+        "textbook_ref": "Textbook pp. 4 (context)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.2.1"
+      },
+      {
+        "value": "006",
+        "label": "PdP 6 · Draft a timetable description",
+        "textbook_ref": "Textbook pp. 5",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.2; 4.2.3"
+      },
+      {
+        "value": "007",
+        "label": "PdP 7 · Present a paper clock from a story",
+        "textbook_ref": "Textbook pp. 6",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "5.3.1"
+      }
+    ]
+  },
+  {
+    "value": "2",
+    "label": "Unit 2: All About Scouts",
+    "component": "English",
+    "printed_unit": 2,
+    "lessons": [
+      {
+        "value": "008",
+        "label": "PdP 8 · Listen to a fictional scout session",
+        "textbook_ref": "Textbook pp. 7",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.1; 1.2.3; 1.2.4"
+      },
+      {
+        "value": "009",
+        "label": "PdP 9 · Ask about a familiar club",
+        "textbook_ref": "Textbook pp. 8",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "2.1.1"
+      },
+      {
+        "value": "010",
+        "label": "PdP 10 · Describe a uniform item",
+        "textbook_ref": "Textbook pp. 9",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "2.1.4; 4.1.3"
+      },
+      {
+        "value": "011",
+        "label": "PdP 11 · Read a scout activity account",
+        "textbook_ref": "Textbook pp. 10–11",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.1; 3.1.2; 3.2.1"
+      },
+      {
+        "value": "012",
+        "label": "PdP 12 · Draft and spell scout activity sentences",
+        "textbook_ref": "Textbook pp. 10–11",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.2.2; 4.2.3"
+      },
+      {
+        "value": "013",
+        "label": "PdP 13 · Play a story memory game",
+        "textbook_ref": "Textbook pp. 12 (game context)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "5.2.1"
+      }
+    ]
+  },
+  {
+    "value": "3",
+    "label": "Unit 3: Spend Wisely",
+    "component": "English",
+    "printed_unit": 3,
+    "lessons": [
+      {
+        "value": "014",
+        "label": "PdP 14 · Listen to a school shopping plan",
+        "textbook_ref": "Textbook pp. 13",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.1; 1.2.4"
+      },
+      {
+        "value": "015",
+        "label": "PdP 15 · Ask about pretend canteen routines",
+        "textbook_ref": "Textbook pp. 14",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "2.1.2"
+      },
+      {
+        "value": "016",
+        "label": "PdP 16 · Describe pictured practice tokens",
+        "textbook_ref": "Textbook pp. 15",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "2.1.4"
+      },
+      {
+        "value": "017",
+        "label": "PdP 17 · Read a stationery list and passage",
+        "textbook_ref": "Textbook pp. 16",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.1; 3.1.2"
+      },
+      {
+        "value": "018",
+        "label": "PdP 18 · Write an invitation for a fictional sale",
+        "textbook_ref": "Textbook pp. 17 (context)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.1.1; 4.2.3"
+      },
+      {
+        "value": "019",
+        "label": "PdP 19 · Sing a saving rhyme and a related song",
+        "textbook_ref": "Textbook pp. 18",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "5.1.1(i); 5.1.1(ii)"
+      }
+    ]
+  },
+  {
+    "value": "4",
+    "label": "Unit 4: A Bug’s Life",
+    "component": "English",
+    "printed_unit": 4,
+    "lessons": [
+      {
+        "value": "020",
+        "label": "PdP 20 · Listen for insect clues",
+        "textbook_ref": "Textbook pp. 19",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.1; 1.2.2; 1.2.4"
+      },
+      {
+        "value": "021",
+        "label": "PdP 21 · Describe an insect or a spider",
+        "textbook_ref": "Textbook pp. 20",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "2.1.4"
+      },
+      {
+        "value": "022",
+        "label": "PdP 22 · Read how fireflies and spiders differ",
+        "textbook_ref": "Textbook pp. 21, 24",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.1; 3.1.2"
+      },
+      {
+        "value": "023",
+        "label": "PdP 23 · Read and retell A Helpful Firefly",
+        "textbook_ref": "Textbook pp. 22–23",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.2.1; 2.2.1"
+      },
+      {
+        "value": "024",
+        "label": "PdP 24 · Punctuate descriptions of insects",
+        "textbook_ref": "Textbook pp. 24 (context)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.2.1"
+      },
+      {
+        "value": "025",
+        "label": "PdP 25 · Present a story-inspired beehive picture",
+        "textbook_ref": "Textbook pp. 25–26",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "5.3.1"
+      }
+    ]
+  },
+  {
+    "value": "5",
+    "label": "Unit 5: Music All Around",
+    "component": "English",
+    "printed_unit": 5,
+    "lessons": [
+      {
+        "value": "026",
+        "label": "PdP 26 · Listen to an instrument rehearsal",
+        "textbook_ref": "Textbook pp. 27",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.1; 1.2.2"
+      },
+      {
+        "value": "027",
+        "label": "PdP 27 · Describe instruments to a partner",
+        "textbook_ref": "Textbook pp. 28–29",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "2.1.4"
+      },
+      {
+        "value": "028",
+        "label": "PdP 28 · Read about traditional and modern instruments",
+        "textbook_ref": "Textbook pp. 29",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.1; 3.1.2"
+      },
+      {
+        "value": "029",
+        "label": "PdP 29 · Read and retell The Brave Musicians",
+        "textbook_ref": "Textbook pp. 30–32",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.2.1; 2.2.1"
+      },
+      {
+        "value": "030",
+        "label": "PdP 30 · Edit a music festival notice",
+        "textbook_ref": "Textbook pp. 33",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.2.1"
+      },
+      {
+        "value": "031",
+        "label": "PdP 31 · Present a pretend sound-making design",
+        "textbook_ref": "Textbook pp. 34 (design inspiration)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "5.3.1"
+      }
+    ]
+  },
+  {
+    "value": "6",
+    "label": "Unit 6: Go Green, Help Clean",
+    "component": "English",
+    "printed_unit": 6,
+    "lessons": [
+      {
+        "value": "032",
+        "label": "PdP 32 · Listen to a playground clean-up report",
+        "textbook_ref": "Textbook pp. 35–37",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.1; 1.2.2; 1.2.4"
+      },
+      {
+        "value": "033",
+        "label": "PdP 33 · Predict what changes in a cleaner park",
+        "textbook_ref": "Textbook pp. 36–37",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "2.1.3"
+      },
+      {
+        "value": "034",
+        "label": "PdP 34 · Write a safe recycling sequence",
+        "textbook_ref": "Textbook pp. 38–39",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.1.2(i)"
+      },
+      {
+        "value": "035",
+        "label": "PdP 35 · Read and sort classroom recycling labels",
+        "textbook_ref": "Textbook pp. 39–40",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.1; 3.1.2"
+      },
+      {
+        "value": "036",
+        "label": "PdP 36 · Read a short Earth Hour notice",
+        "textbook_ref": "Textbook pp. 40–41",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.1; 3.1.2; 4.1.1"
+      },
+      {
+        "value": "037",
+        "label": "PdP 37 · Sing a class song about caring for a park",
+        "textbook_ref": "Textbook pp. 42 (theme)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "5.1.1(ii)"
+      }
+    ]
+  },
+  {
+    "value": "7",
+    "label": "Unit 7: Track and Field",
+    "component": "English",
+    "printed_unit": 7,
+    "lessons": [
+      {
+        "value": "038",
+        "label": "PdP 38 · Listen to a Sports Day briefing",
+        "textbook_ref": "Textbook pp. 43",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.1; 1.2.2; 1.2.4"
+      },
+      {
+        "value": "039",
+        "label": "PdP 39 · Predict what happens in a team scenario",
+        "textbook_ref": "Textbook pp. 44, 48 (story context)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "2.1.3"
+      },
+      {
+        "value": "040",
+        "label": "PdP 40 · Read sports event cards",
+        "textbook_ref": "Textbook pp. 45–47",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.1; 3.1.2"
+      },
+      {
+        "value": "041",
+        "label": "PdP 41 · Retell a sportsmanship story",
+        "textbook_ref": "Textbook pp. 48",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.2.1; 2.2.1"
+      },
+      {
+        "value": "042",
+        "label": "PdP 42 · Write details from an athlete profile",
+        "textbook_ref": "Textbook pp. 49",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.1.1; 4.2.3"
+      },
+      {
+        "value": "043",
+        "label": "PdP 43 · Present a medal for good teamwork",
+        "textbook_ref": "Textbook pp. 48, 50",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "5.3.1"
+      }
+    ]
+  },
+  {
+    "value": "8",
+    "label": "Unit 8: Having Fun",
+    "component": "English",
+    "printed_unit": 8,
+    "lessons": [
+      {
+        "value": "044",
+        "label": "PdP 44 · Listen to a funfair visit",
+        "textbook_ref": "Textbook pp. 51, 56",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.3; 1.2.4"
+      },
+      {
+        "value": "045",
+        "label": "PdP 45 · Talk about favourite attractions",
+        "textbook_ref": "Textbook pp. 52–53",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "2.1.1; 2.1.4"
+      },
+      {
+        "value": "046",
+        "label": "PdP 46 · Read signs at a funfair",
+        "textbook_ref": "Textbook pp. 54–55",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.1; 3.1.2"
+      },
+      {
+        "value": "047",
+        "label": "PdP 47 · Read across a funfair visit",
+        "textbook_ref": "Textbook pp. 55–56",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.2; 3.2.1"
+      },
+      {
+        "value": "048",
+        "label": "PdP 48 · Write an ordered turn-taking routine",
+        "textbook_ref": "Textbook pp. 54, 57",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.1.2(i); 4.2.1"
+      },
+      {
+        "value": "049",
+        "label": "PdP 49 · Sing an original fairground song",
+        "textbook_ref": "Textbook pp. 58 (song context)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "5.1.1(ii)"
+      }
+    ]
+  },
+  {
+    "value": "9",
+    "label": "Unit 9: What Should We Do?",
+    "component": "English",
+    "printed_unit": 9,
+    "lessons": [
+      {
+        "value": "050",
+        "label": "PdP 50 · Listen to a getting-help story",
+        "textbook_ref": "Textbook pp. 59–60, 63",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.3; 1.2.4"
+      },
+      {
+        "value": "051",
+        "label": "PdP 51 · Predict what a character can do next",
+        "textbook_ref": "Textbook pp. 59–60",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "2.1.3"
+      },
+      {
+        "value": "052",
+        "label": "PdP 52 · Write a route to a safe meeting point",
+        "textbook_ref": "Textbook pp. 61 (location context)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.1.2(ii)"
+      },
+      {
+        "value": "053",
+        "label": "PdP 53 · Read and retell a getting-help story",
+        "textbook_ref": "Textbook pp. 63",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.2; 3.2.1; 2.2.1"
+      },
+      {
+        "value": "054",
+        "label": "PdP 54 · Draft a fictional drill notice",
+        "textbook_ref": "Textbook pp. 59–60 (context)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.1.1; 4.2.3"
+      },
+      {
+        "value": "055",
+        "label": "PdP 55 · Sing a song about asking a trusted adult",
+        "textbook_ref": "Textbook pp. 66 (theme)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "5.1.1(ii)"
+      }
+    ]
+  },
+  {
+    "value": "10",
+    "label": "Unit 10: Harmonious Malaysia",
+    "component": "English",
+    "printed_unit": 10,
+    "lessons": [
+      {
+        "value": "056",
+        "label": "PdP 56 · Listen to a class display about Malaysia",
+        "textbook_ref": "Textbook pp. 67–69",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.1; 1.2.2; 1.2.4"
+      },
+      {
+        "value": "057",
+        "label": "PdP 57 · Ask about celebration preferences",
+        "textbook_ref": "Textbook pp. 68, 70–71",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "2.1.1"
+      },
+      {
+        "value": "058",
+        "label": "PdP 58 · Read how families celebrate",
+        "textbook_ref": "Textbook pp. 70–71",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.1; 3.1.2"
+      },
+      {
+        "value": "059",
+        "label": "PdP 59 · Find and categorise craft words",
+        "textbook_ref": "Textbook pp. 72",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.3"
+      },
+      {
+        "value": "060",
+        "label": "PdP 60 · Write labels for a class crafts display",
+        "textbook_ref": "Textbook pp. 72",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.1.1; 4.1.3; 4.2.3"
+      },
+      {
+        "value": "061",
+        "label": "PdP 61 · Recall elements of a historical picture story",
+        "textbook_ref": "Textbook pp. 74",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.2.1; 5.2.1"
+      }
+    ]
+  },
+  {
+    "value": "11",
+    "label": "Unit 11: Tales of Giants",
+    "component": "English",
+    "printed_unit": 11,
+    "lessons": [
+      {
+        "value": "062",
+        "label": "PdP 62 · Listen to dinosaur clues and short questions",
+        "textbook_ref": "Textbook pp. 75, 80–81",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.1; 1.2.2; 1.2.4"
+      },
+      {
+        "value": "063",
+        "label": "PdP 63 · Listen to and read Brachy the Hero",
+        "textbook_ref": "Textbook pp. 76–78",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.3; 3.2.1"
+      },
+      {
+        "value": "064",
+        "label": "PdP 64 · Describe pictured dinosaurs",
+        "textbook_ref": "Textbook pp. 79–81",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "2.1.4; 4.1.3"
+      },
+      {
+        "value": "065",
+        "label": "PdP 65 · Use a picture dictionary for dinosaur words",
+        "textbook_ref": "Textbook pp. 80–81",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.3"
+      },
+      {
+        "value": "066",
+        "label": "PdP 66 · Hear and say target sounds in familiar words",
+        "textbook_ref": "Textbook pp. 80–81 (theme)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.1.1; 4.2.2"
+      },
+      {
+        "value": "067",
+        "label": "PdP 67 · Present a shape dinosaur from a story",
+        "textbook_ref": "Textbook pp. 76–77, 82",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "5.3.1"
+      }
+    ]
+  },
+  {
+    "value": "12",
+    "label": "Unit 12: Silver Screen",
+    "component": "English",
+    "printed_unit": 12,
+    "lessons": [
+      {
+        "value": "068",
+        "label": "PdP 68 · Listen to fictional movie introductions",
+        "textbook_ref": "Textbook pp. 83",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "1.2.1; 1.2.2"
+      },
+      {
+        "value": "069",
+        "label": "PdP 69 · Predict what a movie poster is about",
+        "textbook_ref": "Textbook pp. 84",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "2.1.3; 2.1.1"
+      },
+      {
+        "value": "070",
+        "label": "PdP 70 · Read cinema signs and showtimes",
+        "textbook_ref": "Textbook pp. 85–87",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "3.1.1; 3.1.2"
+      },
+      {
+        "value": "071",
+        "label": "PdP 71 · Write directions inside a model cinema",
+        "textbook_ref": "Textbook pp. 85–86 (context)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.1.2(ii); 4.2.1"
+      },
+      {
+        "value": "072",
+        "label": "PdP 72 · Write a short film review",
+        "textbook_ref": "Textbook pp. 87, 89",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "4.1.1; 4.2.3"
+      },
+      {
+        "value": "073",
+        "label": "PdP 73 · Present a cinema story display",
+        "textbook_ref": "Textbook pp. 88, 90 (presentation inspiration)",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "English",
+        "standard_pembelajaran": "5.2.1; 5.3.1"
+      }
+    ]
+  }
+]

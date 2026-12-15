@@ -254,7 +254,7 @@
       '<button id="email-link-button" type="button">Pautkan Emel</button>',
       '<p id="email-link-status" class="notice" role="status" aria-live="polite"></p>'
     ].join("");
-    accountHeading.insertAdjacentElement("afterend", card);
+    accountView.append(card);
 
     const linkButton = document.getElementById("email-link-button");
     const linkEmail = document.getElementById("email-link-address");

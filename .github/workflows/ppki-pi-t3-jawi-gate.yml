@@ -1,0 +1,31 @@
+name: KSSR PPKI Year 3 Jawi release gate
+on:
+  push:
+    branches: ['release/ppki-pi-t3-jawi-preview']
+  pull_request:
+    paths:
+      - 'web/ppki_pi_t3*'
+      - 'tests/test_ppki_pi_t3_jawi_menu.cjs'
+      - '.github/workflows/ppki-pi-t3-jawi-gate.yml'
+permissions:
+  contents: read
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate exact subject scope and withheld PdP
+        run: node tests/test_ppki_pi_t3_jawi_menu.cjs
+      - name: Validate Python syntax and archive metadata
+        run: |
+          python -m py_compile web/ppki_pi_t3_release.py web/ppki_pi_t3_teacher_fields.py tools/run_web_production.py
+          python - <<'PY'
+          import json, re
+          from pathlib import Path
+          d=json.loads(Path('web/ppki_pi_t3_release_manifest.json').read_text())
+          assert set(d['shards'])=={'rph'}
+          assert 1000 <= d['shards']['rph']['bytes'] <= 3000000
+          ids=set(range(1,37))-{33}
+          assert set(d['files'])=={f'{folder}/{i:03}.{ext}' for i in ids for folder,ext in (('Word','docx'),('PDF','pdf'))}
+          assert all(re.fullmatch('[a-f0-9]{64}', row['sha256']) and row['shard']=='rph' for row in d['files'].values())
+          PY

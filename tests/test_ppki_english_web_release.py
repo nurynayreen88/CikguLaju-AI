@@ -40,6 +40,86 @@ class TestPPKIEnglishWebRelease(unittest.TestCase):
                 ppki, "_request", side_effect=ppki.NativeRPHUnavailable("unavailable")):
             self.assertEqual(ppki.get_options("subjects", 2), legacy["subjects"])
 
+    def test_year_three_local_english_does_not_shadow_year_two(self):
+        legacy = {"subjects": [{"value": ppki.SUBJECT, "label": "Pengurusan Kehidupan"}]}
+        local = [{"value": "1", "label": "Hello Again",
+                  "lessons": [{"value": "001", "label": "School greetings"}]}]
+
+        def local_source(year, subject):
+            return local if (year, subject) == (3, ppki.ENGLISH_SUBJECT) else []
+
+        with patch.object(ppki, "catalog", return_value=legacy), patch.object(
+                ppki, "local_catalog", side_effect=local_source), patch.object(
+                ppki, "_request", return_value=json.dumps(source()).encode()):
+            for year, title in ((2, "Welcome Back"), (3, "Hello Again")):
+                self.assertEqual([x["value"] for x in ppki.get_options("subjects", year)],
+                                 [ppki.ENGLISH_SUBJECT, ppki.SUBJECT])
+                self.assertEqual(ppki.get_options("units", year, ppki.ENGLISH_SUBJECT),
+                                 [{"value": "1", "label": title}])
+                self.assertEqual(ppki.validate_selection(year, ppki.ENGLISH_SUBJECT, "1", "001")["value"], "001")
+            self.assertNotIn(ppki.ENGLISH_SUBJECT, [x["value"] for x in ppki.get_options("subjects", 4)])
+        with patch.object(ppki, "catalog", return_value=legacy), patch.object(
+                ppki, "local_catalog", return_value=[]):
+            self.assertEqual(ppki.get_options("subjects", 3), legacy["subjects"])
+            self.assertEqual(ppki.get_options("units", 3, ppki.ENGLISH_SUBJECT), [])
+
+    def test_year_four_release_is_scoped_independently(self):
+        legacy = {"subjects": [{"value": ppki.SUBJECT, "label": "Pengurusan Kehidupan"}]}
+
+        def catalog_by_year(year, subject):
+            if subject == ppki.ENGLISH_SUBJECT and year == 4:
+                return [{"value": "1", "label": "Fun at the Park",
+                         "lessons": [{"value": "001", "label": "Playground clues"}]}]
+            return []
+
+        with patch.object(ppki, "catalog", return_value=legacy), patch.object(
+                ppki, "local_catalog", side_effect=catalog_by_year), patch.object(
+                ppki, "_request", return_value=json.dumps(source()).encode()):
+            self.assertEqual(ppki.get_options("units", 4, ppki.ENGLISH_SUBJECT),
+                             [{"value": "1", "label": "Fun at the Park"}])
+            self.assertEqual(ppki.validate_selection(4, ppki.ENGLISH_SUBJECT, "1", "001")["value"], "001")
+            self.assertEqual(ppki.get_options("subjects", 3), legacy["subjects"])
+            self.assertEqual(ppki.get_options("units", 2, ppki.ENGLISH_SUBJECT),
+                             [{"value": "1", "label": "Welcome Back"}])
+
+    def test_year_five_is_independent_of_year_two_and_year_four(self):
+        legacy = {"subjects": [{"value": ppki.SUBJECT, "label": "Pengurusan Kehidupan"}]}
+        unit = {"value": "1", "label": "Day and Night",
+                "lessons": [{"value": "001", "label": "Listen to a day's routine"}]}
+
+        def catalog_by_year(year, subject):
+            return [unit] if (year, subject) == (5, ppki.ENGLISH_SUBJECT) else []
+
+        with patch.object(ppki, "catalog", return_value=legacy), patch.object(
+                ppki, "local_catalog", side_effect=catalog_by_year), patch.object(
+                ppki, "_request", return_value=json.dumps(source()).encode()):
+            self.assertEqual(ppki.get_options("units", 5, ppki.ENGLISH_SUBJECT),
+                             [{"value": "1", "label": "Day and Night"}])
+            self.assertEqual(ppki.validate_selection(5, ppki.ENGLISH_SUBJECT, "1", "001")["value"], "001")
+            self.assertEqual(ppki.get_options("subjects", 4), legacy["subjects"])
+            self.assertEqual(ppki.get_options("subjects", 6), legacy["subjects"])
+            self.assertEqual(ppki.get_options("units", 2, ppki.ENGLISH_SUBJECT),
+                             [{"value": "1", "label": "Welcome Back"}])
+
+    def test_year_six_is_independent_of_year_two_and_year_five(self):
+        legacy = {"subjects": [{"value": ppki.SUBJECT, "label": "Pengurusan Kehidupan"}]}
+        unit = {"value": "1", "label": "Making New Friends",
+                "lessons": [{"value": "001", "label": "Listen to a fictional visit"}]}
+
+        def catalog_by_year(year, subject):
+            return [unit] if (year, subject) == (6, ppki.ENGLISH_SUBJECT) else []
+
+        with patch.object(ppki, "catalog", return_value=legacy), patch.object(
+                ppki, "local_catalog", side_effect=catalog_by_year), patch.object(
+                ppki, "_request", return_value=json.dumps(source()).encode()):
+            self.assertEqual(ppki.get_options("units", 6, ppki.ENGLISH_SUBJECT),
+                             [{"value": "1", "label": "Making New Friends"}])
+            self.assertEqual(ppki.validate_selection(6, ppki.ENGLISH_SUBJECT, "1", "001")["value"], "001")
+            self.assertEqual(ppki.get_options("subjects", 4), legacy["subjects"])
+            self.assertEqual(ppki.get_options("subjects", 5), legacy["subjects"])
+            self.assertEqual(ppki.get_options("units", 2, ppki.ENGLISH_SUBJECT),
+                             [{"value": "1", "label": "Welcome Back"}])
+
     def test_existing_download_gate(self):
         app = Flask(__name__)
         app.register_blueprint(rph.create_blueprint())
