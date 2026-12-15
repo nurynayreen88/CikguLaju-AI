@@ -1,0 +1,78 @@
+name: CikguLaju app browser smoke
+on:
+  pull_request:
+    paths:
+      - 'web/pwa_routes.py'
+      - 'tools/run_web_production.py'
+      - 'web_v1_static_preview/index.html'
+      - 'web_v1_static_preview/app-icon-*.png'
+      - 'tests/test_cikgulaju_pwa.py'
+      - '.github/workflows/cikgulaju-app-browser-qa.yml'
+permissions:
+  contents: read
+jobs:
+  mobile-install-guide:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Flask==3.1.1 Pillow==11.3.0 playwright==1.55.0
+      - run: python -m playwright install --with-deps chromium
+      - run: PYTHONPATH=. python -m unittest discover -s tests -p test_cikgulaju_pwa.py
+      - name: Check install guide and manifest in Chromium
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from threading import Thread
+          from flask import Flask, send_from_directory
+          from playwright.sync_api import sync_playwright
+          from werkzeug.serving import make_server
+          from web.pwa_routes import bp
+          root = Path.cwd() / "web_v1_static_preview"
+          app = Flask("local_fixture")
+          app.register_blueprint(bp)
+          @app.get("/")
+          def index():
+              return send_from_directory(root, "index.html")
+          @app.get("/assets/cikgulaju-logo.svg")
+          def logo():
+              return send_from_directory(root, "cikgulaju-logo.svg")
+          server = make_server("127.0.0.1", 0, app)
+          Thread(target=server.serve_forever, daemon=True).start()
+          origin = f"http://127.0.0.1:{server.server_port}"
+          with sync_playwright() as p:
+              browser = p.chromium.launch()
+              for size in (320, 390, 430):
+                  page = browser.new_page(viewport={"width":size,"height":844}, is_mobile=True, has_touch=True)
+                  page.route("**/*", lambda route: route.continue_() if route.request.url.startswith(origin + "/") else route.abort())
+                  page.goto(origin + "/", wait_until="domcontentloaded")
+                  guide = page.locator("details.cikgulaju-install")
+                  assert guide.is_visible(), size
+                  assert not guide.evaluate("(node)=>node.open"), size
+                  guide.locator("summary").click()
+                  assert guide.evaluate("(node)=>node.open"), size
+                  assert guide.get_by_text("Android:", exact=True).is_visible(), size
+                  assert guide.get_by_text("iPhone:", exact=True).is_visible(), size
+                  assert page.locator(".landing-actions a[href='#pilihan-log-masuk']").is_visible(), size
+                  assert guide.evaluate("(el) => el.scrollWidth <= el.clientWidth + 1"), size
+                  result = page.context.new_cdp_session(page).send("Page.getAppManifest")
+                  assert not any(error.get("critical") for error in result.get("errors", [])), result
+                  assert "standalone" in result.get("data", ""), result
+                  assert page.evaluate("navigator.serviceWorker.getRegistrations().then(r=>r.length)") == 0
+                  if size == 390:
+                      guide.screenshot(path="app-pasang-390px.png")
+                  page.close()
+              browser.close()
+          server.shutdown()
+          print("Chromium passed at 320, 390 and 430 px. No real accounts or payment requests used.")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cikgulaju-app-mobile-preview
+          path: app-pasang-390px.png
+          retention-days: 5
