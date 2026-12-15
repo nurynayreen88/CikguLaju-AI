@@ -1,0 +1,26 @@
+name: PPKI optional subject picker
+on:
+  push:
+    branches: [codex/ppki-optional-picker-fast-20261212]
+  pull_request:
+    paths:
+      - 'web/ppki_kp2027_reference_v1.py'
+      - 'web_v1_static_preview/index.html'
+      - 'tests/test_ppki_optional_subject_index.py'
+      - 'tests/test_pm_mobile.py'
+      - '.github/workflows/ppki-optional-subject-picker.yml'
+permissions:
+  contents: read
+jobs:
+  picker:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-web-premium.txt flask playwright
+      - run: python -m unittest discover -s tests -p test_ppki_optional_subject_index.py
+      - run: python -m playwright install --with-deps chromium --only-shell
+      - run: python tests/test_pm_mobile.py
