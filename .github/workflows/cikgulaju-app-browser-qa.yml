@@ -5,7 +5,7 @@ on:
       - 'web/pwa_routes.py'
       - 'tools/run_web_production.py'
       - 'web_v1_static_preview/index.html'
-      - 'web_v1_static_preview/assets/app-icon-*.png'
+      - 'web_v1_static_preview/app-icon-*.png'
       - 'tests/test_cikgulaju_pwa.py'
       - '.github/workflows/cikgulaju-app-browser-qa.yml'
 permissions:
