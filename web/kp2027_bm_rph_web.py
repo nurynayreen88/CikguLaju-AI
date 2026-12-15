@@ -158,7 +158,7 @@ def create_blueprint():
                 if not 2000<=len(output)<=2000000:raise bm.Unavailable("Saiz RPH tidak sah")
             elif os.environ.get(LEGACY_ORDER_FLAG)=="1":
                 from web.kp2027_bm_legacy_house_order import render
-                output=render(bm.render(group,number,"word",fields),fmt)
+                output=render(bm.render(group,number,"word",fields,pilot=os.environ.get("CIKGULAJU_BM_SK_LEGACY_ACTIVITY_PILOT")=="1"),fmt)
             else:
                 output=bm.render(group,number,fmt,fields)
         except TeacherFieldError as exc:
