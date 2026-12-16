@@ -168,3 +168,37 @@ def test_guest_forms_keep_same_origin_policy(app_fixture):
     client, _, _ = app_fixture
     assert client.get(g.HOME).headers["Referrer-Policy"] == "same-origin"
     assert client.get(g.HOME+"/status").headers["Referrer-Policy"] == "same-origin"
+
+
+def test_guest_admin_can_find_open_order_and_recover_only_its_link(app_fixture):
+    import re
+    from html import unescape
+    client, db, _ = app_fixture
+    origin = {"Origin": legacy.BASE}
+    admin = dict(origin, **{"X-Fixture-Admin": "1"})
+    for _ in range(2):
+        assert client.post(g.HOME, data={"action": "start"}, headers=origin).status_code == 303
+    wanted, other = tuple(db.values())
+    path = g.HOME + "/admin"
+    response = client.get(path + "?status=open", headers=admin)
+    assert response.status_code == 200
+    assert b"Belum hantar resit" in response.data and b"id=adminOrderLink" not in response.data
+    assert b'/resume#' not in response.data
+    found = client.get(path, query_string={"reference": wanted["reference"].lower()}, headers=admin)
+    assert found.status_code == 200 and wanted["reference"].encode() in found.data
+    assert other["reference"].encode() not in found.data
+    link_path = path + "/" + wanted["id"] + "/pautan"
+    assert client.post(link_path, data={"action": "show_order_link"}, headers=origin).status_code == 401
+    assert client.post(link_path, data={"action": "show_order_link"}, headers={"Origin": "https://example.invalid", "X-Fixture-Admin": "1"}).status_code == 403
+    assert client.get(link_path, headers=admin).status_code == 405
+    assert client.post(link_path, data={"action": "wrong"}, headers=admin).status_code == 400
+    link_page = client.post(link_path, data={"action": "show_order_link"}, headers=admin)
+    assert link_page.status_code == 200 and link_page.headers["Cache-Control"] == "private, no-store"
+    token = unescape(re.search(r'id=adminOrderLink readonly value="([^"]+)"', link_page.text)[1]).split("#")[-1]
+    assert str(p.read_token(g.signing_key(), token)[0]) == wanted["id"]
+    assert wanted["status"] == "open"
+    wanted["status"] = "rejected"
+    assert client.post(link_path, data={"action": "show_order_link"}, headers=admin).status_code == 410
+    wanted["issued_at"] -= p.SECONDS + 10
+    wanted["status"] = "approved"
+    assert client.post(link_path, data={"action": "show_order_link"}, headers=admin).status_code == 410

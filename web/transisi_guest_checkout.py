@@ -1,5 +1,5 @@
 """Account-free, manually reviewed Transisi purchases; disabled by default."""
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 import hashlib
 import hmac
 import json
@@ -197,6 +197,7 @@ document.getElementById("copyLink").addEventListener("click",async()=>{
 });
 </script>
 {% if order.status=='open' %}
+<p><strong>Sudah bayar?</strong> Terus ke langkah 3 untuk muat naik resit. Jangan bayar sekali lagi.</p>
 <p>1. Salin kod pesanan ini ke ruangan <b>Reference / Payment Details</b> dalam aplikasi pembayaran. Jika ruangan itu tiada, imbas QR menggunakan aplikasi bank yang menyediakan ruangan rujukan.</p>
 <label>Reference bayaran <input readonly id=ref value="{{order.reference}}"></label><button type=button id=copy>Salin Reference</button><p id=copied role=status></p>
 <script nonce="{{nonce}}">
@@ -217,14 +218,39 @@ document.getElementById("copy").addEventListener("click",async()=>{
 {% elif order.status=='approved' %}
 <p>Bayaran {{order.reference}} disahkan.</p><form method=post action="{{url_for('transisi_guest.download')}}"><input type=hidden name=action value=download><button>Muat Turun ZIP</button></form>
 {% else %}<p>Resit {{order.reference}} tidak diluluskan. Hubungi admin dengan kod pesanan dan resit asal. Jangan bayar semula.</p>{% endif %}
+{% elif mode=='admin-link' %}
+<p><strong>{{order.reference}}</strong> · {{order.status_text}}</p>
+<label>Pautan pesanan peribadi <input id=adminOrderLink readonly value="{{saved_link}}"></label>
+<button type=button id=adminCopyLink>Salin Pautan Pesanan</button><p id=adminCopyResult role=status></p>
+<p>Kongsi secara peribadi dengan pembeli yang sepadan. Pautan ini tidak meluluskan bayaran dan tamat pada {{expires_at}}.</p>
+<p><a href="{{url_for('transisi_guest.admin')}}">Kembali ke senarai pesanan Transisi</a></p>
+<script nonce="{{nonce}}">
+document.getElementById("adminCopyLink").addEventListener("click",async()=>{
+ const f=document.getElementById("adminOrderLink");
+ const result=document.getElementById("adminCopyResult");
+ try { await navigator.clipboard.writeText(f.value); result.textContent="Pautan pesanan disalin."; }
+ catch { f.focus(); f.select(); result.textContent="Salin pautan yang dipilih."; }
+});
+</script>
 {% elif mode=='admin' %}
 <p>Sahkan amaun yang tertera pada pesanan serta kod dalam Reference / Payment Details di bank sebelum meluluskan.</p>
-<p><a href="?status=review_pending">Menunggu</a> · <a href="?status=approved">Disahkan</a> · <a href="?status=rejected">Ditolak</a></p>
+<p><a href="?status=open">Belum hantar resit</a> · <a href="?status=review_pending">Menunggu</a> · <a href="?status=approved">Disahkan</a> · <a href="?status=rejected">Ditolak</a> · <a href="?status=all">Semua pesanan</a></p>
+<form method=get action="{{url_for('transisi_guest.admin')}}">
+<input type=hidden name=status value=all>
+<label>Cari kod rujukan <input name=reference value="{{reference}}" maxlength=19 autocomplete=off placeholder="Kod pada transaksi bank"></label>
+<button>Cari Pesanan</button></form>
 {% for entry in orders %}<article><h2>{{entry.reference}}</h2>
-<p>RM{{ entry.amount_sen // 100 }}.00 · Pesanan tanpa akaun</p>
+<p>RM{{ entry.amount_sen // 100 }}.00 · {{entry.status_text}} · {{entry.created_local}}</p>
+{% if entry.status=='open' %}<p>Belum hantar resit tidak bermakna belum bayar. Bandingkan rujukan transaksi bank dahulu.</p>{% endif %}
+{% if entry.link_eligible %}
+<form method=post action="{{url_for('transisi_guest.admin_order_link', order_id=entry.id)}}">
+<input type=hidden name=action value=show_order_link><button type=submit>Dapatkan Pautan Pesanan</button></form>
+{% elif entry.status!='rejected' %}<p>Pautan asal telah tamat.</p>{% endif %}
+{% if entry.receipt_path %}
 <a href="{{url_for('transisi_guest.admin_proof', order_id=entry.id)}}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" class="action receipt-trigger"
  data-reference="{{entry.reference}}"
  data-kind="{{'image' if entry.receipt_mime in ('image/png','image/jpeg','image/webp') else 'pdf'}}">Lihat resit</a>
+{% endif %}
 {% if entry.status=='review_pending' %}
 <form method=post data-receipt-review-form action="{{url_for('transisi_guest.admin_review', order_id=entry.id)}}">
 <input type=hidden name=proof value="{{entry.receipt_sha}}">
@@ -233,7 +259,7 @@ document.getElementById("copy").addEventListener("click",async()=>{
 <button name=decision value=approved>Luluskan Bayaran</button>
 <button name=decision value=rejected>Tolak Resit</button></form>
 {% endif %}</article>{% else %}<p>Tiada pesanan dalam senarai ini.</p>{% endfor %}
-{% if more %}<p><a href="?status={{status_label}}&amp;page={{page+1}}">Halaman seterusnya</a></p>{% endif %}
+{% if more %}<p><a href="{{url_for('transisi_guest.admin', status=status_label, page=page+1, reference=reference)}}">Halaman seterusnya</a></p>{% endif %}
 <dialog id="receipt-preview" aria-labelledby="receipt-preview-title">
 <h2 id="receipt-preview-title">Semak resit Transisi</h2>
 <label>Reference bayaran (kod pesanan)
@@ -291,9 +317,9 @@ if(typeof dialog.showModal==="function"){
 
 def page(title, mode="", status=200, **context):
     nonce = token_urlsafe(24)
-    back = legacy.HOME + "/admin" if mode == "admin" else "/contoh/transisi-tahun-1"
+    back = legacy.HOME + "/admin" if mode in {"admin", "admin-link"} else "/contoh/transisi-tahun-1"
     body = render_template_string(PAGE, title=title, mode=mode, nonce=nonce, back=back,
-                                  back_label="Kembali ke Bayaran ZIP Transisi" if mode == "admin"
+                                  back_label="Kembali ke Bayaran ZIP Transisi" if mode in {"admin", "admin-link"}
                                   else "Lihat contoh Transisi", **context)
     out = Response(body, status, mimetype="text/html")
     out.headers["Content-Security-Policy"] = (f"default-src 'none'; style-src 'nonce-{nonce}'; "
@@ -449,19 +475,60 @@ def admin_pending_count():
     return response
 
 
+ADMIN_ORDER_STATUSES = {
+    "open": "Belum hantar resit",
+    "review_pending": "Resit menunggu semakan",
+    "approved": "Bayaran disahkan",
+    "rejected": "Resit ditolak",
+}
+MYT = timezone(timedelta(hours=8))
+
+
+def _admin_order_display(item, now):
+    expiry = int(item["issued_at"]) + SECONDS
+    return {**item, "status_text": ADMIN_ORDER_STATUSES.get(item["status"], "Tidak diketahui"),
+            "link_eligible": item["status"] in {"open", "review_pending", "approved"} and now < expiry,
+            "created_local": datetime.fromtimestamp(int(item["issued_at"]), MYT).strftime("%d/%m/%Y %H:%M MYT")}
+
+
 @bp.get(HOME + "/admin")
 def admin():
     config, _ = guest_admin()
     status = request.args.get("status", "review_pending")
-    if status not in {"review_pending", "approved", "rejected"}:
+    if status not in {*ADMIN_ORDER_STATUSES, "all"}:
         abort(400)
+    reference = request.args.get("reference", "").strip().upper()
+    if reference and not re.fullmatch(r"TR-[A-F0-9]{16}", reference):
+        abort(400, "Masukkan kod pesanan seperti dipaparkan pada urus niaga.")
+    if reference:
+        status = "all"
     n = request.args.get("page", 0, type=int)
     if not 0 <= n <= 100:
         abort(400)
-    rows = rest(config, TABLE, where={"status": "eq." + status, "select": FIELDS,
-        "order": "created_at.desc,id", "limit": "21", "offset": str(n * 20)})
-    return page("Bayaran ZIP Transisi · Tanpa akaun", "admin", orders=rows[:20],
-                more=len(rows)>20, status_label=status, page=n)
+    filters = {"select": FIELDS, "order": "created_at.desc,id", "limit": "21", "offset": str(n * 20)}
+    if status != "all":
+        filters["status"] = "eq." + status
+    if reference:
+        filters["reference"] = "eq." + reference
+    rows = rest(config, TABLE, where=filters)
+    now = int(time())
+    orders = [_admin_order_display(item, now) for item in rows[:20]]
+    return page("Bayaran ZIP Transisi · Tanpa akaun", "admin", orders=orders,
+                more=len(rows)>20, status_label=status, page=n, reference=reference)
+
+
+@bp.post(HOME + "/admin/<uuid:order_id>/pautan")
+def admin_order_link(order_id):
+    config, _ = guest_admin()
+    legacy.post_limit(4096)
+    if request.form.get("action") != "show_order_link":
+        abort(400)
+    item = _admin_order_display(row(config, order_id), int(time()))
+    if not item["link_eligible"]:
+        abort(410, "Pautan pesanan asal telah tamat atau pesanan ditolak.")
+    expires_at = datetime.fromtimestamp(int(item["issued_at"]) + SECONDS, MYT).strftime("%d/%m/%Y %H:%M MYT")
+    return page("Pautan Pesanan Transisi", "admin-link", order=item, saved_link=order_link(item),
+                expires_at=expires_at)
 
 
 def validated_proof(config, item):
