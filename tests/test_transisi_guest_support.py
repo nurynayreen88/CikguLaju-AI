@@ -69,7 +69,7 @@ class TestGuestSupport(TestCase):
                  patch.object(support,"_config",return_value=cfg),
                  patch.object(support,"LIMITS",{}),patch.object(support,"throttle"),
                  patch.object(support,"rest",side_effect=rest),
-                 patch.object(support,"_send_optional_admin_receipt_notice",return_value=False),
+                 patch.object(support,"send_admin_notice",return_value=False),
                  patch.object(support.legacy,"gate",side_effect=gate),
                  patch.object(support.legacy,"_receipt",side_effect=storage)]
         for one in scope:
@@ -127,7 +127,7 @@ class TestGuestSupport(TestCase):
         self.assertIn(b'type=email name=reply_email', form.data)
         self.assertEqual(self.post(support.HOME, {"body":"private note", "reply_email":"buyer+test@example.org"}).status_code, 303)
         key = next(iter(self.threads))
-        notice = support._send_optional_admin_receipt_notice
+        notice = support.send_admin_notice
         notice.assert_called_once()
         self.assertIn(support.ADMIN+"/"+key, notice.call_args.args[0])
         for private in ("private note", "buyer+test@example.org", support.cap(self.threads[key])):
@@ -153,7 +153,7 @@ class TestGuestSupport(TestCase):
         with patch.object(support.legacy, "_receipt", side_effect=OSError):
             resp = self.post(support.HOME, {"body":"sample","attachment":(io.BytesIO(self.image),"x.png")})
         self.assertEqual(resp.status_code,503)
-        support._send_optional_admin_receipt_notice.assert_not_called()
+        support.send_admin_notice.assert_not_called()
 
     def test_registered_production_referrer_policy_preserves_support_posting(self):
         # Execute the production app header function in the nested-blueprint

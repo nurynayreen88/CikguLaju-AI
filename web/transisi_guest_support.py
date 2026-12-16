@@ -16,7 +16,6 @@ from werkzeug.exceptions import HTTPException
 
 from web import transisi_zip_sales as legacy
 from web.teacher_profile_routes import _config
-from web.web_payment_routes import _send_optional_admin_receipt_notice
 from web.transisi_guest_protocol import SECONDS, rate_key, read_token, signed_token
 
 bp = Blueprint("support", __name__)
@@ -257,11 +256,16 @@ def reply_email():
     return email
 
 
+def send_admin_notice(message):
+    from web.web_payment_routes import _send_optional_admin_receipt_notice
+    return _send_optional_admin_receipt_notice(message)
+
+
 def notify_admin_of_guest_chat(key):
     # Use the same verified destination as receipts. Do not send customer data,
     # a guest capability, or a receipt; the admin URL still requires sign-in.
     url = legacy.BASE + ADMIN + "/" + str(UUID(key))
-    return _send_optional_admin_receipt_notice(
+    return send_admin_notice(
         "Mesej baharu di Chat Admin Transisi. Buka chat untuk balas: " + url
     )
 
