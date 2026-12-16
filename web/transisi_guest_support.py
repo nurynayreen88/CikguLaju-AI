@@ -16,6 +16,7 @@ from werkzeug.exceptions import HTTPException
 
 from web import transisi_zip_sales as legacy
 from web.teacher_profile_routes import _config
+from web.web_payment_routes import _send_optional_admin_receipt_notice
 from web.transisi_guest_protocol import SECONDS, rate_key, read_token, signed_token
 
 bp = Blueprint("support", __name__)
@@ -26,6 +27,11 @@ THREADS = "transisi_support_threads"
 MESSAGES = "transisi_support_messages"
 THREAD_FIELDS = "id,revision,issued_at,order_ref,updated_at,waiting_admin"
 REF = re.compile(r"TR-[A-F0-9]{16}\Z")
+EMAIL = re.compile(
+    r"[A-Za-z0-9_+!#$%&'*/=?^{}~.-]{1,64}@"
+    r"(?:[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\.)+"
+    r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\Z"
+)
 HASH = re.compile(r"[a-f0-9]{64}\Z")
 LIMITS = OrderedDict()
 LOCK = Lock()
@@ -74,9 +80,9 @@ def rest(cfg, resource, **kwargs):
     return transport(cfg, resource, **kwargs)
 
 
-def thread(cfg, key):
+def thread(cfg, key, *, admin=False):
     rows = rest(cfg, THREADS, where={
-        "id": "eq." + str(key), "first_sent": "eq.true", "select": THREAD_FIELDS, "limit": "1"
+        "id": "eq." + str(key), "first_sent": "eq.true", "select": THREAD_FIELDS + (",reply_email" if admin else ""), "limit": "1"
     })
     now = int(time())
     if not isinstance(rows, list) or len(rows) != 1 or not now - SECONDS < rows[0]["issued_at"] <= now:
@@ -134,6 +140,8 @@ article p{white-space:pre-wrap;overflow-wrap:anywhere}a:focus-visible,button:foc
 <p>Tak perlu log masuk. Beritahu admin jika pautan pesanan hilang atau ada masalah bayaran. Jika masih guna pelayar yang sama, cuba <a href="{{home}}/chat">Buka semula chat bantuan</a>.</p>
 <p>Jangan kongsi kata laluan, PIN, OTP atau pautan pesanan peribadi. Kod pesanan tidak memberi akses kepada pesanan atau fail.</p>
 <form method=post action="{{home}}" enctype=multipart/form-data>
+<label>E-mel untuk balasan (pilihan) <input type=email name=reply_email maxlength=254 autocomplete=email aria-describedby=email-hint></label>
+<p id=email-hint>Admin boleh hubungi anda melalui e-mel ini. Tiada akaun diperlukan. Simpan pautan chat untuk semak balasan.</p>
 <label>Kod pesanan (jika masih ada) <input name=order_ref maxlength=19 placeholder="TR-..."></label>
 {% elif mode=='resume' %}
 <form id=resume method=post action="{{home}}/sambung"><input type=hidden id=token name=token></form>
@@ -167,6 +175,7 @@ document.getElementById("copy-link").addEventListener("click",async()=>{
 </script>
 <p>Simpan pautan ini dan jangan kongsi. Buka semula untuk baca balasan admin. Pautan sah sehingga 30 hari dan tidak membuka pesanan atau fail ZIP.</p>
 {% endif %}
+{% if admin and item.reply_email %}<p>E-mel untuk balasan (diberi tetamu, belum disahkan): <span dir=ltr>{{item.reply_email}}</span></p>{% endif %}
 {% if item.order_ref %}<p>Kod pesanan diberi tetamu (belum disahkan): {{item.order_ref}}</p>{% endif %}
 {% for msg in chat %}<article><strong>{{'Admin CikguLaju' if msg.author=='admin' else 'Tetamu'}}</strong>
 <p dir=auto>{{msg.body}}</p>
@@ -203,7 +212,7 @@ def response_headers(response):
 
 @bp.errorhandler(HTTPException)
 def generic(error):
-    notices = {400:"Semak mesej atau lampiran dan cuba semula.",
+    notices = {400:"Semak mesej, alamat e-mel atau lampiran dan cuba semula.",
                401:"Akses tidak tersedia.", 403:"Akses tidak tersedia.",
                404:"Chat atau pautan tidak tersedia.", 413:"Fail terlalu besar (had 4 MB).",
                429:"Terlalu banyak percubaan. Cuba lagi kemudian."}
@@ -215,7 +224,7 @@ def get_form(admin=False, start=False):
     legacy.post_limit(legacy.MAX_RECEIPT + 16384 if not admin else 16384)
     if any(len(request.form.getlist(k)) != 1 for k in request.form):
         abort(400)
-    if set(request.form) - ({"body", "order_ref"} if start else {"body"}) or set(request.files) - {"attachment"}:
+    if set(request.form) - ({"body", "order_ref", "reply_email"} if start else {"body"}) or set(request.files) - {"attachment"}:
         abort(400)
     body = request.form.get("body","").strip()
     if not 1 <= len(body) <= 2000 or any(ord(c)<32 and c not in "\n\r\t" for c in body):
@@ -238,6 +247,25 @@ def path(thread_id, msg_id, mime):
     return "transisi-support/" + str(UUID(thread_id)) + "/" + str(UUID(msg_id)) + legacy.CONTENT_TYPES[mime]
 
 
+def reply_email():
+    email = request.form.get("reply_email", "").strip()
+    if not email:
+        return None
+    local = email.split("@", 1)[0]
+    if len(email) > 254 or not EMAIL.fullmatch(email) or ".." in local or local.startswith(".") or local.endswith("."):
+        abort(400)
+    return email
+
+
+def notify_admin_of_guest_chat(key):
+    # Use the same verified destination as receipts. Do not send customer data,
+    # a guest capability, or a receipt; the admin URL still requires sign-in.
+    url = legacy.BASE + ADMIN + "/" + str(UUID(key))
+    return _send_optional_admin_receipt_notice(
+        "Mesej baharu di Chat Admin Transisi. Buka chat untuk balas: " + url
+    )
+
+
 def write(cfg, item, data, new=False, role="guest"):
     body, raw, mime, digest = data
     key, msg_id = item["id"], str(uuid4())
@@ -245,9 +273,15 @@ def write(cfg, item, data, new=False, role="guest"):
             "p_ip":client_key(),"p_mime":mime,"p_sha":digest,
             "p_revision":item["revision"] if new else None,"p_issued":item["issued_at"] if new else None,
             "p_ref":item.get("order_ref") if new else None}
-    if rest(cfg,"rpc/reserve_transisi_support",method="POST",data=args) is not True:
+    rpc = "rpc/reserve_transisi_support"
+    if new and item.get("reply_email"):
+        rpc += "_with_email"
+        args["p_email"] = item["reply_email"]
+    if rest(cfg,rpc,method="POST",data=args) is not True:
         abort(429)
     if raw is None:
+        if role == "guest" and (new or item.get("waiting_admin") is False):
+            notify_admin_of_guest_chat(key)
         return
     finish = {"p_thread":key,"p_id":msg_id,"p_ok":True}
     try:
@@ -261,6 +295,8 @@ def write(cfg, item, data, new=False, role="guest"):
         abort(503)
     if rest(cfg,"rpc/finish_transisi_support",method="POST",data=finish) is not True:
         abort(503)
+    if role == "guest" and (new or item.get("waiting_admin") is False):
+        notify_admin_of_guest_chat(key)
 
 
 @bp.route(HOME, methods=["GET", "POST"])
@@ -274,7 +310,7 @@ def start():
     if ref and not REF.fullmatch(ref):
         abort(400)
     cfg = storage_config()
-    item = {"id":str(uuid4()),"revision":token_hex(16),"issued_at":int(time()),"order_ref":ref or None}
+    item = {"id":str(uuid4()),"revision":token_hex(16),"issued_at":int(time()),"order_ref":ref or None,"reply_email":reply_email()}
     write(cfg,item,data,new=True)
     return set_ticket(item, redirect(HOME+"/chat", code=303))
 
@@ -347,7 +383,7 @@ def inbox():
 @bp.route(ADMIN+"/<uuid:key>", methods=["GET","POST"])
 def admin_chat(key):
     cfg, _ = legacy.gate(admin=True)
-    item = thread(cfg,key)
+    item = thread(cfg,key,admin=True)
     address = ADMIN+"/"+str(key)
     if request.method == "POST":
         write(cfg,item,get_form(admin=True),role="admin")
@@ -360,3 +396,4 @@ def admin_chat(key):
 def admin_attachment(key,msg_id):
     cfg, _ = legacy.gate(admin=True)
     return attachment(cfg,thread(cfg,key)["id"],msg_id)
+

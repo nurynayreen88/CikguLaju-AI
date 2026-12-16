@@ -36,11 +36,11 @@ class TestGuestSupport(TestCase):
             return self.files[path]
         def rest(_cfg,resource,where=None,method="GET",data=None,**kwargs):
             self.calls.append((method,resource))
-            if resource=="rpc/reserve_transisi_support":
+            if resource in ("rpc/reserve_transisi_support", "rpc/reserve_transisi_support_with_email"):
                 key,msg=data["p_thread"],data["p_id"]
                 if data["p_revision"]:
                     self.threads[key]={"id":key,"issued_at":data["p_issued"],"revision":data["p_revision"],
-                                       "order_ref":data["p_ref"],"first_sent":False}
+                                       "order_ref":data["p_ref"],"first_sent":False,"reply_email":data.get("p_email")}
                 state="pending" if data["p_mime"] else "sent"
                 self.msg[msg]={"thread_id":key,"id":msg,"body":data["p_body"],"file_mime":data["p_mime"],
                                "file_sha":data["p_sha"],"state":state,"author":data["p_author"]}
@@ -63,11 +63,13 @@ class TestGuestSupport(TestCase):
             for name in filters:
                 if name in where:
                     items=[row for row in items if str(row[name]).lower()==where[name][3:].lower()]
-            return items
+            cols = where.get("select","").split(",")
+            return [{k:v for k,v in row.items() if k in cols} for row in items]
         scope = [patch.dict(os.environ,CIKGULAJU_WEB_SESSION_SECRET="fixture-key-"*8),
                  patch.object(support,"_config",return_value=cfg),
                  patch.object(support,"LIMITS",{}),patch.object(support,"throttle"),
                  patch.object(support,"rest",side_effect=rest),
+                 patch.object(support,"_send_optional_admin_receipt_notice",return_value=False),
                  patch.object(support.legacy,"gate",side_effect=gate),
                  patch.object(support.legacy,"_receipt",side_effect=storage)]
         for one in scope:
@@ -118,6 +120,40 @@ class TestGuestSupport(TestCase):
         self.assertEqual(self.post(support.HOME,{"body":"Other ticket"},client=other).status_code,303)
         self.assertEqual(other.get(file_url,base_url=self.base).status_code,404)
         self.assertNotIn(b'Lupa pautan',other.get(thread_url, base_url=self.base).data)
+
+    def test_optional_email_is_private_and_alert_is_generic(self):
+        form = self.client.get(support.HOME, base_url=self.base)
+        self.assertIn(b'E-mel untuk balasan (pilihan)', form.data)
+        self.assertIn(b'type=email name=reply_email', form.data)
+        self.assertEqual(self.post(support.HOME, {"body":"private note", "reply_email":"buyer+test@example.org"}).status_code, 303)
+        key = next(iter(self.threads))
+        notice = support._send_optional_admin_receipt_notice
+        notice.assert_called_once()
+        self.assertIn(support.ADMIN+"/"+key, notice.call_args.args[0])
+        for private in ("private note", "buyer+test@example.org", support.cap(self.threads[key])):
+            self.assertNotIn(private, notice.call_args.args[0])
+        self.assertNotIn(b'buyer+test', self.client.get(support.HOME+"/chat",base_url=self.base).data)
+        url = support.ADMIN+"/"+key
+        self.assertEqual(self.client.get(url,base_url=self.base).status_code,401)
+        self.actor = True
+        self.assertIn(b'buyer+test@example.org', self.client.get(url,base_url=self.base).data)
+        self.assertNotIn(b'buyer+test', self.client.get(support.ADMIN,base_url=self.base).data)
+        self.assertEqual(self.post(support.HOME+"/chat", {"body":"second before reply"}).status_code,303)
+        self.assertEqual(notice.call_count,1)
+        self.assertEqual(self.post(url, {"body":"admin response"}).status_code,303)
+        self.assertEqual(notice.call_count,1)
+        self.assertEqual(self.post(support.HOME+"/chat", {"body":"reopened chat"}).status_code,303)
+        self.assertEqual(notice.call_count,2)
+
+    def test_invalid_email_and_failed_upload_do_not_alert(self):
+        for value in ("not-an-email", "buyer@-example.com", "buy..er@example.org",
+                      "a@example.org\nBcc: b@example.org", "a"*65+"@example.org"):
+            self.assertEqual(self.post(support.HOME, {"body":"sample", "reply_email":value}).status_code,400)
+        self.assertEqual(self.threads,{})
+        with patch.object(support.legacy, "_receipt", side_effect=OSError):
+            resp = self.post(support.HOME, {"body":"sample","attachment":(io.BytesIO(self.image),"x.png")})
+        self.assertEqual(resp.status_code,503)
+        support._send_optional_admin_receipt_notice.assert_not_called()
 
     def test_registered_production_referrer_policy_preserves_support_posting(self):
         # Execute the production app header function in the nested-blueprint
@@ -201,3 +237,4 @@ class TestMemberPromotion(TestCase):
         self.assertIn(b'RM10 sekali bayar', page.data)
         self.assertIn(b'/transisi-tahun-1/zip/qr', page.data)
         self.assertNotIn(b'Promosi RM5', page.data)
+
