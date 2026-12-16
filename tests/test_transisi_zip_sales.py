@@ -62,7 +62,7 @@ class Flow(unittest.TestCase):
             return io.BytesIO(b'PK-test')
         for name,value in [('_auth',mock_auth),('allowed_admin_ids',lambda:{99}),('_rest',mock_rest),
             ('_receipt',mock_receipt),('_rakan_receipt_exists',lambda conf,digest:digest in self.rakan_existing),
-            ('_source',lambda route,expect:(QR,'image/png')),('_pin',lambda:{'object':'test.zip'}),('_delivery_pin',lambda:{'name':'test.zip','bytes':7}),('_download_file',mock_download)]:
+            ('_source',lambda route,expect:(QR,'image/png')),('_pin',lambda:{'object':'test.zip'}),('_delivery_pin',lambda:{'name':'test.zip','bytes':7}),('_download_file',mock_download),('append_schedules',lambda _conf, archive, size:(archive,size))]:
             p=patch.object(sale,name,value);p.start();self.addCleanup(p.stop)
     def upload(self,payload=PROOF,headers=ORIGIN,extra=None):
         d={'receipt':(io.BytesIO(payload),'receipt.pdf'),**(extra or {})}

@@ -417,11 +417,16 @@ def download():
     if item["status"] != "approved":
         abort(403)
     try:
-        archive = legacy._download_file(config, legacy._delivery_pin())
+        pin = legacy._delivery_pin()
+        archive = legacy._download_file(config, pin)
     except (OSError, ValueError, legacy.ProfileUnavailable):
         abort(503)
-    return send_file(archive, mimetype="application/zip",
-                     as_attachment=True, download_name="CikguLaju-Modul-Transisi-Tahun-1.zip")
+    archive, size = legacy.append_schedules(config, archive, pin["bytes"])
+    response = send_file(archive, mimetype="application/zip", as_attachment=True,
+                         download_name="CikguLaju-Modul-Transisi-Tahun-1.zip", conditional=False)
+    response.content_length = size
+    response.call_on_close(archive.close)
+    return response
 
 def guest_admin():
     account = legacy.gate(admin=True)

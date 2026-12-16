@@ -17,6 +17,7 @@ from uuid import UUID, uuid4
 
 from flask import Blueprint, abort, jsonify, redirect, render_template_string, request, send_file, url_for, Response
 from web.admin_usage_web import allowed_admin_ids
+from web.transisi_schedule_addon import append_schedules
 from web.teacher_profile_routes import _auth
 from web.teacher_profile_store import NoRedirect, ProfileUnavailable
 from web.web_payment_routes import (CONTENT_TYPES, MAX_RECEIPT, WEB_RECEIPT_BUCKET,
@@ -420,9 +421,10 @@ def download():
             file=_download_file(conf,pin)
     except (ProfileUnavailable,OSError,ValueError):
         abort(503)
+    file,size=append_schedules(conf,file,pin['bytes'])
     response=send_file(file,mimetype='application/zip',as_attachment=True,
                        download_name='CikguLaju-ZIP-Transisi-Tahun-1-SK.zip',conditional=False)
-    response.content_length=pin['bytes']
+    response.content_length=size
     response.call_on_close(file.close)
     return response
 
