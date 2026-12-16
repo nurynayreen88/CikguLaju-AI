@@ -254,9 +254,8 @@ document.getElementById("adminCopyLink").addEventListener("click",async()=>{
 {% if entry.status=='review_pending' %}
 <form method=post data-receipt-review-form action="{{url_for('transisi_guest.admin_review', order_id=entry.id)}}">
 <input type=hidden name=proof value="{{entry.receipt_sha}}">
-<label>Nombor transaksi bank yang telah disemak <input name=bank_ref maxlength=80></label>
-<label><input type=checkbox name=confirm value=1> Saya semak amaun, kod pesanan dan transaksi sebenar.</label>
-<button name=decision value=approved>Luluskan Bayaran</button>
+<p>Semak pada rekod bank bahawa amaun dan Reference / Payment Details sepadan dengan pesanan {{entry.reference}}. Dengan menekan Sahkan Bayaran, anda mengesahkan semakan itu.</p>
+<button type=submit name=decision value=approved_by_order_reference>Sahkan Bayaran</button>
 <button name=decision value=rejected>Tolak Resit</button></form>
 {% endif %}</article>{% else %}<p>Tiada pesanan dalam senarai ini.</p>{% endfor %}
 {% if more %}<p><a href="{{url_for('transisi_guest.admin', status=status_label, page=page+1, reference=reference)}}">Halaman seterusnya</a></p>{% endif %}
@@ -579,22 +578,31 @@ def admin_review(order_id):
     if (item["status"] != "review_pending" or item["amount_sen"] not in (500, 800, 1000)
             or request.form.get("proof") != item["receipt_sha"]):
         abort(409)
-    decision = request.form.get("decision")
-    if decision not in {"approved", "rejected"}:
-        abort(400)
+    selection = request.form.get("decision")
+    if selection not in {"approved_by_order_reference", "approved", "rejected"}:
+        abort(400, "Pilihan semakan tidak sah. Buka semula pesanan.")
+    decision = "rejected" if selection == "rejected" else "approved"
     patch = {"status": decision, "reviewer_id": uid, "reviewed_at": now_iso()}
     if decision == "approved":
-        raw = request.form.get("bank_ref", "").upper()
-        if len(raw)>80 or re.search(r"[^A-Z0-9 ._/-]", raw) or request.form.get("confirm") != "1":
-            abort(400)
-        bank = re.sub(r"[ ._/-]", "", raw)
-        if not legacy.REF.fullmatch(bank):
-            abort(400)
+        digest = item["receipt_sha"]
         validated_proof(config, item)
-        if legacy._rakan_receipt_exists(config, item["receipt_sha"]) or legacy._rest(config, "GET", {
-           "select": "id", "or": "(bank_ref.eq." + bank + ",receipt_sha.eq." + item["receipt_sha"] + ")",
-           "limit": "1"}):
-            abort(409)
-        patch.update(bank_ref=bank)
+        if legacy._rakan_receipt_exists(config, digest):
+            abort(409, "Resit ini sudah digunakan untuk bayaran lain.")
+        other = legacy._rest(config, "GET", {"select": "id", "receipt_sha": "eq." + digest, "limit": "1"})
+        if other:
+            abort(409, "Resit ini sudah digunakan untuk bayaran lain.")
+        if selection == "approved_by_order_reference":
+            patch["review_method"] = "bank_order_reference"
+        else:
+            # Allow already-open legacy forms without changing how their bank reference is stored.
+            raw = request.form.get("bank_ref", "").upper()
+            if len(raw)>80 or re.search(r"[^A-Z0-9 ._/-]", raw) or request.form.get("confirm") != "1":
+                abort(400, "Buka semula borang semakan dan semak rujukan bayaran.")
+            bank = re.sub(r"[ ._/-]", "", raw)
+            if not legacy.REF.fullmatch(bank):
+                abort(400, "Buka semula borang semakan dan semak rujukan bayaran.")
+            if legacy._rest(config, "GET", {"select": "id", "bank_ref": "eq." + bank, "limit": "1"}):
+                abort(409, "Nombor transaksi ini sudah digunakan.")
+            patch["bank_ref"] = bank
     change(config, item, "review_pending", patch)
     return redirect(url_for("transisi_guest.admin", status=decision), code=303)
