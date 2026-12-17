@@ -284,7 +284,7 @@ def write(cfg, item, data, new=False, role="guest"):
     if rest(cfg,rpc,method="POST",data=args) is not True:
         abort(429)
     if raw is None:
-        if role == "guest" and (new or item.get("waiting_admin") is False):
+        if role == "guest":
             notify_admin_of_guest_chat(key)
         return
     finish = {"p_thread":key,"p_id":msg_id,"p_ok":True}
@@ -299,7 +299,7 @@ def write(cfg, item, data, new=False, role="guest"):
         abort(503)
     if rest(cfg,"rpc/finish_transisi_support",method="POST",data=finish) is not True:
         abort(503)
-    if role == "guest" and (new or item.get("waiting_admin") is False):
+    if role == "guest":
         notify_admin_of_guest_chat(key)
 
 
