@@ -132,8 +132,10 @@ input,textarea{display:block;box-sizing:border-box;width:100%;padding:10px;font:
 button,a.action{padding:10px 14px;border:none;border-radius:8px;background:#087568;color:#fff;font:inherit;font-weight:700;text-decoration:none}
 a{color:#075349}article{margin:12px 0;padding:10px 13px;background:#f4f8f6;border:1px solid #d6e7df;border-radius:12px}
 article p{white-space:pre-wrap;overflow-wrap:anywhere}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #c16609;outline-offset:3px}
+.transisi-nav{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px}.transisi-nav a{padding:8px 14px;border-radius:8px;border:1px solid #a8c9bf;text-decoration:none;font-weight:700}.transisi-nav [aria-current="page"]{background:#087568;color:#fff}
 </style><main>
 <a href="{{back}}">Kembali</a><h1>{{title}}</h1>
+{% if mode=='inbox' or (mode=='chat' and admin) %}<nav class="transisi-nav" aria-label="Urus Transisi"><a href="/transisi-tahun-1/beli/admin">Pesanan</a><a href="/transisi-tahun-1/bantuan/admin" aria-current="page">Chat</a></nav>{% endif %}
 {% if notice %}<p role=status>{{notice}}</p>{% endif %}
 {% if mode=='start' %}
 <p>Tak perlu log masuk. Beritahu admin jika pautan pesanan hilang atau ada masalah bayaran. Jika masih guna pelayar yang sama, cuba <a href="{{home}}/chat">Buka semula chat bantuan</a>.</p>

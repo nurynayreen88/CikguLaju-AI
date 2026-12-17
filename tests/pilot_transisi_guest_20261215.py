@@ -50,10 +50,10 @@ def test_receipt_notice_only_after_guest_save(app_fixture, monkeypatch):
         return False
     monkeypatch.setattr(legacy, "notify_zip_receipt_saved", failed_notice)
     assert client.post(g.HOME, data={"action": "start"}, headers=origin).status_code == 303
-    assert client.post(g.HOME+"/resit", data={"receipt": (io.BytesIO(b"bad"), "bad.pdf")}, headers=origin).status_code == 400
+    assert client.post(g.HOME+"/resit", data={"contact_email": "teacher@example.test", "receipt": (io.BytesIO(b"bad"), "bad.pdf")}, headers=origin).status_code == 400
     assert not notices
     for expected in (303, 409):
-        assert client.post(g.HOME+"/resit", data={"receipt": (io.BytesIO(b"%PDF-"+b"x"*1000), "proof.pdf")}, headers=origin).status_code == expected
+        assert client.post(g.HOME+"/resit", data={"contact_email": "teacher@example.test", "receipt": (io.BytesIO(b"%PDF-"+b"x"*1000), "proof.pdf")}, headers=origin).status_code == expected
     assert notices == ["transisi_guest"]
 
 
@@ -95,7 +95,7 @@ def app_fixture(monkeypatch):
     yield app.test_client(), db, mode
     g.release_settings.cache_clear()
 
-def test_end_to_end_without_email(app_fixture):
+def test_end_to_end_guest_with_manual_email(app_fixture):
     client, db, mode=app_fixture
     origin={"Origin":legacy.BASE}
     admin=dict(origin, **{"X-Fixture-Admin":"1"})
@@ -109,10 +109,18 @@ def test_end_to_end_without_email(app_fixture):
     assert b"Salin Pautan Pesanan" in client.get(g.HOME+"/pesanan").data
     assert client.get(g.HOME+"/qr").data == b"FIXTURE"
     assert client.post(g.HOME+"/muat-turun",data={"action":"download"},headers=origin).status_code==403
-    assert client.post(g.HOME+"/resit",data={"receipt":(io.BytesIO(b"bad"),"receipt.pdf")},headers=origin).status_code==400
-    assert client.post(g.HOME+"/resit",data={"receipt":(io.BytesIO(b"%PDF-"+b"x"*1000),"receipt.pdf")},headers=origin).status_code==303
+    assert b"Jangan tutup halaman ini" in client.get(g.HOME+"/pesanan").data
+    assert b"Sambung di Peranti Ini" in client.get(g.HOME+"/status").data
+    assert client.post(g.HOME+"/resit",data={"receipt":(io.BytesIO(b"%PDF-"+b"x"*1000),"receipt.pdf")},headers=origin).status_code==400
+    assert next(iter(db.values()))["status"]=="open"
+    assert client.post(g.HOME+"/resit",data={"contact_email":"teacher@example.test","receipt":(io.BytesIO(b"bad"),"receipt.pdf")},headers=origin).status_code==400
+    assert client.post(g.HOME+"/resit",data={"contact_email":"teacher@example.test","receipt":(io.BytesIO(b"%PDF-"+b"x"*1000),"receipt.pdf")},headers=origin).status_code==303
     record=next(iter(db.values()))
-    assert "email" not in record
+    assert record["contact_email"] == "teacher@example.test"
+    pending = client.get(g.HOME+"/pesanan").data
+    assert b"Semak Status Bayaran" in pending and b"teacher@example.test" not in pending
+    link_admin = g.HOME+"/admin/"+record["id"]+"/pautan"
+    assert b"mailto:" not in client.post(link_admin,data={"action":"show_order_link"},headers=admin).data
     review=g.HOME+"/admin/"+record["id"]+"/semak"
     payload=dict(decision="approved",confirm="1",bank_ref="BANK-01234",proof=record["receipt_sha"])
     assert b"Tanpa akaun" in client.get(g.HOME+"/admin",headers=admin).data
@@ -120,6 +128,10 @@ def test_end_to_end_without_email(app_fixture):
     assert client.post(review,data=payload,headers=origin).status_code==401
     assert client.post(review,data=payload,headers=admin).status_code==303
     assert client.post(review,data=payload,headers=admin).status_code==409
+    assert client.post(link_admin,data={"action":"show_order_link"},headers=origin).status_code==401
+    handoff = client.post(link_admin,data={"action":"show_order_link"},headers=admin).data
+    assert b"mailto:teacher@example.test?subject=" in handoff
+    assert b"Salin Pautan Pesanan" in handoff and b"Buka E-mel" in handoff
     body=client.get(g.HOME+"/pesanan").get_data(as_text=True)
     link=__import__("re").search(r'id=orderLink value="([^"]+)"',body).group(1)
     order_link=urlparse(link)
