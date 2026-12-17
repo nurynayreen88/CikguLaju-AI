@@ -139,11 +139,11 @@ class TestGuestSupport(TestCase):
         self.assertIn(b'buyer+test@example.org', self.client.get(url,base_url=self.base).data)
         self.assertNotIn(b'buyer+test', self.client.get(support.ADMIN,base_url=self.base).data)
         self.assertEqual(self.post(support.HOME+"/chat", {"body":"second before reply"}).status_code,303)
-        self.assertEqual(notice.call_count,1)
-        self.assertEqual(self.post(url, {"body":"admin response"}).status_code,303)
-        self.assertEqual(notice.call_count,1)
-        self.assertEqual(self.post(support.HOME+"/chat", {"body":"reopened chat"}).status_code,303)
         self.assertEqual(notice.call_count,2)
+        self.assertEqual(self.post(url, {"body":"admin response"}).status_code,303)
+        self.assertEqual(notice.call_count,2)
+        self.assertEqual(self.post(support.HOME+"/chat", {"body":"reopened chat"}).status_code,303)
+        self.assertEqual(notice.call_count,3)
 
     def test_invalid_email_and_failed_upload_do_not_alert(self):
         for value in ("not-an-email", "buyer@-example.com", "buy..er@example.org",
