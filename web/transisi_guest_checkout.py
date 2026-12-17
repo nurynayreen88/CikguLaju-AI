@@ -161,6 +161,8 @@ body{font:16px/1.55 system-ui,sans-serif;max-width:660px;margin:auto;padding:16p
 main{padding:clamp(16px,4vw,30px);background:white;border:1px solid #cce4dc;border-radius:16px}
 label,details{display:block;margin:12px 0}img{display:block;max-width:min(100%,280px);margin:12px 0}
 input:not([type=checkbox]){display:block;box-sizing:border-box;width:100%;max-width:100%;padding:10px;font:inherit}
+#buyerMessage{display:block;box-sizing:border-box;width:100%;min-height:15em;padding:12px;font:inherit;line-height:1.5;resize:vertical;border:1px solid #a8c9bf;border-radius:8px;background:#f5f9f6;color:inherit}
+.buyer-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
 button,a.action{display:inline-block;padding:10px 14px;border:none;border-radius:8px;background:#087568;color:white;font:inherit;font-weight:bold;text-decoration:none}a{color:#075349}
 article{border-top:1px solid #cdede0;margin:12px 0;padding:12px 0}big{font-size:1.3rem;font-weight:bold}.warn{font-weight:bold;color:#8c3b12}
 .transisi-nav{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px}.transisi-nav a{padding:8px 14px;border-radius:8px;border:1px solid #a8c9bf;text-decoration:none;font-weight:700}.transisi-nav [aria-current="page"]{background:#087568;color:#fff}
@@ -235,14 +237,21 @@ document.getElementById("copy").addEventListener("click",async()=>{
 {% else %}<p>Resit {{order.reference}} tidak diluluskan. Hubungi admin dengan kod pesanan dan resit asal. Jangan bayar semula.</p>{% endif %}
 {% elif mode=='admin-link' %}
 <p><strong>{{order.reference}}</strong> · {{order.status_text}}</p>
+{% if buyer_message %}
+<label for="buyerMessage"><strong>Mesej untuk pembeli</strong></label>
+<textarea id="buyerMessage" readonly rows="10">{{buyer_message}}</textarea>
+<div class="buyer-actions">
+<button type=button id=adminCopyMessage>Salin Mesej dan Pautan</button>
+{% if mailto %}<a class="action" id="openBuyerEmail" href="{{mailto}}">Buka E-mel</a>{% endif %}
+</div>
+<p id=adminCopyMessageResult role=status></p>
+{% if mailto %}
+<p><strong>E-mel pembeli:</strong> <span dir="ltr">{{order.contact_email}}</span>. Semak alamat dan mesej sebelum tekan Hantar.</p>
+{% else %}<p>Tiada e-mel yang boleh digunakan pada pesanan ini. Salin mesej hanya jika anda sudah mengesahkan cara menghubungi pembeli.</p>{% endif %}
+{% endif %}
 <label>Pautan pesanan peribadi <input id=adminOrderLink readonly value="{{saved_link}}"></label>
 <button type=button id=adminCopyLink>Salin Pautan Pesanan</button><p id=adminCopyResult role=status></p>
 <p>Kongsi secara peribadi dengan pembeli yang sepadan. Pautan ini tidak meluluskan bayaran dan tamat pada {{expires_at}}.</p>
-{% if mailto %}
-<p><strong>E-mel pembeli:</strong> {{order.contact_email}}</p>
-<p><a class="action" href="{{mailto}}">Buka E-mel</a></p>
-<p>Salin pautan di atas, buka aplikasi e-mel, tampal pautan dan hantar sendiri. Pilih Gmail jika telefon bertanya.</p>
-{% elif order.status=='approved' %}<p>Tiada e-mel pada pesanan ini. Salin pautan jika anda sudah mengesahkan cara menghubungi pembeli.</p>{% endif %}
 <p><a href="{{url_for('transisi_guest.admin')}}">Kembali ke senarai pesanan Transisi</a></p>
 <script nonce="{{nonce}}">
 document.getElementById("adminCopyLink").addEventListener("click",async()=>{
@@ -250,6 +259,13 @@ document.getElementById("adminCopyLink").addEventListener("click",async()=>{
  const result=document.getElementById("adminCopyResult");
  try { await navigator.clipboard.writeText(f.value); result.textContent="Pautan pesanan disalin."; }
  catch { f.focus(); f.select(); result.textContent="Salin pautan yang dipilih."; }
+});
+const copyBuyer=document.getElementById("adminCopyMessage");
+if(copyBuyer) copyBuyer.addEventListener("click",async()=>{
+ const f=document.getElementById("buyerMessage");
+ const result=document.getElementById("adminCopyMessageResult");
+ try { await navigator.clipboard.writeText(f.value); result.textContent="Mesej dan pautan disalin."; }
+ catch { f.focus(); f.select(); result.textContent="Salin mesej yang dipilih."; }
 });
 </script>
 {% elif mode=='admin' %}
@@ -554,11 +570,25 @@ def admin_order_link(order_id):
     if not item["link_eligible"]:
         abort(410, "Pautan pesanan asal telah tamat atau pesanan ditolak.")
     expires_at = datetime.fromtimestamp(int(item["issued_at"]) + SECONDS, MYT).strftime("%d/%m/%Y %H:%M MYT")
-    email = item.get("contact_email") if item["status"] == "approved" else None
-    mailto = ("mailto:" + quote(email, safe="@.+_-") + "?subject="
-              + quote("Pautan Modul Transisi Tahun 1 CikguLaju")) if email else None
-    return page("Pautan Pesanan Transisi", "admin-link", order=item, saved_link=order_link(item),
-                expires_at=expires_at, mailto=mailto)
+    saved_link = order_link(item)
+    buyer_message = mailto = None
+    if item["status"] == "approved":
+        buyer_message = (
+            "Terima kasih, cikgu, atas pembelian Modul Transisi Tahun 1 CikguLaju. "
+            "Bayaran cikgu sudah disahkan.\n\n"
+            "Buka pautan pesanan di bawah dan tekan Muat Turun ZIP Bahan Transisi "
+            "untuk dapatkan RPH dan lembaran aktiviti.\n\n"
+            + saved_link + "\n\nSimpan pautan ini untuk rujukan cikgu. Selamat menggunakan modul!"
+        )
+        email = item.get("contact_email")
+        if isinstance(email, str) and 3 <= len(email) <= 254 and re.fullmatch(
+            r"[^\s@<>\x00-\x1f\x7f]{1,64}@[A-Za-z0-9](?:[A-Za-z0-9.-]*[A-Za-z0-9])?", email
+        ):
+            mailto = ("mailto:" + quote(email, safe="@.+_-") + "?subject="
+                      + quote("Pautan Modul Transisi Tahun 1 CikguLaju", safe="")
+                      + "&body=" + quote(buyer_message.replace("\n", "\r\n"), safe=""))
+    return page("Pautan Pesanan Transisi", "admin-link", order=item, saved_link=saved_link,
+                expires_at=expires_at, mailto=mailto, buyer_message=buyer_message)
 
 
 def validated_proof(config, item):
