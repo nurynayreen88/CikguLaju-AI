@@ -3,7 +3,7 @@ import io
 import os
 import sys
 import types
-from urllib.parse import urlparse
+from urllib.parse import parse_qs, urlparse
 from flask import Flask, abort, request
 import pytest
 sys.path.insert(0, os.path.abspath(os.path.dirname(__file__) + "/.."))
@@ -120,7 +120,8 @@ def test_end_to_end_guest_with_manual_email(app_fixture):
     pending = client.get(g.HOME+"/pesanan").data
     assert b"Semak Status Bayaran" in pending and b"teacher@example.test" not in pending
     link_admin = g.HOME+"/admin/"+record["id"]+"/pautan"
-    assert b"mailto:" not in client.post(link_admin,data={"action":"show_order_link"},headers=admin).data
+    pending_admin = client.post(link_admin,data={"action":"show_order_link"},headers=admin).data
+    assert b"mailto:" not in pending_admin and b"Mesej untuk pembeli" not in pending_admin
     review=g.HOME+"/admin/"+record["id"]+"/semak"
     payload=dict(decision="approved",confirm="1",bank_ref="BANK-01234",proof=record["receipt_sha"])
     assert b"Tanpa akaun" in client.get(g.HOME+"/admin",headers=admin).data
@@ -132,6 +133,21 @@ def test_end_to_end_guest_with_manual_email(app_fixture):
     handoff = client.post(link_admin,data={"action":"show_order_link"},headers=admin).data
     assert b"mailto:teacher@example.test?subject=" in handoff
     assert b"Salin Pautan Pesanan" in handoff and b"Buka E-mel" in handoff
+    assert b"Salin Mesej dan Pautan" in handoff
+    from html import unescape
+    import re
+    handoff_text = handoff.decode()
+    href = unescape(re.search(r'id="openBuyerEmail" href="([^"]+)"', handoff_text).group(1))
+    compose = urlparse(href)
+    assert compose.scheme == "mailto" and compose.path == "teacher@example.test" and not compose.fragment
+    preview = unescape(re.search(r'<textarea id="buyerMessage"[^>]*>(.*?)</textarea>', handoff_text, re.S).group(1))
+    body_draft = parse_qs(compose.query)["body"][0].replace("\r\n", "\n")
+    assert body_draft == preview and "Terima kasih, cikgu" in body_draft
+    with client.application.test_request_context():
+        assert g.order_link(record) in body_draft
+    record.pop("contact_email")
+    old_handoff = client.post(link_admin,data={"action":"show_order_link"},headers=admin).data
+    assert b"mailto:" not in old_handoff and b"Salin Mesej dan Pautan" in old_handoff
     body=client.get(g.HOME+"/pesanan").get_data(as_text=True)
     link=__import__("re").search(r'id=orderLink value="([^"]+)"',body).group(1)
     order_link=urlparse(link)
