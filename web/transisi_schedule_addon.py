@@ -42,7 +42,7 @@ def _load(host, key):
     )))
 
 
-def append_schedules(conf, original, original_size):
+def _append_schedules(conf, original, original_size):
     """Return a new ZIP or the untouched verified original, positioned at byte zero."""
     target = None
     try:
@@ -69,3 +69,11 @@ def append_schedules(conf, original, original_size):
         return original, original_size
     original.close()
     return target, size
+
+
+
+def append_schedules(conf, original, original_size):
+    """Preserve both paid paths; add formats only after entitlement verification."""
+    from web.transisi_format_addon import append_formats
+    current, size = _append_schedules(conf, original, original_size)
+    return append_formats(current, size)
