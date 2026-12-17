@@ -9,7 +9,7 @@ from secrets import token_hex, token_urlsafe
 from functools import lru_cache
 from time import time, monotonic
 from urllib.error import HTTPError
-from urllib.parse import urlencode
+from urllib.parse import quote, urlencode
 from uuid import uuid4
 
 from flask import Blueprint, Response, abort, jsonify, redirect, render_template_string, request, send_file, url_for
@@ -106,8 +106,9 @@ def rest(config, resource, *, method="GET", where=None, data=None, limit=65536):
         abort(503)
 
 
-def row(config, order_id):
-    rows = rest(config, TABLE, where={"id": "eq." + str(order_id), "select": FIELDS, "limit": "1"})
+def row(config, order_id, *, include_contact=False):
+    fields = FIELDS + ",contact_email" if include_contact else FIELDS
+    rows = rest(config, TABLE, where={"id": "eq." + str(order_id), "select": fields, "limit": "1"})
     if len(rows) != 1:
         abort(404)
     return rows[0]
@@ -162,25 +163,31 @@ label,details{display:block;margin:12px 0}img{display:block;max-width:min(100%,2
 input:not([type=checkbox]){display:block;box-sizing:border-box;width:100%;max-width:100%;padding:10px;font:inherit}
 button,a.action{display:inline-block;padding:10px 14px;border:none;border-radius:8px;background:#087568;color:white;font:inherit;font-weight:bold;text-decoration:none}a{color:#075349}
 article{border-top:1px solid #cdede0;margin:12px 0;padding:12px 0}big{font-size:1.3rem;font-weight:bold}.warn{font-weight:bold;color:#8c3b12}
+.transisi-nav{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px}.transisi-nav a{padding:8px 14px;border-radius:8px;border:1px solid #a8c9bf;text-decoration:none;font-weight:700}.transisi-nav [aria-current="page"]{background:#087568;color:#fff}
 </style>
 <main><a href="{{back}}">{{back_label}}</a><h1>{{title}}</h1>
+{% if mode in ('admin','admin-link') %}<nav class="transisi-nav" aria-label="Urus Transisi"><a href="/transisi-tahun-1/beli/admin" aria-current="page">Pesanan</a><a href="/transisi-tahun-1/bantuan/admin">Chat</a></nav>{% endif %}
 {% if message %}<p role=status>{{message}}</p>{% endif %}
 {% if mode in ('start','resume','order') %}<p><a href="/transisi-tahun-1/bantuan">Chat Admin tanpa log masuk</a></p>{% endif %}
 {% if mode=='start' %}
-<p><b>RM{{ price // 100 }} sekali bayar</b> · 133 RPH Word + 133 lembaran aktiviti murid untuk 4 minggu. Tiada akaun atau e-mel diperlukan.</p>
+<p><b>RM{{ price // 100 }} sekali bayar</b> · 133 RPH Word + 133 lembaran aktiviti murid untuk 4 minggu. Tak perlu daftar akaun. Sediakan alamat e-mel apabila menghantar resit.</p>
 <p><a href="/contoh/transisi-tahun-1#contoh-rph">Lihat contoh RPH dan lembaran murid</a></p>
 <form method=post><input type=hidden name=action value=start><button>Buat Pesanan</button></form>
-<p>Simpan pautan peribadi selepas pesanan dibuat. Gunakannya untuk semak bayaran dan muat turun. Pautan sah selama 30 hari.</p>
+<p>Selepas hantar resit, simpan pautan pesanan peribadi. Buka semula pautan itu untuk semak bayaran dan muat turun selepas admin luluskan. Pautan sah selama 30 hari.</p>
+<p><a class="action" href="{{url_for('transisi_guest.resume')}}">Dah bayar? Sambung Pesanan</a></p>
 {% elif mode=='resume' %}
 <form method=post id=cap><input name=token type=hidden id=token>
 <button disabled id=go>Buka Status Pesanan</button></form>
-<p id=help>Buka pautan peribadi yang anda simpan semasa membuat pesanan.</p>
+<p id=help>Buka pautan peribadi yang anda simpan semasa membuat pesanan. Jika anda masih menggunakan pelayar yang sama, cuba sambung di bawah. Jika pautan hilang, hubungi Chat Admin. Jangan bayar semula.</p>
+{% if has_saved_order %}<p id="same-device"><a class="action" href="{{url_for('transisi_guest.order')}}">Sambung di Peranti Ini</a></p>{% endif %}
 <script nonce="{{nonce}}">
 const token=location.hash.slice(1);
 if (/^[a-f0-9]{32}\.[a-f0-9]{32}\.[0-9]{1,11}\.[A-Za-z0-9_-]{43}$/.test(token)) {
   document.getElementById("token").value=token;
   document.getElementById("go").disabled=false;
   document.getElementById("help").textContent="Tekan butang untuk semak status.";
+  const sameDevice=document.getElementById("same-device");
+  if (sameDevice) sameDevice.hidden=true;
   history.replaceState(null,"",location.pathname);
 }
 </script>
@@ -188,7 +195,9 @@ if (/^[a-f0-9]{32}\.[a-f0-9]{32}\.[0-9]{1,11}\.[A-Za-z0-9_-]{43}$/.test(token)) 
 <p><b>Kod pesanan: {{order.reference}}</b></p>
 <label>Pautan pesanan peribadi <input readonly id=orderLink value="{{saved_link}}" aria-label="Pautan pesanan peribadi"></label>
 <button type=button id=copyLink>Salin Pautan Pesanan</button><p id=linkResult role=status></p>
-<p>Simpan pautan sebelum bayar. Jangan kongsi pautan ini; sesiapa yang mempunyai pautan boleh mengakses pesanan.</p>
+<p class="warn">Jangan tutup halaman ini sebelum simpan pautan pesanan.</p>
+<p>Tekan <b>Salin Pautan Pesanan</b> dan simpan pautan itu. Jangan kongsi pautan ini; sesiapa yang memilikinya boleh mengakses pesanan.</p>
+<p>Cara paling cepat ialah buka semula pautan yang disimpan. Admin juga boleh menghantar pautan pesanan secara manual melalui e-mel selepas bayaran disahkan.</p>
 <script nonce="{{nonce}}">
 document.getElementById("copyLink").addEventListener("click",async()=>{
  const f=document.getElementById("orderLink");
@@ -197,7 +206,7 @@ document.getElementById("copyLink").addEventListener("click",async()=>{
 });
 </script>
 {% if order.status=='open' %}
-<p><strong>Sudah bayar?</strong> Terus ke langkah 3 untuk muat naik resit. Jangan bayar sekali lagi.</p>
+<p><strong>Sudah bayar?</strong> Terus ke langkah 3 dan 4 untuk masukkan e-mel dan muat naik resit. Jangan bayar sekali lagi.</p>
 <p>1. Salin kod pesanan ini ke ruangan <b>Reference / Payment Details</b> dalam aplikasi pembayaran. Jika ruangan itu tiada, imbas QR menggunakan aplikasi bank yang menyediakan ruangan rujukan.</p>
 <label>Reference bayaran <input readonly id=ref value="{{order.reference}}"></label><button type=button id=copy>Salin Reference</button><p id=copied role=status></p>
 <script nonce="{{nonce}}">
@@ -212,17 +221,28 @@ document.getElementById("copy").addEventListener("click",async()=>{
 <p><a class="action" href="https://payment.tngdigital.com.my/sc/bDLocm2K1n" target="_blank" rel="noopener noreferrer external" referrerpolicy="no-referrer">Buka Pautan Bayaran Touch ’n Go</a></p>
 <p>Selepas bayar, kembali ke halaman pesanan ini untuk menghantar resit.</p>
 <form method=post action="{{url_for('transisi_guest.receipt')}}" enctype=multipart/form-data>
-<label>3. Muat naik resit bayaran (PDF atau gambar, sehingga 4 MB) <input required type=file name=receipt accept="image/png,image/jpeg,image/webp,application/pdf"></label>
+<label for="contactEmail">3. Alamat e-mel</label>
+<input id="contactEmail" required type="email" name="contact_email" maxlength="254" autocomplete="email" aria-describedby="emailHelp">
+<p id="emailHelp">Admin boleh gunakan e-mel ini untuk menghantar pautan pesanan secara manual selepas bayaran disahkan, atau membantu jika ada masalah dengan pesanan.</p>
+<label>4. Muat naik resit bayaran (PDF atau gambar, sehingga 4 MB) <input required type=file name=receipt accept="image/png,image/jpeg,image/webp,application/pdf"></label>
 <button>Hantar Resit</button></form>
-{% elif order.status=='review_pending' %}<p>Resit {{order.reference}} diterima. Tunggu semakan admin. Jangan bayar semula.</p>
+{% elif order.status=='review_pending' %}
+<p role="status"><strong>Resit diterima. Menunggu semakan admin.</strong></p>
+<p>Tekan <b>Semak Status Bayaran</b> untuk kemas kini halaman ini, atau buka semula pautan pesanan nanti. Selepas bayaran diluluskan, butang <b>Muat Turun ZIP Bahan Transisi</b> akan muncul di sini. Tak perlu log masuk atau bayar semula.</p>
+<p><a class="action" href="{{url_for('transisi_guest.order')}}">Semak Status Bayaran</a></p>
 {% elif order.status=='approved' %}
-<p>Bayaran {{order.reference}} disahkan.</p><form method=post action="{{url_for('transisi_guest.download')}}"><input type=hidden name=action value=download><button>Muat Turun ZIP</button></form>
+<p>Bayaran {{order.reference}} disahkan.</p><form method=post action="{{url_for('transisi_guest.download')}}"><input type=hidden name=action value=download><button>Muat Turun ZIP Bahan Transisi</button></form>
 {% else %}<p>Resit {{order.reference}} tidak diluluskan. Hubungi admin dengan kod pesanan dan resit asal. Jangan bayar semula.</p>{% endif %}
 {% elif mode=='admin-link' %}
 <p><strong>{{order.reference}}</strong> · {{order.status_text}}</p>
 <label>Pautan pesanan peribadi <input id=adminOrderLink readonly value="{{saved_link}}"></label>
 <button type=button id=adminCopyLink>Salin Pautan Pesanan</button><p id=adminCopyResult role=status></p>
 <p>Kongsi secara peribadi dengan pembeli yang sepadan. Pautan ini tidak meluluskan bayaran dan tamat pada {{expires_at}}.</p>
+{% if mailto %}
+<p><strong>E-mel pembeli:</strong> {{order.contact_email}}</p>
+<p><a class="action" href="{{mailto}}">Buka E-mel</a></p>
+<p>Salin pautan di atas, buka aplikasi e-mel, tampal pautan dan hantar sendiri. Pilih Gmail jika telefon bertanya.</p>
+{% elif order.status=='approved' %}<p>Tiada e-mel pada pesanan ini. Salin pautan jika anda sudah mengesahkan cara menghubungi pembeli.</p>{% endif %}
 <p><a href="{{url_for('transisi_guest.admin')}}">Kembali ke senarai pesanan Transisi</a></p>
 <script nonce="{{nonce}}">
 document.getElementById("adminCopyLink").addEventListener("click",async()=>{
@@ -241,6 +261,7 @@ document.getElementById("adminCopyLink").addEventListener("click",async()=>{
 <button>Cari Pesanan</button></form>
 {% for entry in orders %}<article><h2>{{entry.reference}}</h2>
 <p>RM{{ entry.amount_sen // 100 }}.00 · {{entry.status_text}} · {{entry.created_local}}</p>
+{% if entry.contact_email %}<p><strong>E-mel pembeli:</strong> {{entry.contact_email}}</p>{% endif %}
 {% if entry.status=='open' %}<p>Belum hantar resit tidak bermakna belum bayar. Bandingkan rujukan transaksi bank dahulu.</p>{% endif %}
 {% if entry.link_eligible %}
 <form method=post action="{{url_for('transisi_guest.admin_order_link', order_id=entry.id)}}">
@@ -360,7 +381,7 @@ def create():
 def resume():
     require_existing()
     if request.method == "GET":
-        return page("Semak Status Pesanan", "resume")
+        return page("Semak Status Pesanan", "resume", has_saved_order=bool(request.cookies.get(COOKIE)))
     legacy.post_limit(4096)
     item = use_token(conf(), request.form.get("token", ""))
     return set_order_cookie(item, redirect(url_for("transisi_guest.order"), code=303))
@@ -398,6 +419,12 @@ def receipt():
     item = order_cookie(config)
     if item["status"] != "open":
         abort(409)
+    contact_email = request.form.get("contact_email", "").strip()
+    if (not 3 <= len(contact_email) <= 254
+            or not re.fullmatch(r"[^\s@<>\x00-\x1f\x7f]{1,64}@[A-Za-z0-9](?:[A-Za-z0-9.-]*[A-Za-z0-9])?", contact_email)):
+        return page("Pesanan ZIP Transisi", "order", status=400, order=item,
+                    saved_link=order_link(item),
+                    message="Masukkan alamat e-mel yang sah, pilih semula fail resit dan tekan Hantar Resit. Jangan bayar semula.")
     file = request.files.get("receipt")
     if not file:
         abort(400)
@@ -427,7 +454,7 @@ def receipt():
     except (OSError, legacy.ProfileUnavailable):
         abort(503)
     update = {"status": "review_pending", "receipt_path": path,
-              "receipt_mime": mime, "receipt_sha": digest}
+              "receipt_mime": mime, "receipt_sha": digest, "contact_email": contact_email}
     change(config, item, "open", update)
     legacy.notify_zip_receipt_saved("transisi_guest")
     return redirect(url_for("transisi_guest.order"), code=303)
@@ -504,7 +531,8 @@ def admin():
     n = request.args.get("page", 0, type=int)
     if not 0 <= n <= 100:
         abort(400)
-    filters = {"select": FIELDS, "order": "created_at.desc,id", "limit": "21", "offset": str(n * 20)}
+    filters = {"select": FIELDS + ",contact_email", "order": "created_at.desc,id",
+               "limit": "21", "offset": str(n * 20)}
     if status != "all":
         filters["status"] = "eq." + status
     if reference:
@@ -522,12 +550,15 @@ def admin_order_link(order_id):
     legacy.post_limit(4096)
     if request.form.get("action") != "show_order_link":
         abort(400)
-    item = _admin_order_display(row(config, order_id), int(time()))
+    item = _admin_order_display(row(config, order_id, include_contact=True), int(time()))
     if not item["link_eligible"]:
         abort(410, "Pautan pesanan asal telah tamat atau pesanan ditolak.")
     expires_at = datetime.fromtimestamp(int(item["issued_at"]) + SECONDS, MYT).strftime("%d/%m/%Y %H:%M MYT")
+    email = item.get("contact_email") if item["status"] == "approved" else None
+    mailto = ("mailto:" + quote(email, safe="@.+_-") + "?subject="
+              + quote("Pautan Modul Transisi Tahun 1 CikguLaju")) if email else None
     return page("Pautan Pesanan Transisi", "admin-link", order=item, saved_link=order_link(item),
-                expires_at=expires_at)
+                expires_at=expires_at, mailto=mailto)
 
 
 def validated_proof(config, item):
