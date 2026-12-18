@@ -1,5 +1,6 @@
 """Private prebuilt RPH Word packs, with no per-request document assembly."""
 from hashlib import sha256
+from io import BytesIO
 from pathlib import Path
 import json
 import os
@@ -7,8 +8,9 @@ from urllib.parse import parse_qs, urlencode, urlsplit
 from urllib.request import Request, build_opener
 
 from flask import Blueprint, jsonify, request, send_file
+from web import bright_drive_client as _bright_drive
 from web.english_rpt_2027_http import _account
-from web_v1_telegram_auth_routes import _config
+from web_v1_telegram_auth_routes import _config, COOKIE
 from web.kp2027_pj_private_web import _headers, _settings, NoRedirects
 
 ORIGIN = "https://cikgulaju-web.onrender.com"
@@ -365,6 +367,13 @@ def _pi_ready(config):
 
 
 def _signed(config, object_path=OBJECT_PATH, filename=FILENAME):
+    if object_path == _bright_drive.PSEUDO:
+        try:
+            # Verify the private archive before issuing a download or charging quota.
+            _bright_drive.read_archive()
+            return ORIGIN + _bright_drive.link(request.cookies.get(COOKIE), config["CIKGULAJU_WEB_SESSION_SECRET"])
+        except (ValueError, OSError, KeyError, TypeError) as exc:
+            raise ValueError("Bright Minds Drive ZIP unavailable") from exc
     ans = _post(config, "/storage/v1" + object_path, {"expiresIn": 120})
     raw = ans.get("signedURL") if isinstance(ans, dict) else None
     if not isinstance(raw, str) or len(raw) > 2000:
@@ -407,6 +416,9 @@ def _bundle_ready(config, selection):
 
 
 def _layout_pack(config, selection, request_layout):
+    if selection == _bright_drive.SELECTION and _bright_drive.enabled():
+        return (_bright_drive.PSEUDO, _bright_drive.FILENAME, 150,
+                _bright_drive.SIZE, _bright_drive.DIGEST), "drive-v4"
     original = PACKS[selection]
     revision = UNIT_ZIPS.get(selection) if request_layout == "tahun-unit" else None
     if revision:
@@ -418,6 +430,11 @@ def _layout_pack(config, selection, request_layout):
 
 
 def pack_ready(config, selection):
+    if selection == _bright_drive.SELECTION and _bright_drive.enabled():
+        try:
+            return len(_bright_drive.read_archive()) == _bright_drive.SIZE
+        except (ValueError, OSError, KeyError, TypeError):
+            return False
     if selection in BUNDLE_PINS:
         return _bundle_ready(config, selection)
     year = MATH_MORE.get(selection)
@@ -448,6 +465,21 @@ def make_blueprint():
         return send_file(Path(__file__).resolve().parents[1] / "web_v1_static_preview"
                          / "partner-word-zip.js", mimetype="application/javascript")
 
+    @bp.get(_bright_drive.ROUTE)
+    def bright_minds_drive():
+        if not _bright_drive.enabled() or set(request.args) != {"token"} or len(request.args.getlist("token")) != 1:
+            return jsonify(error="Pautan muat turun tidak sah."), 404
+        try:
+            conf = _config()
+            if not isinstance(conf,dict) or not _bright_drive.valid(
+                request.cookies.get(COOKIE), conf.get("CIKGULAJU_WEB_SESSION_SECRET"), request.args["token"]
+            ):
+                return jsonify(error="Pautan tamat atau bukan daripada sesi ini."), 403
+            return send_file(BytesIO(_bright_drive.read_archive()), mimetype="application/zip",
+                as_attachment=True, download_name=_bright_drive.FILENAME, conditional=False, etag=False)
+        except (ValueError, OSError, KeyError, TypeError):
+            return jsonify(error="ZIP Bright Minds belum tersedia."), 503
+
     @bp.route("/api/web/rph/partner-word-zip", methods=["GET", "POST"])
     def pack():
         posting = request.method == "POST"
@@ -476,7 +508,8 @@ def make_blueprint():
             if not ready:
                 return (jsonify(error="Bank RPH belum tersedia."), 404) if posting else jsonify(available=False)
             if not posting:
-                return jsonify(available=True, word_count=pack[2], archive_bytes=pack[3])
+                guide = selection == _bright_drive.SELECTION and _bright_drive.enabled()
+                return jsonify(available=True, word_count=pack[2], archive_bytes=_bright_drive.SIZE if guide else pack[3], teacher_guide=guide)
             (path, filename, count, size, archive_sha), layout = _layout_pack(config, selection, q.get("layout"))
             url = _signed(config, path, filename)
             ok = _post(config, "/rest/v1/rpc/cikgulaju_reserve_partner_word_zip", {"p_uid": uid})
@@ -490,3 +523,4 @@ def make_blueprint():
     from web.rph_zip_sales import make_sales_blueprint
     bp.register_blueprint(make_sales_blueprint(PACKS, pack_ready, _signed, retired=frozenset(RBT_YEARS) | {("kssr", "2", "PK_PPKI_ALL")}, layout_pack=_layout_pack))
     return bp
+
