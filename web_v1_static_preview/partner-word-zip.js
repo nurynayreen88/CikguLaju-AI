@@ -91,7 +91,7 @@ function brightDriveURL(url,data,identity){
     if(!uuid.test(row.id)||!/^RZ[0-9A-F]{12}$/.test(row.order_code)||!packs.has(row.set_key))return;
     const card=el("article");card.className="teacher-timetable-section";
     const code=el("h5",row.order_code),part=el("p",row.set_key.replaceAll("/"," · ").replaceAll("_"," "));
-    const proof=el("a","Buka Resit");proof.href=salePath+"/"+row.id+"/receipt";
+    const proof=el("a","Buka Resit");proof.href=salePath+"/"+row.id+"/receipt/preview";
     card.append(code,part,proof);
     if(filter.value==="pending"){
      const f=el("form"),actions=el("div");actions.className="profile-actions";
