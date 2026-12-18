@@ -574,3 +574,8 @@ def preview_security_headers(response):
 
 if __name__ == "__main__":
     app.run(host="127.0.0.1", port=5055, debug=False)
+
+# The opt-in read-only staging probe is never active on the live web service.
+if os.environ.get("RENDER_SERVICE_NAME") == "cikgulaju-web-v1-api-test" and os.environ.get("CIKGULAJU_DRIVE_CANARY") == "1":
+    from tools.drive_storage_canary import start as _start_drive_storage_canary
+    _start_drive_storage_canary()
