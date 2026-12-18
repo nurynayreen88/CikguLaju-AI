@@ -4,6 +4,7 @@ import re
 import hashlib
 import hmac
 import json
+import logging
 from pathlib import Path
 from threading import Lock
 
@@ -18,6 +19,7 @@ _SHA="40c9dfc981b93ef603355a9c1db33b03af38ae6081e4172baf7a68c4eb7379b6"
 _MAX=_SIZE+1
 _lock=Lock()
 _zip=None
+_log = logging.getLogger("gunicorn.error")
 
 
 def _archive():
@@ -31,35 +33,37 @@ def _archive():
         from google.auth.transport.requests import Request
         import requests
         name=os.environ["CIKGULAJU_BRIGHT_DRIVE_FILE"]
-        if not re.fullmatch(r"[A-Za-z0-9_-]{18,128}",name):raise ValueError("Invalid file ID")
+        if not re.fullmatch(r"[A-Za-z0-9_-]{18,128}",name):raise ValueError("invalid_file_pin")
         with _READER.open("rb") as key:
             data=key.read(16385)
-        if not 1<=len(data)<=16384:raise ValueError("Invalid credential length")
+        if not 1<=len(data)<=16384:raise ValueError("credential_length")
         info=json.loads(data)
         if (info.get("type")!="service_account" or info.get("token_uri")!=_TOKEN
                 or info.get("client_email")!=os.environ.get("CIKGULAJU_DRIVE_READER_EMAIL")
                 or info.get("universe_domain","googleapis.com")!="googleapis.com"):
-            raise ValueError("Invalid Drive reader")
+            raise ValueError("credential_identity")
         cred=service_account.Credentials.from_service_account_info(info,scopes=["https://www.googleapis.com/auth/drive.readonly"])
         transport=Request()
         def auth(url,method="GET",body=None,headers=None,**kwargs):
-            if url!=_TOKEN or method!="POST":raise ValueError("Untrusted token endpoint")
+            if url!=_TOKEN or method!="POST":raise ValueError("token_endpoint")
             kwargs.update(timeout=6,allow_redirects=False)
             return transport(url,method=method,body=body,headers=headers,**kwargs)
         cred.refresh(auth)
-        if not cred.valid:raise ValueError("Drive access unavailable")
+        if not cred.valid:raise ValueError("no_reader_token")
         file=bytearray()
         sha=hashlib.sha256()
         with requests.get(_DRIVE+name,params={"alt":"media"},headers={
                "Authorization":"Bearer "+cred.token,"Accept-Encoding":"identity"},
                stream=True,timeout=(6,14),allow_redirects=False) as r:
-            if r.status_code!=200:raise ValueError("Drive archive unavailable")
+            if r.status_code!=200:
+                _log.warning("BRIGHT_DRIVE_REJECTED upstream_status=%d", r.status_code)
+                raise ValueError("upstream_status")
             for block in r.iter_content(262144):
-                if len(block)+len(file)>_SIZE:raise ValueError("Unexpected archive size")
+                if len(block)+len(file)>_SIZE:raise ValueError("size_bound")
                 file.extend(block)
                 sha.update(block)
         if len(file)!=_SIZE or not hmac.compare_digest(sha.hexdigest(),_SHA):
-            raise ValueError("Unexpected archive")
+            raise ValueError("digest_or_size")
         _zip=bytes(file)
         return _zip
 
@@ -76,7 +80,10 @@ def payload():
         return Response(status=404)
     try:
         body=_archive()
-    except (ValueError,ImportError,OSError,RuntimeError,KeyError):
+    except Exception as exc:
+        known={"invalid_file_pin","credential_length","credential_identity","token_endpoint","no_reader_token","upstream_status","size_bound","digest_or_size"}
+        reason=exc.args[0] if type(exc) is ValueError and len(exc.args)==1 and isinstance(exc.args[0],str) and exc.args[0] in known else type(exc).__name__
+        _log.warning("BRIGHT_DRIVE_UNAVAILABLE reason=%s", reason)
         return Response(status=503)
     return Response(body, mimetype="application/zip",headers={
         "Cache-Control":"private, no-store",
