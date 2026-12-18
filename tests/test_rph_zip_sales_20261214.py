@@ -131,7 +131,8 @@ class SaleTest(unittest.TestCase):
 
     def test_receipt_is_required_before_review(self):
         oid=self.post("/order",json=MTH).json["order_id"]
-        self.assertEqual(self.post("/"+oid+"/receipt",data={}).status_code,400)
+        self.assertEqual(self.post("/"+oid+"/receipt",data={"unrelated":"no file"},
+            content_type="multipart/form-data").status_code,400)
         self.assertEqual(self.s.rows[oid]["status"],"awaiting_receipt")
         self.assertEqual(self.post("/"+oid+"/download",json={}).status_code,403)
         self.s.uid=9
