@@ -116,16 +116,14 @@ def _transisi_used(conf, column, value):
 ADMIN_PAGE="""<!doctype html><html lang="ms"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Semak Bayaran Set ZIP RPH</title>
 <h1>Semak Bayaran Set ZIP RPH</h1><p><a href="/menu/pusat-admin">Kembali ke Pusat Admin</a></p>
-<p>Padankan RM5, kod pesanan pada ruangan Reference dan nombor rujukan transaksi dengan rekod bank. Kelulusan hanya membuka set yang dibayar.</p>
+<p>Buka resit dan semak bayaran RM5 dengan rekod bank. Jika sepadan, tekan Sahkan Bayaran. Kelulusan hanya membuka set yang dibayar.</p>
 <p><a href="{{base}}/admin/preview">Pratonton Pembeli RM5</a> · Semak QR tanpa pesanan atau transaksi sebenar.</p>
 {% for row in rows %}
 <article><h2>{{row.order_code}} / {{row.set_key}}</h2>
 <a href="{{base}}/admin/{{row.id}}/receipt">Buka resit</a>
 <form method="post" action="{{base}}/admin/{{row.id}}/review">
-<label>Kod pesanan dalam ruangan Reference bank <input name="copied_code" maxlength="14" required></label>
-<label>Rujukan transaksi bank <input name="bank_ref" maxlength="64" required></label>
-<label><input name="verified" type="checkbox" value="1" required> Saya sahkan RM5 dan kod pesanan sepadan dengan rekod bank.</label>
-<button name="decision" value="approve">Sahkan bayaran</button>
+<input type="hidden" name="proof" value="{{row.receipt_sha}}">
+<button name="decision" value="approve_by_order_reference">Sahkan Bayaran</button>
 </form>
 <form method="post" action="{{base}}/admin/{{row.id}}/review">
 <button name="decision" value="reject">Tolak resit</button>
@@ -319,16 +317,17 @@ def make_sales_blueprint(packs, pack_ready, sign, retired=frozenset(), layout_pa
         page=request.args.get("page","0")
         if status not in ("pending","approved","rejected") or not re.fullmatch(r"[0-9]{1,4}",page):
             abort(400)
-        rows=_rest(conf,TABLE,"GET",{"select":"id,set_key,order_code","status":"eq."+status,
+        fields=("id","set_key","order_code","receipt_sha") if status=="pending" else ("id","set_key","order_code")
+        rows=_rest(conf,TABLE,"GET",{"select":",".join(fields),"status":"eq."+status,
               "order":"submitted_at."+("asc" if status=="pending" else "desc")+",id.asc",
               "offset":str(int(page)*20),"limit":"21"})
-        return jsonify(entries=[{f:row[f] for f in ("id","set_key","order_code")} for row in rows[:20]],
+        return jsonify(entries=[{f:row[f] for f in fields} for row in rows[:20]],
                        more=len(rows)>20)
 
     @bp.get(PREFIX+"/admin")
     def admin():
         conf,_=gate(admin=True)
-        rows=_rest(conf,TABLE,"GET",{"select":"id,set_key,order_code",
+        rows=_rest(conf,TABLE,"GET",{"select":"id,set_key,order_code,receipt_sha",
                     "status":"eq.pending","order":"submitted_at.asc","limit":"50"})
         return render_template_string(ADMIN_PAGE,rows=rows,base=PREFIX)
 
@@ -398,7 +397,20 @@ def make_sales_blueprint(packs, pack_ready, sign, retired=frozenset(), layout_pa
             raise Conflict()
         action=request.form.get("decision")
         patch={"reviewer_id":uid,"reviewed_at":_now()}
-        if action=="approve":
+        where={"id":f"eq.{oid}","status":"eq.pending","select":"id"}
+        if action=="approve_by_order_reference":
+            digest=request.form.get("proof","")
+            if (set(request.form)!={"decision","proof"} or
+                    any(len(request.form.getlist(k))!=1 for k in ("decision","proof")) or
+                    not HEX.fullmatch(digest)):
+                abort(400)
+            if row["receipt_sha"]!=digest:
+                raise Conflict()
+            if _rakan_receipt_exists(conf,digest) or _transisi_used(conf,"receipt_sha",digest):
+                raise Conflict()
+            where.update(receipt_sha="eq."+digest,amount_sen="eq."+str(PRICE))
+            patch.update(status="approved",review_method="bank_order_reference")
+        elif action=="approve":
             bank=re.sub(r"[ -]","",request.form.get("bank_ref","").strip().upper())
             code=request.form.get("copied_code","").strip().upper()
             if (request.form.get("verified")!="1" or code!=row["order_code"]
@@ -411,7 +423,7 @@ def make_sales_blueprint(packs, pack_ready, sign, retired=frozenset(), layout_pa
             patch["status"]="rejected"
         else:
             abort(400)
-        if len(_rest(conf,TABLE,"PATCH",{"id":f"eq.{oid}","status":"eq.pending","select":"id"},patch))!=1:
+        if len(_rest(conf,TABLE,"PATCH",where,patch))!=1:
             raise Conflict()
         if request.headers.get("Accept") == "application/json":
             return jsonify(status=patch["status"])
