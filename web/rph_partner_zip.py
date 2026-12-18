@@ -416,7 +416,7 @@ def _bundle_ready(config, selection):
 
 
 def _layout_pack(config, selection, request_layout):
-    if selection == _bright_drive.SELECTION and _bright_drive.enabled():
+    if selection == ("kp2027", "1", "ENGLISH_SK_KP2027_V2") and _bright_drive.enabled():
         return (_bright_drive.PSEUDO, _bright_drive.FILENAME, 150,
                 _bright_drive.SIZE, _bright_drive.DIGEST), "drive-v4"
     original = PACKS[selection]
