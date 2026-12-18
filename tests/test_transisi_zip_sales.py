@@ -246,6 +246,9 @@ class GuestPendingCount(unittest.TestCase):
 
 
 
+from time import time as _fixture_time
+
+
 class GuestReceiptPreview(unittest.TestCase):
     def setUp(self):
         from web import transisi_guest_checkout as guest
@@ -259,7 +262,7 @@ class GuestReceiptPreview(unittest.TestCase):
 
     def item(self, mime, raw, suffix):
         sha = hashlib.sha256(raw).hexdigest()
-        return {"id": self.id, "receipt_mime": mime, "receipt_sha": sha,
+        return {"id": self.id, "revision": "e"*32, "issued_at": int(_fixture_time()), "receipt_mime": mime, "receipt_sha": sha,
                 "receipt_path": "transisi-guest/" + self.id + "/" + sha + suffix,
                 "reference": "TR-FIXTURE", "amount_sen": 500, "status": "review_pending"}
 
@@ -311,7 +314,7 @@ class GuestReceiptPreview(unittest.TestCase):
         self.assertEqual(rest.call_count, 1)
         self.assertIn(('href="' + self.url + '" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"').encode(), res.data)
         self.assertIn(b'Lihat resit', res.data)
-        self.assertIn(b'Luluskan Bayaran', res.data)
+        self.assertIn(b'Sahkan Bayaran', res.data)
         self.assertIn(b'<dialog id="receipt-preview"', res.data)
         self.assertIn(b'id="receipt-preview-review"', res.data)
         self.assertIn(b'data-receipt-review-form action="' + (self.guest.HOME + "/admin/" + self.id + "/semak").encode() + b'"', res.data)
@@ -320,23 +323,24 @@ class GuestReceiptPreview(unittest.TestCase):
         self.assertIn(b'Reference bayaran (kod pesanan)', res.data)
         self.assertIn(b'Salin Reference', res.data)
         self.assertIn(b'data-kind="image"', res.data)
-        self.assertIn(b'<input name=bank_ref maxlength=80>', res.data)
+        self.assertNotIn(b'<input name=bank_ref', res.data)
         self.assertNotIn(b'<input name=bank_ref value=', res.data)
         self.assertNotIn("buyer_receipt_ref", rest.call_args.kwargs["where"]["select"])
 
     def test_upload_needs_only_receipt_without_bank_approval(self):
         url = self.guest.HOME + "/resit"
-        item = {"id": self.id, "status": "open"}
+        item = {"id": self.id, "revision": "e"*32, "issued_at": int(_fixture_time()), "status": "open"}
         with patch.object(self.guest, "require_existing"), \
                 patch.object(self.guest, "conf", return_value=self.config), \
                 patch.object(self.guest, "order_cookie", return_value=item), \
+                patch.object(self.guest, "signing_key", return_value=b"f"*32), \
                 patch.object(self.guest, "change") as change, \
                 patch.object(sale, "_rakan_receipt_exists", return_value=False), \
                 patch.object(sale, "_rest", return_value=[]), \
                 patch.object(sale, "_receipt") as storage:
             for extra in ({}, {"buyer_receipt_ref": "OLD-FORM-123"}):
                 res = self.client.post(url, headers=ORIGIN,
-                    data={"receipt": (io.BytesIO(PROOF), "fixture.pdf"), **extra})
+                    data={"receipt": (io.BytesIO(PROOF), "fixture.pdf"), "contact_email": "teacher@example.test", **extra})
                 self.assertEqual(res.status_code, 303)
                 config, record, expected_old, patch_data = change.call_args.args
                 self.assertEqual((config, record, expected_old), (self.config, item, "open"))
