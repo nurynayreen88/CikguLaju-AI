@@ -48,6 +48,52 @@ function brightDriveURL(url,data,identity){
  // The standalone catalogue reuses the same server-side partner gate and
  // file-id whitelist. These are archive preparation actions, not purchases.
 
+ // Expand within the current receipt card, with no navigation or download.
+ const receiptBasePattern=/^\/api\/web\/rph\/zip-sale\/admin\/[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}\/receipt$/;
+ function mountZipReceiptPreview(details){
+  const route=details.dataset.rphReceipt;
+  const body=details.querySelector("[data-rph-receipt-content]");
+  if(!body||!receiptBasePattern.test(route))return;
+  const make=(tag,txt)=>{const n=document.createElement(tag);if(txt)n.textContent=txt;return n;};
+  const status=make("p");status.setAttribute("role","status");
+  const nav=make("div"),prev=make("button","Halaman Sebelum"),next=make("button","Halaman Seterusnya"),pageLabel=make("span");
+  prev.type=next.type="button"; nav.className="profile-actions";
+  nav.append(prev,pageLabel,next);nav.hidden=true;
+  const img=make("img");img.hidden=true;img.style.maxWidth="100%";img.style.height="auto";
+  img.referrerPolicy="no-referrer";body.append(status,nav,img);
+  let revision=0,page=1,pages=0;
+  function display(){
+   status.textContent="Memuatkan resit…";
+   img.hidden=true;img.alt="Resit bayaran, halaman "+page;
+   nav.hidden=pages<2;prev.disabled=page===1;next.disabled=page===pages;
+   pageLabel.textContent="Halaman "+page+" / "+pages;
+   img.src=route+"/image?page="+page;
+  }
+  img.addEventListener("load",()=>{if(details.open){img.hidden=false;status.textContent="";}});
+  img.addEventListener("error",()=>{if(details.open){img.hidden=true;status.textContent="Resit belum dapat dipaparkan. Tutup dan buka semula resit."; }});
+  prev.addEventListener("click",()=>{if(page>1){page--;display();}});
+  next.addEventListener("click",()=>{if(page<pages){page++;display();}});
+  details.addEventListener("toggle",async()=>{
+   const current=++revision;
+   if(!details.open){
+    nav.hidden=img.hidden=true;img.removeAttribute("src");status.textContent="";
+    return;
+   }
+   status.textContent="Memuatkan resit…";
+   try{
+    const r=await fetch(route+"/preview",{...opts,headers:{Accept:"application/json"}});
+    if(!r.ok)throw Error("preview");
+    const meta=await r.json();
+    if(!details.open||current!==revision)return;
+    if(!Number.isInteger(meta.pages)||meta.pages<1||meta.pages>100)throw Error("pages");
+    pages=meta.pages;page=1;display();
+   }catch(_error){
+    if(details.open&&current===revision)status.textContent="Resit belum dapat dipaparkan. Tutup dan buka semula resit.";
+   }
+  });
+ }
+ document.querySelectorAll("details[data-rph-receipt]").forEach(mountZipReceiptPreview);
+
  const admin=document.getElementById("view-admin");
  const adminPayments=document.getElementById("admin-all-payments");
  const tabList=adminPayments?.querySelector('.admin-payment-tabs');
@@ -91,8 +137,12 @@ function brightDriveURL(url,data,identity){
     if(!uuid.test(row.id)||!/^RZ[0-9A-F]{12}$/.test(row.order_code)||!packs.has(row.set_key))return;
     const card=el("article");card.className="teacher-timetable-section";
     const code=el("h5",row.order_code),part=el("p",row.set_key.replaceAll("/"," · ").replaceAll("_"," "));
-    const proof=el("a","Buka Resit");proof.href=salePath+"/"+row.id+"/receipt/preview";
-    card.append(code,part,proof);
+    const details=el("details"),summary=el("summary","Buka Resit"),receipt=el("div");
+    details.dataset.rphReceipt=salePath+"/"+row.id+"/receipt";
+    receipt.setAttribute("data-rph-receipt-content","");
+    details.append(summary,receipt);
+    card.append(code,part,details);
+    mountZipReceiptPreview(details);
     if(filter.value==="pending"){
      const f=el("form"),actions=el("div");actions.className="profile-actions";
      const receiptProof=el("input");receiptProof.type="hidden";receiptProof.name="proof";receiptProof.value=row.receipt_sha||"";
@@ -115,7 +165,7 @@ function brightDriveURL(url,data,identity){
       }catch(_error){status.textContent="Semakan tidak berjaya. Muat semula bayaran sebelum cuba lagi.";}
       finally{reviewing=false;yes.disabled=no.disabled=false;}
      });
-     card.append(f);
+     details.append(f);
     }
     entries.append(card);
    }
@@ -249,15 +299,24 @@ function brightDriveURL(url,data,identity){
      qr.src=route+"/qr";panel.append(qr);
     }
     const form=document.createElement("form"),label=document.createElement("label"),f=document.createElement("input"),send=document.createElement("button");
-    label.textContent="Resit bayaran (PNG, JPG, WebP atau PDF, sehingga 4 MB) ";
+    label.textContent="Resit bayaran wajib (PNG, JPG, WebP atau PDF, sehingga 4 MB) ";
     f.type="file";f.name="receipt";f.accept="image/png,image/jpeg,image/webp,application/pdf";f.required=true;
     label.append(f);form.append(label);send.type="submit";send.textContent="Hantar Resit";form.append(send);panel.append(form);
+    let sendingReceipt=false;
+    const canSendReceipt=()=>f.files.length===1&&f.files[0].size>0&&f.files[0].size<=4*1024*1024;
+    const refreshReceiptButton=()=>{send.disabled=sendingReceipt||!canSendReceipt();};
+    refreshReceiptButton();
+    f.addEventListener("change",()=>{
+     refreshReceiptButton();
+     if(f.files.length&&!canSendReceipt())report(notice,"Pilih satu resit yang tidak kosong dan tidak melebihi 4 MB.");
+    });
     form.addEventListener("submit",async e=>{
-     e.preventDefault(); if(!f.files.length||f.files[0].size>4*1024*1024){report(notice,"Pilih satu resit sehingga 4 MB.");return;}
-     send.disabled=true;
+     e.preventDefault();if(sendingReceipt)return;
+     if(!canSendReceipt()){report(notice,"Pilih satu resit sehingga 4 MB.");return;}
+     sendingReceipt=true;refreshReceiptButton();
      try{show(await json(await fetch(route+"/receipt",{...opts,method:"POST",body:new FormData(form)})));}
      catch(error){if(card.isConnected)report(notice,error.message);}
-     finally{send.disabled=false;}
+     finally{sendingReceipt=false;refreshReceiptButton();}
     });
    }
    show(data);
