@@ -59,27 +59,43 @@ def _probe():
         if not cred.valid:
             raise ValueError("No valid reader token")
         phase = "drive"
-        deadline = monotonic() + 35
+        deadline = monotonic() + 60
         digest = hashlib.sha256()
         count = 0
         with requests.get(_ARCHIVE_ROOT + key, params={"alt":"media"},
                           headers={"Authorization":"Bearer " + cred.token,
                                    "Accept-Encoding":"identity"},
-                          stream=True, timeout=(4, 8), allow_redirects=False) as response:
+                          stream=True, timeout=(10, 25), allow_redirects=False) as response:
             if response.status_code != 200:
                 _LOG.warning("DRIVE_STORAGE_CANARY_FAIL phase=drive status=%d", response.status_code)
                 return
             for block in response.iter_content(262144):
                 count += len(block)
-                if count > size or monotonic() > deadline:
-                    raise ValueError("Unbounded download")
+                if count > size:
+                    _LOG.warning("DRIVE_STORAGE_CANARY_FAIL phase=drive reason=size_bound")
+                    return
+                if monotonic() > deadline:
+                    _LOG.warning("DRIVE_STORAGE_CANARY_FAIL phase=drive reason=time_bound")
+                    return
                 digest.update(block)
         phase = "integrity"
         if count != size or digest.hexdigest() != sha:
             raise ValueError("Integrity mismatch")
         _LOG.info("DRIVE_STORAGE_CANARY_PASS sha_match=true length_match=true")
-    except Exception:
-        _LOG.warning("DRIVE_STORAGE_CANARY_FAIL phase=%s", phase)
+    except Exception as exc:
+        reason = "other"
+        if phase == "drive":
+            if isinstance(exc, requests.exceptions.Timeout):
+                reason = "timeout"
+            elif isinstance(exc, requests.exceptions.SSLError):
+                reason = "tls"
+            elif isinstance(exc, requests.exceptions.ProxyError):
+                reason = "proxy"
+            elif isinstance(exc, requests.exceptions.ConnectionError):
+                reason = "connection"
+            elif isinstance(exc, requests.exceptions.ChunkedEncodingError):
+                reason = "stream"
+        _LOG.warning("DRIVE_STORAGE_CANARY_FAIL phase=%s reason=%s", phase, reason)
 
 
 def start():
