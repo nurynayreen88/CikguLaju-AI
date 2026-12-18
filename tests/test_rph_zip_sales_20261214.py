@@ -26,7 +26,7 @@ class State:
     def rest(self,c,table,method,where,body=None):
         if table!="rph_zip_orders":return []
         def filters(r):
-            return all(r.get(k)==(int(v[3:]) if k=="buyer_id" else v[3:])
+            return all(r.get(k)==(int(v[3:]) if k in {"buyer_id","amount_sen"} else v[3:])
                        for k,v in where.items() if v.startswith("eq."))
         if method=="POST":
             if any(r["set_key"]==body["set_key"] and r["buyer_id"]==body["buyer_id"] and
@@ -99,6 +99,36 @@ class SaleTest(unittest.TestCase):
             self.assertEqual(self.post(order+"/download",json={}).status_code,200)
         self.assertEqual(self.s.signed,["/signed/m","/signed/m"])
         self.assertEqual(self.post("/order",json={**MTH,"subject":"ARAB"}).status_code,404)
+    def test_admin_can_approve_without_typing_reference(self):
+        oid=self.post("/order",json=MTH).json["order_id"]
+        self.assertEqual(self.post("/"+oid+"/receipt",data={"receipt":(io.BytesIO(PDF),"resit.pdf")}).status_code,200)
+        route="/admin/"+oid+"/review"
+        proof=hashlib.sha256(PDF).hexdigest()
+        submit={"decision":"approve_by_order_reference","proof":proof}
+        self.assertEqual(self.post(route,data=submit).status_code,403)
+        self.s.uid=9
+        html=self.c.get(BASE+"/admin").get_data(as_text=True)
+        for name in ("copied_code","bank_ref","verified"):
+            self.assertNotIn('name="'+name+'"',html)
+        self.assertIn("approve_by_order_reference",html)
+        self.assertEqual(self.c.get(BASE+"/admin/queue").json["entries"][0]["receipt_sha"],proof)
+        self.assertEqual(self.post(route,data={"decision":"approve_by_order_reference"}).status_code,400)
+        self.assertEqual(self.post(route,data={**submit,"proof":"b"*64}).status_code,409)
+        for guard in ("_rakan_receipt_exists","_transisi_used"):
+            with patch.object(sale,guard,return_value=True):
+                self.assertEqual(self.post(route,data=submit).status_code,409)
+        self.assertEqual(self.post(route,data=submit).status_code,303)
+        row=self.s.rows[oid]
+        self.assertEqual(row["review_method"],"bank_order_reference")
+        self.assertEqual(row["reviewer_id"],9)
+        self.assertIsNone(row.get("bank_ref"))
+        self.assertEqual(self.post(route,data=submit).status_code,409)
+        self.assertNotIn("receipt_sha",self.c.get(BASE+"/admin/queue?status=approved").json["entries"][0])
+        self.s.uid=41
+        self.assertEqual(self.post("/"+oid+"/download",json={}).status_code,200)
+        self.s.uid=42
+        self.assertEqual(self.post("/"+oid+"/download",json={}).status_code,404)
+
     def test_receipt_notice_only_after_accepted_set_receipt(self):
         oid = self.post("/order", json=MTH).json["order_id"]
         notices = []
@@ -160,7 +190,7 @@ class SaleTest(unittest.TestCase):
         self.s.uid=9
         self.assertEqual(self.c.get(count).json,{"pending":1})
         result=self.c.get(queue,query_string={"status":"pending","page":"0"})
-        self.assertEqual(set(result.json["entries"][0]),{"id","set_key","order_code"})
+        self.assertEqual(set(result.json["entries"][0]),{"id","set_key","order_code","receipt_sha"})
         self.assertEqual(self.c.get(queue,query_string={"status":"approved"}).json["entries"],[])
         self.assertEqual(self.c.get(queue,query_string={"status":"invalid"}).status_code,400)
         self.assertEqual(self.c.get(queue,query_string={"page":"-1"}).status_code,400)

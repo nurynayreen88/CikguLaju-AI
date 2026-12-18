@@ -73,7 +73,7 @@ function brightDriveURL(url,data,identity){
    const section=el("section");section.className="teacher-timetable-section";
    const hdr=el("h4","Set ZIP RPH (RM5)"), status=el("p"), entries=el("div");
    status.setAttribute("role","status");status.setAttribute("aria-live","polite");
-   const description=el("p","Padankan amaun RM5 dan kod pesanan dalam Reference dengan transaksi bank.");
+   const description=el("p","Buka resit dan semak bayaran RM5 dengan rekod bank. Jika sepadan, tekan Sahkan Bayaran.");
    const preview=el("a","Pratonton Pembeli RM5");preview.href=salePath+"/preview";
    const label=el("label","Status bayaran Set ZIP RPH "), filter=el("select");
    filter.id="admin-rph-sale-filter";
@@ -87,9 +87,6 @@ function brightDriveURL(url,data,identity){
    section.append(hdr,description,preview,label,status,entries,paging);pane.append(section);
    adminPayments.append(pane);tabList.append(tab);
    let page=0,revision=0,reviewing=false,notice="";
-   function input(name,caption,max){
-    const label=el("label",caption+" "),n=el("input");n.name=name;n.maxLength=max;n.required=true;label.append(n);return label;
-   }
    function render(row){
     if(!uuid.test(row.id)||!/^RZ[0-9A-F]{12}$/.test(row.order_code)||!packs.has(row.set_key))return;
     const card=el("article");card.className="teacher-timetable-section";
@@ -98,22 +95,21 @@ function brightDriveURL(url,data,identity){
     card.append(code,part,proof);
     if(filter.value==="pending"){
      const f=el("form"),actions=el("div");actions.className="profile-actions";
-     const check=el("input"),checkLabel=el("label");check.type="checkbox";check.name="verified";check.value="1";check.required=true;
-     checkLabel.append(check,document.createTextNode(" Saya sahkan amaun dan kod dengan rekod bank."));
+     const receiptProof=el("input");receiptProof.type="hidden";receiptProof.name="proof";receiptProof.value=row.receipt_sha||"";
      const yes=el("button","Sahkan Bayaran"),no=el("button","Tolak Resit");
-     yes.name=no.name="decision";yes.value="approve";no.value="reject";no.formNoValidate=true;
+     yes.name=no.name="decision";yes.value="approve_by_order_reference";no.value="reject";no.formNoValidate=true;
      actions.append(yes,no);
-     f.append(input("copied_code","Kod Reference",14),input("bank_ref","Nombor rujukan transaksi bank",64),checkLabel,actions);
+     f.append(receiptProof,actions);
      f.addEventListener("submit",async event=>{
       event.preventDefault();if(reviewing)return;
-      const decision=event.submitter?.value;if(!["approve","reject"].includes(decision))return;
+      const decision=event.submitter?.value;if(!["approve_by_order_reference","reject"].includes(decision))return;
       if(decision==="reject"&&!window.confirm("Tolak resit ini? Pembeli perlu hantar resit baharu."))return;
       const body=new URLSearchParams(new FormData(f));body.set("decision",decision);
       reviewing=true;yes.disabled=no.disabled=true;
       try{
        const r=await fetch(salePath+"/"+row.id+"/review",{...opts,method:"POST",headers:{Accept:"application/json"},body});
-       if(!r.ok){status.textContent=r.status===400?"Semak kod Reference, nombor transaksi dan pengesahan bank.":"Semakan tidak berjaya. Muat semula bayaran sebelum cuba lagi.";return;}
-       notice=decision==="approve"?"Bayaran disahkan.":"Resit ditolak.";
+       if(!r.ok){status.textContent=r.status===400?"Muat semula senarai bayaran dan semak resit sekali lagi.":"Semakan tidak berjaya. Muat semula bayaran sebelum cuba lagi.";return;}
+       notice=decision==="approve_by_order_reference"?"Bayaran disahkan.":"Resit ditolak.";
        await load();
        window.cikgulajuAdminNotificationsRefresh?.();
       }catch(_error){status.textContent="Semakan tidak berjaya. Muat semula bayaran sebelum cuba lagi.";}
