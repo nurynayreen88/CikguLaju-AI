@@ -246,6 +246,9 @@ class GuestPendingCount(unittest.TestCase):
 
 
 
+NOW_FIXTURE = 1797523200
+
+
 class GuestReceiptPreview(unittest.TestCase):
     def setUp(self):
         from web import transisi_guest_checkout as guest
@@ -259,7 +262,7 @@ class GuestReceiptPreview(unittest.TestCase):
 
     def item(self, mime, raw, suffix):
         sha = hashlib.sha256(raw).hexdigest()
-        return {"id": self.id, "receipt_mime": mime, "receipt_sha": sha,
+        return {"id": self.id, "revision": 1, "issued_at": NOW_FIXTURE, "receipt_mime": mime, "receipt_sha": sha,
                 "receipt_path": "transisi-guest/" + self.id + "/" + sha + suffix,
                 "reference": "TR-FIXTURE", "amount_sen": 500, "status": "review_pending"}
 
@@ -326,7 +329,7 @@ class GuestReceiptPreview(unittest.TestCase):
 
     def test_upload_needs_only_receipt_without_bank_approval(self):
         url = self.guest.HOME + "/resit"
-        item = {"id": self.id, "status": "open"}
+        item = {"id": self.id, "revision": 1, "issued_at": NOW_FIXTURE, "status": "open"}
         with patch.object(self.guest, "require_existing"), \
                 patch.object(self.guest, "conf", return_value=self.config), \
                 patch.object(self.guest, "order_cookie", return_value=item), \
