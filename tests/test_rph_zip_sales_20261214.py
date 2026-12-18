@@ -26,7 +26,7 @@ class State:
     def rest(self,c,table,method,where,body=None):
         if table!="rph_zip_orders":return []
         def filters(r):
-            return all(r.get(k)==(int(v[3:]) if k=="buyer_id" else v[3:])
+            return all(r.get(k)==(int(v[3:]) if k in {"buyer_id","amount_sen"} else v[3:])
                        for k,v in where.items() if v.startswith("eq."))
         if method=="POST":
             if any(r["set_key"]==body["set_key"] and r["buyer_id"]==body["buyer_id"] and
