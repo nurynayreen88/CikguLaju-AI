@@ -1,3 +1,10 @@
+function brightDriveURL(url,data,identity){
+ return identity==="kp2027/1/ENGLISH_SK_KP2027_V2" && data.layout==="drive-v4" && data.word_count===150
+  && data.sha256==="40c9dfc981b93ef603355a9c1db33b03af38ae6081e4172baf7a68c4eb7379b6"
+  && url.origin===location.origin && url.pathname==="/api/web/rph/bright-minds-drive.zip"
+  && !url.hash && !url.username && !url.password && Array.from(url.searchParams.keys()).join(",")==="token"
+  && /^\d{10}\.[a-f0-9]{64}$/.test(url.searchParams.get("token")||"");
+}
 (() => {
  "use strict";
  const key=s=>[s.curriculum,s.year,s.subject].join("/");
@@ -225,9 +232,9 @@
      mk("Muat Turun",async()=>{
       const d=await json(await post(route+"/download",{layout:"tahun-unit"}));
       const url=new URL(d.url);
-      if(url.origin!=="https://soxakntcanbycjoygrcx.supabase.co"||
+      if(!brightDriveURL(url,d,key(selection)) && (url.origin!=="https://soxakntcanbycjoygrcx.supabase.co"||
          url.pathname!=="/storage/v1/object/sign/cikgulaju-materials/rph-partner-word/"+zipObject(pack,d)||
-         d.word_count!==pack[0]||!url.searchParams.get("token")||!url.searchParams.get("download"))
+         d.word_count!==pack[0]||!url.searchParams.get("token")||!url.searchParams.get("download")))
         throw Error("Pautan muat turun tidak sah.");
       const a=document.createElement("a");a.href=url.href;a.rel="noreferrer";a.referrerPolicy="no-referrer";
       document.body.appendChild(a);a.click();a.remove();
@@ -289,9 +296,9 @@
       if(!card.isConnected)return;
       if(!response.ok)throw Error(received.error||"ZIP belum tersedia.");
       const url=new URL(received.url);
-      if(url.origin!=="https://soxakntcanbycjoygrcx.supabase.co"||
+      if(!brightDriveURL(url,received,identity) && (url.origin!=="https://soxakntcanbycjoygrcx.supabase.co"||
           url.pathname!=="/storage/v1/object/sign/cikgulaju-materials/rph-partner-word/"+zipObject(pack,received)||
-          received.word_count!==pack[0]||!url.searchParams.get("token")||!url.searchParams.get("download"))
+          received.word_count!==pack[0]||!url.searchParams.get("token")||!url.searchParams.get("download")))
        throw Error("Pautan muat turun tidak sah.");
       const a=document.createElement("a");a.href=url.href;a.rel="noreferrer";a.referrerPolicy="no-referrer";
       document.body.appendChild(a);a.click();a.remove();info.textContent="Muat turun disediakan.";
@@ -299,7 +306,7 @@
      finally{catalogueBusy=false;btn.disabled=false;}
     });
     const summary=card.querySelector("[data-pack-summary]");
-    if(summary)summary.textContent=packContents(selection,d.word_count);
+    if(summary)summary.textContent=packContents(selection,d.word_count)+(d.teacher_guide===true?" Termasuk Teacher’s Guide.":"");
     card.append(btn,info);
    }catch(_error){/* The catalogue remains a preview if entitlement cannot be verified. */}
   }
@@ -310,3 +317,4 @@
   enableCatalogue();
  }
 })();
+
