@@ -120,15 +120,18 @@ ADMIN_PAGE="""<!doctype html><html lang="ms"><meta charset="utf-8">
 <p><a href="{{base}}/admin/preview">Pratonton Pembeli RM5</a> · Semak QR tanpa pesanan atau transaksi sebenar.</p>
 {% for row in rows %}
 <article><h2>{{row.order_code}} / {{row.set_key}}</h2>
-<a href="{{base}}/admin/{{row.id}}/receipt/preview">Buka Resit</a>
+<details data-rph-receipt="{{base}}/admin/{{row.id}}/receipt">
+<summary>Buka Resit</summary>
+<div data-rph-receipt-content></div>
 <form method="post" action="{{base}}/admin/{{row.id}}/review">
 <input type="hidden" name="proof" value="{{row.receipt_sha}}">
 <button name="decision" value="approve_by_order_reference">Sahkan Bayaran</button>
 </form>
 <form method="post" action="{{base}}/admin/{{row.id}}/review">
-<button name="decision" value="reject">Tolak resit</button>
-</form></article>
+<button name="decision" value="reject">Tolak Resit</button>
+</form></details></article>
 {% else %}<p>Tiada resit menunggu semakan.</p>{% endfor %}
+<script src="/assets/partner-word-zip.js" defer></script>
 </html>"""
 
 RECEIPT_PAGE = """<!doctype html><html lang="ms">
@@ -461,6 +464,8 @@ def make_sales_blueprint(packs, pack_ready, sign, retired=frozenset(), layout_pa
         pages=_receipt_pdf_preview(raw) if mime=="application/pdf" else 1
         if page_no>pages:
             abort(404)
+        if request.headers.get("Accept")=="application/json":
+            return jsonify(pages=pages)
         return render_template_string(RECEIPT_PAGE,base=PREFIX,order_id=oid,
             pages=pages,page_no=page_no,digest=row["receipt_sha"],pending=row["status"]=="pending",
             status_label={"approved":"Bayaran telah disahkan.","rejected":"Resit telah ditolak."}.get(row["status"],""))

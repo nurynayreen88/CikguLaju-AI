@@ -129,6 +129,16 @@ class SaleTest(unittest.TestCase):
         self.s.uid=42
         self.assertEqual(self.post("/"+oid+"/download",json={}).status_code,404)
 
+    def test_receipt_is_required_before_review(self):
+        oid=self.post("/order",json=MTH).json["order_id"]
+        self.assertEqual(self.post("/"+oid+"/receipt",data={"unrelated":"no file"},
+            content_type="multipart/form-data").status_code,400)
+        self.assertEqual(self.s.rows[oid]["status"],"awaiting_receipt")
+        self.assertEqual(self.post("/"+oid+"/download",json={}).status_code,403)
+        self.s.uid=9
+        self.assertEqual(self.post("/admin/"+oid+"/review",
+            data={"decision":"approve_by_order_reference","proof":"a"*64}).status_code,409)
+
     def test_receipt_preview_opens_inline_and_exposes_only_manual_approval(self):
         oid=self.post("/order",json=MTH).json["order_id"]
         self.assertEqual(self.post("/"+oid+"/receipt",data={"receipt":(io.BytesIO(PDF),"resit.pdf")}).status_code,200)
@@ -138,7 +148,14 @@ class SaleTest(unittest.TestCase):
         self.s.uid=9
         with patch.object(sale,"_receipt_pdf_preview",side_effect=lambda data,page_no=None: 2 if page_no is None else b"valid-png"):
             listing=self.c.get(BASE+"/admin").get_data(as_text=True)
-            self.assertIn(base+"/preview",listing)
+            self.assertIn('<details data-rph-receipt="'+base+'">',listing)
+            self.assertNotIn('href="'+base+'/preview"',listing)
+            card=listing.split("<details",1)[1].split("</details>",1)[0]
+            self.assertIn("Sahkan Bayaran",card)
+            self.assertIn("Tolak Resit",card)
+            metadata=self.c.get(base+"/preview",headers={"Accept":"application/json"})
+            self.assertEqual(metadata.json,{"pages":2})
+            self.assertIn("no-store",metadata.headers.get("Cache-Control"))
             page=self.c.get(base+"/preview")
             self.assertEqual(page.status_code,200)
             html=page.get_data(as_text=True)
