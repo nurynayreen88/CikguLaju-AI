@@ -120,7 +120,7 @@ ADMIN_PAGE="""<!doctype html><html lang="ms"><meta charset="utf-8">
 <p><a href="{{base}}/admin/preview">Pratonton Pembeli RM5</a> · Semak QR tanpa pesanan atau transaksi sebenar.</p>
 {% for row in rows %}
 <article><h2>{{row.order_code}} / {{row.set_key}}</h2>
-<a href="{{base}}/admin/{{row.id}}/receipt">Buka resit</a>
+<a href="{{base}}/admin/{{row.id}}/receipt/preview">Buka Resit</a>
 <form method="post" action="{{base}}/admin/{{row.id}}/review">
 <input type="hidden" name="proof" value="{{row.receipt_sha}}">
 <button name="decision" value="approve_by_order_reference">Sahkan Bayaran</button>
@@ -130,6 +130,62 @@ ADMIN_PAGE="""<!doctype html><html lang="ms"><meta charset="utf-8">
 </form></article>
 {% else %}<p>Tiada resit menunggu semakan.</p>{% endfor %}
 </html>"""
+
+RECEIPT_PAGE = """<!doctype html><html lang="ms">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Semak Resit Set ZIP RPH</title>
+<style>
+body{margin:0;background:#f4f8f5;color:#183831;font:1rem system-ui,sans-serif}
+main{max-width:42rem;margin:auto;padding:16px} h1{font-size:1.5rem}
+a{color:#126457} nav{margin:16px 0;display:flex;gap:14px;flex-wrap:wrap}
+img{width:100%;height:auto;display:block;background:#fff;border-radius:10px}
+form{margin:16px 0} button{border:0;border-radius:10px;padding:14px 18px;
+background:#0d6d5d;color:#fff;font:700 1rem system-ui,sans-serif;cursor:pointer}
+</style>
+<main>
+<a href="{{base}}/admin">Kembali ke senarai bayaran</a>
+<h1>Semak Resit Set ZIP RPH</h1>
+<p>Amaun pesanan: <strong>RM5</strong></p>
+{% if pages > 1 %}
+<nav aria-label="Halaman resit">
+{% if page_no > 1 %}<a href="?page={{page_no-1}}">Sebelum</a>{% endif %}
+<span>Halaman {{page_no}} daripada {{pages}}</span>
+{% if page_no < pages %}<a href="?page={{page_no+1}}">Seterusnya</a>{% endif %}
+</nav>
+{% endif %}
+<img src="{{base}}/admin/{{order_id}}/receipt/image?page={{page_no}}" width="100%" alt="Resit bayaran, halaman {{page_no}}">
+{% if pending %}
+<p>Semak resit dengan rekod bank. Jika sepadan, tekan butang di bawah.</p>
+<form method="post" action="{{base}}/admin/{{order_id}}/review">
+<input type="hidden" name="proof" value="{{digest}}">
+<button name="decision" value="approve_by_order_reference">Sahkan Bayaran</button>
+</form>
+{% else %}<p>{{status_label}}</p>{% endif %}
+</main></html>"""
+
+
+def _receipt_pdf_preview(raw, page_no=None):
+    import fitz
+    from math import isfinite
+    try:
+        with fitz.open(stream=raw,filetype="pdf") as doc:
+            count=doc.page_count
+            if doc.needs_pass or not 1<=count<=100:
+                raise ValueError("PDF tidak dapat dipratonton")
+            if page_no is None:
+                return count
+            if not 1<=page_no<=count:
+                abort(404)
+            page=doc.load_page(page_no-1)
+            dimension=max(page.rect.width,page.rect.height)
+            if not isfinite(dimension) or dimension<1:
+                raise ValueError("Saiz halaman tidak sah")
+            scale=min(3.0,1500.0/dimension)
+            return page.get_pixmap(matrix=fitz.Matrix(scale,scale),colorspace=fitz.csRGB,
+                                   alpha=False).tobytes("png")
+    except (ValueError,RuntimeError):
+        abort(422,description="PDF resit tidak dapat dipaparkan.")
+
 
 PREVIEW_PAGE = """<!doctype html><html lang="ms"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Pratonton Pembeli Set ZIP RPH</title>
@@ -371,9 +427,7 @@ def make_sales_blueprint(packs, pack_ready, sign, retired=frozenset(), layout_pa
         raw,mime=_verified_qr(conf)
         return Response(raw,mimetype=mime)
 
-    @bp.get(PREFIX+"/admin/<uuid:oid>/receipt")
-    def proof(oid):
-        conf,_=gate(admin=True)
+    def read_review_receipt(conf,oid):
         row=_one(conf,oid)
         if row["status"] not in ("pending","approved","rejected"):
             abort(404)
@@ -385,7 +439,42 @@ def make_sales_blueprint(packs, pack_ready, sign, retired=frozenset(), layout_pa
         raw=_receipt(conf,"GET",row["receipt_path"],mime=mime)
         if sha256(raw).hexdigest()!=digest or _validate_receipt(raw,mime)!=extension:
             abort(409)
+        return row,raw,mime,extension
+
+    def receipt_page_number():
+        page_number=request.args.get("page","1")
+        if not re.fullmatch(r"[1-9][0-9]{0,2}",page_number):
+            abort(404)
+        return int(page_number)
+
+    @bp.get(PREFIX+"/admin/<uuid:oid>/receipt")
+    def proof(oid):
+        conf,_=gate(admin=True)
+        _,raw,mime,extension=read_review_receipt(conf,oid)
         return Response(raw,mimetype=mime,headers={"Content-Disposition":"attachment; filename=resit"+extension})
+
+    @bp.get(PREFIX+"/admin/<uuid:oid>/receipt/preview")
+    def preview_receipt(oid):
+        conf,_=gate(admin=True)
+        page_no=receipt_page_number()
+        row,raw,mime,_=read_review_receipt(conf,oid)
+        pages=_receipt_pdf_preview(raw) if mime=="application/pdf" else 1
+        if page_no>pages:
+            abort(404)
+        return render_template_string(RECEIPT_PAGE,base=PREFIX,order_id=oid,
+            pages=pages,page_no=page_no,digest=row["receipt_sha"],pending=row["status"]=="pending",
+            status_label={"approved":"Bayaran telah disahkan.","rejected":"Resit telah ditolak."}.get(row["status"],""))
+
+    @bp.get(PREFIX+"/admin/<uuid:oid>/receipt/image")
+    def receipt_image(oid):
+        conf,_=gate(admin=True)
+        page_no=receipt_page_number()
+        _,raw,mime,_=read_review_receipt(conf,oid)
+        if mime=="application/pdf":
+            raw,mime=_receipt_pdf_preview(raw,page_no),"image/png"
+        elif page_no!=1:
+            abort(404)
+        return Response(raw,mimetype=mime,headers={"Content-Disposition":"inline"})
 
     @bp.post(PREFIX+"/admin/<uuid:oid>/review")
     def review(oid):

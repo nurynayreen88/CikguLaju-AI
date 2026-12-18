@@ -129,6 +129,38 @@ class SaleTest(unittest.TestCase):
         self.s.uid=42
         self.assertEqual(self.post("/"+oid+"/download",json={}).status_code,404)
 
+    def test_receipt_preview_opens_inline_and_exposes_only_manual_approval(self):
+        oid=self.post("/order",json=MTH).json["order_id"]
+        self.assertEqual(self.post("/"+oid+"/receipt",data={"receipt":(io.BytesIO(PDF),"resit.pdf")}).status_code,200)
+        base=BASE+"/admin/"+oid+"/receipt"
+        self.assertEqual(self.c.get(base+"/preview").status_code,403)
+        self.assertEqual(self.c.get(base+"/image").status_code,403)
+        self.s.uid=9
+        with patch.object(sale,"_receipt_pdf_preview",side_effect=lambda data,page_no=None: 2 if page_no is None else b"valid-png"):
+            listing=self.c.get(BASE+"/admin").get_data(as_text=True)
+            self.assertIn(base+"/preview",listing)
+            page=self.c.get(base+"/preview")
+            self.assertEqual(page.status_code,200)
+            html=page.get_data(as_text=True)
+            self.assertIn(base+"/image?page=1",html)
+            self.assertIn("Halaman 1 daripada 2",html)
+            self.assertNotIn("Content-Disposition",page.headers)
+            self.assertIn("Sahkan Bayaran",html)
+            for field in ("order_code","copied_code","bank_ref","verified","Kod Reference"):
+                self.assertNotIn(field,html)
+            img=self.c.get(base+"/image?page=2")
+            self.assertEqual(img.data,b"valid-png")
+            self.assertEqual(img.mimetype,"image/png")
+            self.assertEqual(img.headers.get("Content-Disposition"),"inline")
+            self.assertIn("no-store",img.headers.get("Cache-Control"))
+            self.assertEqual(self.c.get(base+"/preview?page=3").status_code,404)
+            self.assertEqual(self.s.rows[oid]["status"],"pending")
+            proof=hashlib.sha256(PDF).hexdigest()
+            self.assertEqual(self.post("/admin/"+oid+"/review",data={"decision":"approve_by_order_reference","proof":proof}).status_code,303)
+            page=self.c.get(base+"/preview")
+            self.assertNotIn(b'name="proof"',page.data)
+            self.assertIn(b'Bayaran telah disahkan.',page.data)
+
     def test_receipt_notice_only_after_accepted_set_receipt(self):
         oid = self.post("/order", json=MTH).json["order_id"]
         notices = []
