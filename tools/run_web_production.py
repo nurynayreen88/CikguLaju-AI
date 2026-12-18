@@ -90,6 +90,8 @@ from web.matematik_sjkt_t2_review_web import bp as matematik_sjkt_t2_review_bp
 app.register_blueprint(matematik_sjkt_t2_review_bp)
 from web.web_feedback_routes import bp as web_feedback_bp
 app.register_blueprint(web_feedback_bp)
+from web.history_suggestions_relay import bp as history_suggestions_relay_bp
+app.register_blueprint(history_suggestions_relay_bp)
 from web.web_admin_chat_routes import bp as web_admin_chat_bp
 app.register_blueprint(web_admin_chat_bp)
 from web_v1_email_auth_routes import bp as web_email_auth_bp
