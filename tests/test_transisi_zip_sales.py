@@ -340,7 +340,7 @@ class GuestReceiptPreview(unittest.TestCase):
                 patch.object(sale, "_receipt") as storage:
             for extra in ({}, {"buyer_receipt_ref": "OLD-FORM-123"}):
                 res = self.client.post(url, headers=ORIGIN,
-                    data={"receipt": (io.BytesIO(PROOF), "fixture.pdf"), **extra})
+                    data={"receipt": (io.BytesIO(PROOF), "fixture.pdf"), "contact_email": "teacher@example.test", **extra})
                 self.assertEqual(res.status_code, 303)
                 config, record, expected_old, patch_data = change.call_args.args
                 self.assertEqual((config, record, expected_old), (self.config, item, "open"))
