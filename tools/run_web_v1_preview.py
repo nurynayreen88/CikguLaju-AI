@@ -563,6 +563,43 @@ def english_approved_rph():
     return response
 
 
+
+# Server-to-server read path for the isolated Cloudflare backup pilot only.
+# No customer accounts or order identifiers are accepted by this service.
+@app.post("/internal/backup-pilot/math2-unit-v3")
+def drive_pilot_attachment():
+    from hmac import compare_digest
+    import re
+    from flask import Response
+    if (os.environ.get("RENDER_SERVICE_NAME") != "cikgulaju-web-v1-api-test"
+            or os.environ.get("CIKGULAJU_BACKUP_BRIDGE_ENABLED") != "1"):
+        return Response(status=404)
+    secret = os.environ.get("CIKGULAJU_BACKUP_BRIDGE_SECRET", "")
+    auth = request.headers.get("Authorization", "")
+    if (not re.fullmatch(r"[0-9a-f]{64}", secret)
+            or not re.fullmatch(r"Bearer [0-9a-f]{64}", auth)
+            or not compare_digest(auth[7:], secret)
+            or request.query_string or request.content_length not in (None, 0)):
+        return Response(status=404)
+    if not _backup_bridge_lock.acquire(blocking=False):
+        return Response(status=503, headers={"Retry-After": "10"})
+    try:
+        from tools.drive_storage_canary import _fetch_archive
+        payload = _fetch_archive()
+    finally:
+        _backup_bridge_lock.release()
+    if payload is None:
+        return Response(status=503)
+    return Response(payload, mimetype="application/zip", headers={
+        "Content-Disposition": 'attachment; filename="CikguLaju-Matematik-Tahun-2.zip"',
+        "X-Robots-Tag": "noindex, nofollow",
+    })
+
+
+from threading import Lock as _BridgeLock
+_backup_bridge_lock = _BridgeLock()
+
+
 @app.after_request
 def preview_security_headers(response):
     response.headers["X-Content-Type-Options"] = "nosniff"
