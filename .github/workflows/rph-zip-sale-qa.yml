@@ -6,6 +6,7 @@ on:
       - 'web/rph_partner_zip.py'
       - 'web_v1_static_preview/partner-word-zip.js'
       - 'migrations/20261214_rph_zip_orders.sql'
+      - 'migrations/20261218_rph_zip_order_reference_review.sql'
       - 'tests/test_rph_zip_sales_20261214.py'
       - 'tests/rph_zip_sale_schema_20261214.sql'
       - '.github/workflows/rph-zip-sale-qa.yml'
