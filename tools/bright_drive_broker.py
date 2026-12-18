@@ -6,7 +6,8 @@ import hmac
 import json
 import logging
 from pathlib import Path
-from threading import Lock
+from threading import Lock, Thread
+from time import monotonic
 
 from flask import Blueprint, Response, request
 
@@ -46,25 +47,33 @@ def _archive():
         transport=Request()
         def auth(url,method="GET",body=None,headers=None,**kwargs):
             if url!=_TOKEN or method!="POST":raise ValueError("token_endpoint")
-            kwargs.update(timeout=6,allow_redirects=False)
+            kwargs.update(timeout=15,allow_redirects=False)
             return transport(url,method=method,body=body,headers=headers,**kwargs)
-        cred.refresh(auth)
+        try:
+            cred.refresh(auth)
+        except Exception as exc:
+            _log.warning("BRIGHT_DRIVE_AUTH_FAIL reason=%s", type(exc).__name__)
+            raise
         if not cred.valid:raise ValueError("no_reader_token")
+        deadline=monotonic()+95
         file=bytearray()
         sha=hashlib.sha256()
         with requests.get(_DRIVE+name,params={"alt":"media"},headers={
                "Authorization":"Bearer "+cred.token,"Accept-Encoding":"identity"},
-               stream=True,timeout=(6,14),allow_redirects=False) as r:
+               stream=True,timeout=(12,35),allow_redirects=False) as r:
             if r.status_code!=200:
                 _log.warning("BRIGHT_DRIVE_REJECTED upstream_status=%d", r.status_code)
                 raise ValueError("upstream_status")
             for block in r.iter_content(262144):
+                if monotonic()>deadline:
+                    raise ValueError('time_bound')
                 if len(block)+len(file)>_SIZE:raise ValueError("size_bound")
                 file.extend(block)
                 sha.update(block)
         if len(file)!=_SIZE or not hmac.compare_digest(sha.hexdigest(),_SHA):
             raise ValueError("digest_or_size")
         _zip=bytes(file)
+        _log.info('BRIGHT_DRIVE_READY bytes=%d sha256_ok=1',len(_zip))
         return _zip
 
 
@@ -79,7 +88,9 @@ def payload():
             or request.query_string or request.content_length not in (None,0)):
         return Response(status=404)
     try:
-        body=_archive()
+        body=_zip
+        if body is None:
+            return Response(status=503,headers={"Retry-After":"15"})
     except Exception as exc:
         known={"invalid_file_pin","credential_length","credential_identity","token_endpoint","no_reader_token","upstream_status","size_bound","digest_or_size"}
         reason=exc.args[0] if type(exc) is ValueError and len(exc.args)==1 and isinstance(exc.args[0],str) and exc.args[0] in known else type(exc).__name__
@@ -90,3 +101,21 @@ def payload():
         "X-Content-Type-Options":"nosniff",
         "X-Robots-Tag":"noindex, nofollow",
     })
+
+
+def _preload():
+    for _attempt in range(2):
+        try:
+            if _archive() is not None:
+                return
+        except Exception as exc:
+            safe={"invalid_file_pin","credential_length","credential_identity","token_endpoint","no_reader_token","upstream_status","size_bound","digest_or_size","time_bound"}
+            reason=exc.args[0] if type(exc) is ValueError and len(exc.args)==1 and isinstance(exc.args[0],str) and exc.args[0] in safe else type(exc).__name__
+            _log.warning("BRIGHT_DRIVE_PRELOAD_FAIL reason=%s", reason)
+            from time import sleep
+            sleep(4)
+
+
+if (os.environ.get("RENDER_SERVICE_NAME") == "cikgulaju-web-v1-api-test"
+        and re.fullmatch(r"[a-f0-9]{64}",os.environ.get("CIKGULAJU_BRIGHT_DRIVE_RELAY_KEY",""))):
+    Thread(target=_preload,name="bright-minds-drive-preload",daemon=True).start()
