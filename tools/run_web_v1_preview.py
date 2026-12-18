@@ -616,3 +616,8 @@ if __name__ == "__main__":
 if os.environ.get("RENDER_SERVICE_NAME") == "cikgulaju-web-v1-api-test" and os.environ.get("CIKGULAJU_DRIVE_CANARY") == "1":
     from tools.drive_storage_canary import start as _start_drive_storage_canary
     _start_drive_storage_canary()
+
+# Isolated private Drive bridge for the pinned Bright Minds sale archive.
+if os.environ.get("RENDER_SERVICE_NAME") == "cikgulaju-web-v1-api-test":
+    from tools.bright_drive_broker import bp as _bright_drive_broker_bp
+    app.register_blueprint(_bright_drive_broker_bp)
