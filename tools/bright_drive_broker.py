@@ -7,6 +7,7 @@ import json
 import logging
 from pathlib import Path
 from threading import Lock, Thread
+from tempfile import NamedTemporaryFile
 from time import monotonic
 
 from flask import Blueprint, Response, request
@@ -18,6 +19,7 @@ _DRIVE="https://www.googleapis.com/drive/v3/files/"
 _SIZE=25488299
 _SHA="40c9dfc981b93ef603355a9c1db33b03af38ae6081e4172baf7a68c4eb7379b6"
 _MAX=_SIZE+1
+_CACHE=Path('/tmp/cikgulaju-bright-minds-'+_SHA+'.zip')
 _lock=Lock()
 _zip=None
 _log = logging.getLogger("gunicorn.error")
@@ -73,6 +75,17 @@ def _archive():
         if len(file)!=_SIZE or not hmac.compare_digest(sha.hexdigest(),_SHA):
             raise ValueError("digest_or_size")
         _zip=bytes(file)
+        # The preload may run in the master while new workers are forked.
+        # A private atomic cache makes the already-verified bytes available to them.
+        part=None
+        try:
+            with NamedTemporaryFile(dir=_CACHE.parent,prefix="bright-drive-v4-",delete=False) as handle:
+                part=Path(handle.name)
+                handle.write(_zip)
+            os.replace(part,_CACHE)
+        finally:
+            if part is not None:
+                part.unlink(missing_ok=True)
         _log.info('BRIGHT_DRIVE_READY bytes=%d sha256_ok=1',len(_zip))
         return _zip
 
@@ -90,7 +103,12 @@ def payload():
     try:
         body=_zip
         if body is None:
-            return Response(status=503,headers={"Retry-After":"15"})
+            if not _CACHE.is_file() or _CACHE.stat().st_size != _SIZE:
+                return Response(status=503,headers={"Retry-After":"15"})
+            with _CACHE.open("rb") as handle:
+                body=handle.read(_MAX)
+            if len(body)!=_SIZE or not hmac.compare_digest(hashlib.sha256(body).hexdigest(),_SHA):
+                return Response(status=503)
     except Exception as exc:
         known={"invalid_file_pin","credential_length","credential_identity","token_endpoint","no_reader_token","upstream_status","size_bound","digest_or_size"}
         reason=exc.args[0] if type(exc) is ValueError and len(exc.args)==1 and isinstance(exc.args[0],str) and exc.args[0] in known else type(exc).__name__
