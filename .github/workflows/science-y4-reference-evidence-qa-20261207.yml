@@ -1,0 +1,17 @@
+name: Sains Tahun 4 textbook reference evidence QA
+on:
+  push:
+    branches: [qa/science-y4-existing-catalogue-20261207]
+permissions:
+  contents: read
+jobs:
+  reference-only:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: PYTHONPATH=. python -m unittest discover -s tests -p 'test_science_y4_textbook_refs.py' -v

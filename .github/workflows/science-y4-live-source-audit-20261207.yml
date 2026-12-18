@@ -1,0 +1,23 @@
+name: Current ordinary Science Year 4 curriculum source audit
+on:
+  push:
+    branches: [qa/science-y4-existing-catalogue-20261207]
+    paths:
+      - '.github/workflows/science-y4-live-source-audit-20261207.yml'
+      - 'tools/audit_science_y4_live_catalogue_20261207.py'
+permissions:
+  contents: read
+jobs:
+  curriculum-only:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 67f1423ed5dcefa53aeb1ec7c607d708671c3265
+          path: native-source
+          persist-credentials: false
+      - run: python3 tools/audit_science_y4_live_catalogue_20261207.py native-source 67f1423ed5dcefa53aeb1ec7c607d708671c3265
