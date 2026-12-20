@@ -15,6 +15,7 @@ from uuid import uuid4
 from flask import Blueprint, Response, abort, jsonify, redirect, render_template_string, request, send_file, url_for
 
 from web import transisi_zip_sales as legacy
+from web import transisi_paid_link as paid
 from web.teacher_profile_routes import _config
 from web.transisi_guest_protocol import SECONDS, rate_key, read_token, signed_token
 
@@ -125,23 +126,30 @@ def change(config, item, expected, payload):
 
 def use_token(config, entry):
     try:
-        order_id, revision = read_token(signing_key() or b"", entry)
+        paid_link = entry.startswith(paid.PREFIX)
+        order_id, revision = (paid.decode(signing_key(), entry) if paid_link
+                              else read_token(signing_key() or b"", entry))
     except ValueError:
         abort(403)
     item = row(config, order_id)
-    if not hmac.compare_digest(item["revision"], revision):
+    if (paid_link and item.get("status") != "approved") or not hmac.compare_digest(item["revision"], revision):
         abort(403)
     return item
 
 
 def order_link(item):
-    cap = signed_token(signing_key(), item["id"], item["revision"], item["issued_at"])
+    cap = (paid.encode(signing_key(), item) if item.get("status") == "approved"
+           else signed_token(signing_key(), item["id"], item["revision"], item["issued_at"]))
     return ORIGIN + url_for("transisi_guest.resume") + "#" + cap
 
 
 def set_order_cookie(item, response):
-    cap = signed_token(signing_key(), item["id"], item["revision"], item["issued_at"])
-    remaining = min(SECONDS, item["issued_at"] + SECONDS - int(time()))
+    if item.get("status") == "approved":
+        cap = paid.encode(signing_key(), item)
+        remaining = 7 * 86400
+    else:
+        cap = signed_token(signing_key(), item["id"], item["revision"], item["issued_at"])
+        remaining = min(SECONDS, item["issued_at"] + SECONDS - int(time()))
     if remaining < 1:
         abort(403)
     response.set_cookie(COOKIE, cap, max_age=remaining, secure=True, httponly=True,
@@ -175,7 +183,7 @@ article{border-top:1px solid #cdede0;margin:12px 0;padding:12px 0}big{font-size:
 <p><b>RM{{ price // 100 }} sekali bayar</b> · 133 RPH Word + 133 lembaran aktiviti murid untuk 4 minggu. Tak perlu daftar akaun. Sediakan alamat e-mel apabila menghantar resit.</p>
 <p><a href="/contoh/transisi-tahun-1#contoh-rph">Lihat contoh RPH dan lembaran murid</a></p>
 <form method=post><input type=hidden name=action value=start><button>Buat Pesanan</button></form>
-<p>Selepas hantar resit, simpan pautan pesanan peribadi. Buka semula pautan itu untuk semak bayaran dan muat turun selepas admin luluskan. Pautan sah selama 30 hari.</p>
+<p>Selepas hantar resit, simpan pautan pesanan peribadi. Buka semula pautan itu untuk semak bayaran dan muat turun selepas admin luluskan. Pautan semakan awal sah 30 hari. Selepas bayaran disahkan, simpan pautan muat turun peribadi yang tidak luput.</p>
 <p><a class="action" href="{{url_for('transisi_guest.resume')}}">Dah bayar? Sambung Pesanan</a></p>
 {% elif mode=='resume' %}
 <form method=post id=cap><input name=token type=hidden id=token>
@@ -184,7 +192,7 @@ article{border-top:1px solid #cdede0;margin:12px 0;padding:12px 0}big{font-size:
 {% if has_saved_order %}<p id="same-device"><a class="action" href="{{url_for('transisi_guest.order')}}">Sambung di Peranti Ini</a></p>{% endif %}
 <script nonce="{{nonce}}">
 const token=location.hash.slice(1);
-if (/^[a-f0-9]{32}\.[a-f0-9]{32}\.[0-9]{1,11}\.[A-Za-z0-9_-]{43}$/.test(token)) {
+if (/^[a-f0-9]{32}\.[a-f0-9]{32}\.[0-9]{1,11}\.[A-Za-z0-9_-]{43}$/.test(token) || /^paid1:[A-Za-z0-9_.-]{20,230}$/.test(token)) {
   document.getElementById("token").value=token;
   document.getElementById("go").disabled=false;
   document.getElementById("help").textContent="Tekan butang untuk semak status.";
@@ -195,6 +203,7 @@ if (/^[a-f0-9]{32}\.[a-f0-9]{32}\.[0-9]{1,11}\.[A-Za-z0-9_-]{43}$/.test(token)) 
 </script>
 {% elif mode=='order' %}
 <p><b>Kod pesanan: {{order.reference}}</b></p>
+{% if order.status == "approved" %}<p>Simpan pautan muat turun ini. Ia tidak luput dan khusus untuk pesanan anda.</p>{% endif %}
 <label>Pautan pesanan peribadi <input readonly id=orderLink value="{{saved_link}}" aria-label="Pautan pesanan peribadi"></label>
 <button type=button id=copyLink>Salin Pautan Pesanan</button><p id=linkResult role=status></p>
 <p class="warn">Jangan tutup halaman ini sebelum simpan pautan pesanan.</p>
@@ -251,7 +260,7 @@ document.getElementById("copy").addEventListener("click",async()=>{
 {% endif %}
 <label>Pautan pesanan peribadi <input id=adminOrderLink readonly value="{{saved_link}}"></label>
 <button type=button id=adminCopyLink>Salin Pautan Pesanan</button><p id=adminCopyResult role=status></p>
-<p>Kongsi secara peribadi dengan pembeli yang sepadan. Pautan ini tidak meluluskan bayaran dan tamat pada {{expires_at}}.</p>
+<p>Kongsi secara peribadi dengan pembeli yang sepadan. {% if expires_at %}Pautan ini tidak meluluskan bayaran dan tamat pada {{expires_at}}.{% else %}Pautan muat turun peribadi ini tidak luput.{% endif %}</p>
 <p><a href="{{url_for('transisi_guest.admin')}}">Kembali ke senarai pesanan Transisi</a></p>
 <script nonce="{{nonce}}">
 document.getElementById("adminCopyLink").addEventListener("click",async()=>{
@@ -529,7 +538,7 @@ MYT = timezone(timedelta(hours=8))
 def _admin_order_display(item, now):
     expiry = int(item["issued_at"]) + SECONDS
     return {**item, "status_text": ADMIN_ORDER_STATUSES.get(item["status"], "Tidak diketahui"),
-            "link_eligible": item["status"] in {"open", "review_pending", "approved"} and now < expiry,
+            "link_eligible": item["status"] == "approved" or (item["status"] in {"open", "review_pending"} and now < expiry),
             "created_local": datetime.fromtimestamp(int(item["issued_at"]), MYT).strftime("%d/%m/%Y %H:%M MYT")}
 
 
@@ -569,7 +578,8 @@ def admin_order_link(order_id):
     item = _admin_order_display(row(config, order_id, include_contact=True), int(time()))
     if not item["link_eligible"]:
         abort(410, "Pautan pesanan asal telah tamat atau pesanan ditolak.")
-    expires_at = datetime.fromtimestamp(int(item["issued_at"]) + SECONDS, MYT).strftime("%d/%m/%Y %H:%M MYT")
+    expires_at = None if item["status"] == "approved" else datetime.fromtimestamp(
+        int(item["issued_at"]) + SECONDS, MYT).strftime("%d/%m/%Y %H:%M MYT")
     saved_link = order_link(item)
     buyer_message = mailto = None
     if item["status"] == "approved":
@@ -667,3 +677,4 @@ def admin_review(order_id):
             patch["bank_ref"] = bank
     change(config, item, "review_pending", patch)
     return redirect(url_for("transisi_guest.admin", status=decision), code=303)
+
