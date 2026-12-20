@@ -229,4 +229,51 @@ def test_guest_admin_can_find_open_order_and_recover_only_its_link(app_fixture):
     assert client.post(link_path, data={"action": "show_order_link"}, headers=admin).status_code == 410
     wanted["issued_at"] -= p.SECONDS + 10
     wanted["status"] = "approved"
-    assert client.post(link_path, data={"action": "show_order_link"}, headers=admin).status_code == 410
+    recovered = client.post(link_path, data={"action": "show_order_link"}, headers=admin)
+    assert recovered.status_code == 200
+    assert recovered.headers["Cache-Control"] == "private, no-store"
+    recovered_token = unescape(re.search(r'id=adminOrderLink readonly value="([^"]+)"', recovered.text)[1]).split("#")[-1]
+    assert str(g.paid.decode(g.signing_key(), recovered_token)[0]) == wanted["id"]
+    assert other["reference"].encode() not in recovered.data
+
+
+
+def test_permanent_link_is_only_for_paid_order_and_can_be_revoked(app_fixture, monkeypatch):
+    client, db, _ = app_fixture
+    origin = {"Origin": legacy.BASE}
+    admin = dict(origin, **{"X-Fixture-Admin":"1"})
+    assert client.post(g.HOME, data={"action":"start"}, headers=origin).status_code == 303
+    item = next(iter(db.values()))
+    with pytest.raises(ValueError):
+        g.paid.encode(g.signing_key(), item)
+    base = item["issued_at"]
+    with client.application.test_request_context():
+        old = g.order_link(item).split("#",1)[1]
+    monkeypatch.setattr(g, "time", lambda: base + 45 * 86400)
+    monkeypatch.setattr(p.time, "time", lambda: base + 45 * 86400)
+    assert client.post(g.HOME+"/status",data={"token":old},headers=origin).status_code==403
+    assert client.post(g.HOME+f"/admin/{item['id']}/pautan",
+                       data={"action":"show_order_link"},headers=admin).status_code==410
+    item["status"]="approved"  # synthetic database state, not a payment
+    assert client.post(g.HOME+f"/admin/{item['id']}/pautan",
+                       data={"action":"show_order_link"},headers=origin).status_code==401
+    admin_page = client.post(g.HOME+f"/admin/{item['id']}/pautan",
+                             data={"action":"show_order_link"},headers=admin)
+    assert admin_page.status_code==200
+    assert b"tidak luput" in admin_page.data
+    cap = g.paid.encode(g.signing_key(), item)
+    assert cap.encode() in admin_page.data
+    other = client.application.test_client()
+    assert other.post(g.HOME+"/status",data={"token":cap},headers={}).status_code==403
+    assert other.post(g.HOME+"/status",data={"token":cap+"x"},headers=origin).status_code==403
+    resp=other.post(g.HOME+"/status",data={"token":cap},headers=origin)
+    assert resp.status_code==303
+    assert "Max-Age=604800" in resp.headers["Set-Cookie"]
+    assert other.post(g.HOME+"/muat-turun",data={"action":"download"},headers=origin).data==b"FAKE PRIVATE ZIP"
+    assert other.post(g.HOME+"/resit", data={},headers=origin).status_code in (400,403,409)
+    # Live status is checked even when the browser already has its cookie.
+    item["status"]="rejected"
+    assert other.post(g.HOME+"/muat-turun",data={"action":"download"},headers=origin).status_code==403
+    item["status"]="approved"
+    item["revision"]="8"*32
+    assert other.post(g.HOME+"/status",data={"token":cap},headers=origin).status_code==403
