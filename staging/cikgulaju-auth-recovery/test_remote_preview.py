@@ -3,6 +3,7 @@ from unittest.mock import patch
 import unittest
 from werkzeug.security import generate_password_hash
 from web_d1_pilot import create_d1_pilot
+from preview_runtime import create_isolated_preview_from_env
 
 STAGE='https://pilot.example.invalid'
 BROKER='https://fictional-test-worker.example.workers.dev'
@@ -84,7 +85,6 @@ class PrivateRuntimeGateTests(unittest.TestCase):
         }
 
     def test_runtime_requires_opt_in_and_distinct_keys(self):
-        from preview_runtime import create_isolated_preview_from_env
         for setting, bad in [
             ("CIKGULAJU_PILOT_MODE", ""),
             ("CIKGULAJU_PILOT_OPERATOR_SECRET", "1" * 64),
@@ -98,7 +98,6 @@ class PrivateRuntimeGateTests(unittest.TestCase):
     def test_operator_gate_and_transport(self):
         from werkzeug.test import Client
         from werkzeug.wrappers import Response
-        from preview_runtime import create_isolated_preview_from_env
         app = create_isolated_preview_from_env(self.settings())
         client = Client(app, Response)
         route = "/log-masuk-semula"
