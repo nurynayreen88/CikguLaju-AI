@@ -3,6 +3,7 @@ import os
 from pathlib import Path
 
 from flask import request, send_file
+from web_v1_login_notice import install_login_notice
 
 
 LOGIN_MARKER = '<div id="telegram-widget" aria-label="Log masuk Telegram"></div>'
@@ -97,6 +98,7 @@ LOGIN_HTML = """
 
 
 def install(app):
+    install_login_notice(app, LOGIN_MARKER)
     root = Path(__file__).resolve().parent
     script_path = root / "web_v1_static_preview" / "email-auth.js"
 
@@ -148,3 +150,4 @@ def install(app):
         response.set_data(page)
         response.headers["Cache-Control"] = "no-store, private"
         return response
+

@@ -4,7 +4,7 @@ import secrets
 from urllib.parse import urlsplit
 
 import requests
-from flask import Flask, Response, jsonify, request
+from flask import Flask, Response, jsonify, redirect, request
 from werkzeug.security import check_password_hash, generate_password_hash
 
 from recovery_pilot import COOKIE, digest, DUMMY_PASSWORD_HASH
@@ -60,6 +60,8 @@ def create_d1_pilot(origin, broker_url, broker_secret, *, local_fixture=False):
         result=call('consume', invite=digest(code), hash=generate_password_hash(pw), ip=digest('setup:'+str(request.remote_addr)))
         if isinstance(result,Response):
             return result
+        if result is True and local_fixture and request.form.get('preview')=='1':
+            return redirect('/log-masuk-semula',303)
         return Response(status=204 if result is True else 403)
 
     @app.post('/pilot/masuk')
@@ -81,7 +83,7 @@ def create_d1_pilot(origin, broker_url, broker_secret, *, local_fixture=False):
         if call('authorize',session=digest(token),scope='app-login') is not True:
             call('signout',session=digest(token))
             return Response(status=403)
-        resp=Response(status=204)
+        resp=redirect('/pilot/ruang-ujian',303) if local_fixture and request.form.get('preview')=='1' else Response(status=204)
         resp.set_cookie(COOKIE,token,max_age=3600,secure=True,httponly=True,samesite='Strict',path='/')
         return resp
 
@@ -105,5 +107,52 @@ def create_d1_pilot(origin, broker_url, broker_secret, *, local_fixture=False):
         out=Response(status=204)
         out.delete_cookie(COOKIE,secure=True,httponly=True,samesite='Strict',path='/')
         return out
+
+    if local_fixture:
+        def form(title, body):
+            return Response(f"""<!doctype html><html lang="ms"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} | CikguLaju</title>
+<style>
+body{{background:#f0f8f5;color:#143d34;font:1rem system-ui;margin:0;padding:20px}}
+main{{box-sizing:border-box;background:white;border-radius:16px;border:1px solid #c6ded4;max-width:32rem;margin:4vh auto;padding:1.25rem}}
+h1{{font-size:1.5rem;margin-top:.45rem}}label{{display:block;margin:12px 0 4px;font-weight:650}}
+input,button{{box-sizing:border-box;width:100%;min-height:46px;border:1px solid #b8d4c9;border-radius:8px;padding:9px;font:inherit}}
+button{{background:#086753;color:white;margin-top:16px;font-weight:700}}a{{color:#075f4c}}
+:focus-visible{{outline:3px solid #087568;outline-offset:3px}}
+</style><main><strong>CikguLaju</strong><h1>{title}</h1>{body}</main></html>""",mimetype='text/html')
+
+        @app.get('/log-masuk-semula',endpoint='cikgulaju_recovery_form')
+        def recovery_form():
+            return form('Ruang log masuk baharu', """
+<p>Gunakan e-mel akaun CikguLaju sedia ada.</p>
+<form method="post" action="/pilot/masuk">
+<input type="hidden" name="preview" value="1">
+<label for="cl-email">E-mel akaun</label>
+<input id="cl-email" name="email" type="email" autocomplete="username" maxlength="254" required>
+<label for="cl-password">Kata laluan</label>
+<input id="cl-password" name="password" type="password" autocomplete="current-password" maxlength="128" required>
+<button type="submit">Log masuk</button></form>
+<p><a href="/pilot/tetapkan">Ada kod persediaan? Tetapkan kata laluan</a></p>
+<p><a href="/">Kembali ke CikguLaju</a></p>""")
+
+        @app.get('/pilot/tetapkan')
+        def setup_form():
+            return form('Tetapkan kata laluan', """
+<p>Masukkan kod persediaan sekali guna yang telah diberikan kepada anda.</p>
+<form method="post" action="/pilot/tetapkan">
+<input type="hidden" name="preview" value="1">
+<label for="cl-code">Kod persediaan</label>
+<input id="cl-code" name="code" autocomplete="one-time-code" maxlength="43" required>
+<label for="cl-new-password">Kata laluan baharu</label>
+<input id="cl-new-password" name="password" type="password" autocomplete="new-password" minlength="12" maxlength="128" required>
+<button type="submit">Tetapkan kata laluan</button></form>
+<p><a href="/log-masuk-semula">Kembali ke log masuk</a></p>""")
+
+        @app.get('/pilot/ruang-ujian')
+        def landing():
+            key=session_key()
+            if not key or call('authorize',session=key,scope='app-login') is not True:
+                return redirect('/log-masuk-semula',303)
+            return form('Anda sudah log masuk', '<p>Ruang ujian pada laman yang sama. Tiada fail atau akaun sebenar digunakan.</p>')
 
     return app
