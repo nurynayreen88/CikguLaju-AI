@@ -3726,7 +3726,7 @@ async function loadRphSubject(_event,legacyBank=false){
     const max=code==="ENGLISH_SK_KP2027"?151:150;
     if((code==="ENGLISH_SK_KP2027_V2"&&(data.version!=="V2 (Text Book Based)"||data.lessons?.length!==150))||(code==="ENGLISH_SJK_KP2027"&&(data.label!=="Bahasa Inggeris SJK"||data.lessons?.length!==150))||!kp2027ValidList(data.lessons,max)||!kp2027ValidEntries(data.items,data.lessons,max))
      throw Error("Padanan PdP Bahasa Inggeris belum dapat disahkan.");
-    inventory={lessons:data.lessons,items:data.items};
+    inventory={lessons:data.lessons,items:data.items,nativeWord:code==="ENGLISH_SK_KP2027_V2"&&data.native_word===true};
    }else{
     if(!["rpt93","source64",undefined].includes(data.catalog_mode)||
         !kp2027ValidList(data.lessons,data.catalog_mode==="rpt93"?93:64)||
@@ -3892,19 +3892,21 @@ function kp2027FivePAllowed(code,group,value){
  if(!kp2027PilotInventory?.rphVariants?.includes("5p"))return false;
  return ["BM_SK_KP2027","MATH_KP2027"].includes(code)&&kp2027PilotInventory?.fivePGroups?.[group]?.includes(value)===true;
 }
-async function kp2027DownloadApproved(format){return kp2027DownloadVariant(format,"lengkap");}
-async function kp2027DownloadVariant(format,variant){
+async function kp2027DownloadApproved(format){const nativeWord=format==="word"&&subject.value==="ENGLISH_SK_KP2027_V2"&&kp2027PilotInventory?.nativeWord===true;return kp2027DownloadVariant(format,"lengkap",nativeWord?"native":undefined);}
+async function kp2027DownloadVariant(format,variant,delivery){
  const code=subject.value,mathT4=usesMathT4Bank(),piT3=usesPiT3Bank(),piT4=usesPiT4Bank(),nativePk=mathT4||piT3||piT4,route=mathT4?mathT4Route:piT3?piT3Route:piT4?piT4Route:kp2027PilotRoutes[code],value=Number(lesson.value);
  const pkOne=isPkYearOne();
+ const nativeWord=delivery==="native";
+ if(nativeWord&&(code!=="ENGLISH_SK_KP2027_V2"||format!=="word"||kp2027PilotInventory?.nativeWord!==true))return;
  if(kp2027PilotBusy||(!nativePk&&((!pkOne&&curriculum.value!=="kp2027")||year.value!=="1"))||!route||
     !["word","pdf"].includes(format)||!lesson.value||!kp2027CurrentLessons().includes(value)||
     !kp2027CurrentEntries().some(e=>e.no===value&&kp2027MatchesUnit(e)))return;
  const revision=kp2027PilotEpoch,group=kp2027PilotGroup.value;
  const status=document.getElementById("materials-status");
- let teacherPayload;
- try{teacherPayload=kp2027TeacherPayload();}catch(error){status.textContent=error.message;return;}
+ let teacherPayload={};
+ if(!nativeWord){try{teacherPayload=kp2027TeacherPayload();}catch(error){status.textContent=error.message;return;}}
  const onePJ=kp2027Pj30();
- const payload=(pkOne||nativePk)?{lesson:value,format:format==="word"?"docx":"pdf",...teacherPayload}:onePJ?{lesson_id:kp2027CurrentEntries().find(e=>e.no===value).id,format,...teacherPayload}:
+ const payload=nativeWord?{lesson:value,format,delivery:"native"}:(pkOne||nativePk)?{lesson:value,format:format==="word"?"docx":"pdf",...teacherPayload}:onePJ?{lesson_id:kp2027CurrentEntries().find(e=>e.no===value).id,format,...teacherPayload}:
   ["MATH_KP2027","BM_SK_KP2027","PJ_KP2027"].includes(code)?{group,lesson:value,format,...teacherPayload}:{lesson:value,format,...teacherPayload};
  if(piIsDuration()){
   const session=piChoices().find(o=>o.value===String(value));
@@ -3936,8 +3938,8 @@ async function kp2027DownloadVariant(format,variant){
    throw Error(data.error||"RPH belum dapat dimuat turun (HTTP "+response.status+").");
   }
   const documentBlob=await response.blob();
-  if((pkOne||nativePk)&&revision!==kp2027PilotEpoch)return;
-  if(format==="word"&&revision===kp2027PilotEpoch){
+  if((pkOne||nativePk||nativeWord)&&revision!==kp2027PilotEpoch)return;
+  if(format==="word"&&!nativeWord&&revision===kp2027PilotEpoch){
    const labels={MATEMATIK_PPKI:"Matematik (Pendidikan Khas)",...kp2027PkReferenceNames,PK_KEHIDUPAN_KP2027:"Pengurusan Kehidupan (Pendidikan Khas)",ALAM_PK_KP2027:"Alam dan Manusia (Pendidikan Khas)",PI_PK_KP2027:"Pendidikan Islam (Pendidikan Khas)",BC_SJKC_KP2027:"Bahasa Cina SJKC",IBAN_SK_KP2027:"Bahasa Iban SK",TAMIL_SK_KP2027:"Bahasa Tamil SK",BM_SJKC_KP2027:"Bahasa Melayu SJKC",MATH_KP2027:"Matematik SK",MATH_SJKC_KP2027:"Matematik SJKC",ALAM_SJKC_KP2027:"Alam dan Manusia SJKC",BM_SK_KP2027:"Bahasa Melayu SK",PJ_KP2027:"Pendidikan Jasmani",PJ_SJKC_KP2027:"Pendidikan Jasmani SJKC",ALAM_KP2027:"Alam dan Manusia",ENGLISH_SK_KP2027:"Bahasa Inggeris SK",ENGLISH_SK_KP2027_V2:"Bahasa Inggeris SK",ENGLISH_SJK_KP2027:"Bahasa Inggeris SJK",MORAL_KP2027:"Pendidikan Moral",MORAL_SJKC_KP2027:"Pendidikan Moral SJKC",ARABIC_KP2027:"Bahasa Arab",PI_KP2027:"Pendidikan Islam"};
    offerErphDownloadedWord(documentBlob,{teaching_date:teacherPayload.teacher_date,class_name:teacherPayload.teacher_class,subject_name:labels[code],start_time:teacherPayload.teacher_start,end_time:teacherPayload.teacher_end,rph_format:variant==="5p"?"5p":"biasa"},status);
   }
@@ -4049,10 +4051,12 @@ function populateKp2027MaterialList(){
   status.textContent=rphMaterialsAccessMessage();
   return;
  }
+ const canUseNativeWord=subject.value==="ENGLISH_SK_KP2027_V2"&&kp2027PilotInventory?.nativeWord===true;
+ if(canUseNativeWord)list.append(materialRow("Muat Turun Word Asal",{ready:true,onDownload:()=>{void kp2027DownloadApproved("word");}}));
  try{kp2027TeacherPayload();}
  catch(error){status.textContent=error.message;return;}
  list.append(
-  materialRow("RPH Word",{ready:true,onDownload:()=>{void kp2027DownloadApproved("word");}}),
+  materialRow(canUseNativeWord?"RPH Word dengan Maklumat Guru":"RPH Word",{ready:true,onDownload:()=>{void kp2027DownloadVariant("word","lengkap");}}),
   materialRow("RPH PDF",{ready:true,rphPdf:true,onDownload:()=>{void kp2027DownloadApproved("pdf");}})
  );
  if(usesMathT4Bank()){
