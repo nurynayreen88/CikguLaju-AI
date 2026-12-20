@@ -39,6 +39,10 @@ class WebJourney(unittest.TestCase):
         for attr in ('HttpOnly','Secure','SameSite=Strict'):
             self.assertIn(attr,entered.headers['Set-Cookie'])
         self.assertEqual(get().json,{'scopes':['rakan-download']})
+        # Exact Cloudflare pilot contract: administrative scopes cannot be requested.
+        invalid = requests.post(URL+'authorize', json={'session':'0'*64,'scope':'admin-review'},
+            headers={'Authorization':'Bearer '+SECRET}, timeout=3)
+        self.assertEqual(invalid.status_code,400)
         other=app.test_client()
         cookie=web.get_cookie(COOKIE,domain='cikgulaju-web.onrender.com')
         other.set_cookie(COOKIE,cookie.value,domain='cikgulaju-web.onrender.com')

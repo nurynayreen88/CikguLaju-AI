@@ -96,8 +96,10 @@ def create_d1_pilot(origin, broker_url, broker_secret, *, local_fixture=False):
         key=session_key()
         if not key or call('authorize',session=key,scope='app-login') is not True:
             return Response(status=401)
-        grants=[s for s in ('rakan-download','admin-review') if call('authorize',session=key,scope=s) is True]
-        return jsonify(scopes=grants)
+        # The isolated broker does not accept admin permissions from this flow.
+        if call('authorize', session=key, scope='rakan-download') is True:
+            return jsonify(scopes=['rakan-download'])
+        return jsonify(scopes=[])
 
     @app.post('/pilot/keluar')
     def logout():

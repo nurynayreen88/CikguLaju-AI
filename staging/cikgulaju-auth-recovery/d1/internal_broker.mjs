@@ -4,7 +4,7 @@ import { recoveryStore } from './store.mjs';
 const hex = x => typeof x === 'string' && /^[a-f0-9]{64}$/.test(x);
 const normalized = x => typeof x === 'string' && x.length >= 3 && x.length <= 254;
 const hash = x => typeof x === 'string' && /^scrypt:32768:8:1\$[a-zA-Z0-9]{16}\$[a-f0-9]{128}$/.test(x);
-const scopes = new Set(['app-login', 'rakan-download', 'admin-review']);
+const scopes = new Set(['app-login', 'rakan-download']);
 const reply = (status, data) => Response.json(data ?? null, {status,headers:{'cache-control':'no-store'}});
 function allowed(request, key) {
   if (typeof key !== 'string' || !/^[a-f0-9]{64}$/.test(key)) return false;
