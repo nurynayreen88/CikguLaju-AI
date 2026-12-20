@@ -9,6 +9,7 @@ import time
 from threading import Lock
 from urllib.request import HTTPRedirectHandler, HTTPSHandler, Request, build_opener
 from urllib.parse import urlencode
+from zipfile import ZipFile
 
 SELECTION = ("kp2027", "1", "ENGLISH_SK_KP2027_V2")
 PSEUDO = "drive-bright-minds-v4"
@@ -76,3 +77,31 @@ def read_archive():
             raise ValueError("Archive integrity failed")
         _archive=data
         return data
+
+
+_NATIVE_ENTRY = re.compile(
+    r"03 - RPH Individu Ikut Unit/Unit [0-9]{2} [^/]+/"
+    r"CikguLaju_BI_SK_Tahun_1_Bright_Minds_([0-9]{3})\.docx\Z"
+)
+
+
+def read_native_word(lesson):
+    """Return a single original DOCX from the exact, existing private archive."""
+    if type(lesson) is not int or not 1 <= lesson <= 150:
+        raise ValueError("Invalid Bright Minds lesson")
+    with ZipFile(BytesIO(read_archive())) as archive:
+        rows = {}
+        for entry in archive.infolist():
+            match = _NATIVE_ENTRY.fullmatch(entry.filename)
+            if match is None:
+                continue
+            number = int(match[1])
+            if number in rows or not 1 <= number <= 150 or not 1 <= entry.file_size <= 262144:
+                raise ValueError("Invalid Bright Minds archive inventory")
+            rows[number] = entry
+        if set(rows) != set(range(1, 151)):
+            raise ValueError("Incomplete Bright Minds archive inventory")
+        raw = archive.read(rows[lesson])
+        if len(raw) != rows[lesson].file_size or not raw.startswith(b"PK\x03\x04"):
+            raise ValueError("Invalid native Word")
+        return raw
