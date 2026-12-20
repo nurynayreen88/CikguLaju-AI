@@ -73,5 +73,47 @@ class SyntheticRemotePreviewTests(unittest.TestCase):
             assert c.get('/pilot/akses',base_url=STAGE).status_code==401
         assert calls==['login','session','authorize','authorize','authorize','authorize','signout']
 
+class PrivateRuntimeGateTests(unittest.TestCase):
+    def settings(self):
+        return {
+            "CIKGULAJU_PILOT_MODE": "synthetic-preview",
+            "CIKGULAJU_PILOT_ORIGIN": STAGE,
+            "CIKGULAJU_PILOT_BROKER_ORIGIN": BROKER,
+            "PILOT_BROKER_SECRET": "1" * 64,
+            "CIKGULAJU_PILOT_OPERATOR_SECRET": "2" * 64,
+        }
+
+    def test_runtime_requires_opt_in_and_distinct_keys(self):
+        from preview_runtime import create_isolated_preview_from_env
+        for setting, bad in [
+            ("CIKGULAJU_PILOT_MODE", ""),
+            ("CIKGULAJU_PILOT_OPERATOR_SECRET", "1" * 64),
+            ("CIKGULAJU_PILOT_OPERATOR_SECRET", "too-short"),
+            ("PILOT_BROKER_SECRET", ""),
+        ]:
+            with self.subTest(setting=setting):
+                with self.assertRaises(RuntimeError):
+                    create_isolated_preview_from_env({**self.settings(), setting: bad})
+
+    def test_operator_gate_and_transport(self):
+        from werkzeug.test import Client
+        from werkzeug.wrappers import Response
+        from preview_runtime import create_isolated_preview_from_env
+        app = create_isolated_preview_from_env(self.settings())
+        client = Client(app, Response)
+        route = "/log-masuk-semula"
+        ok = ("pilot", "2" * 64)
+        self.assertEqual(client.get(route, base_url=STAGE).status_code, 401)
+        self.assertEqual(client.get(route, base_url=STAGE, auth=("pilot", "3" * 64)).status_code, 401)
+        self.assertEqual(client.get(route, base_url="http://pilot.example.invalid", auth=ok,
+                                    headers={"X-Forwarded-Proto":"https"}).status_code, 404)
+        self.assertEqual(client.get(route, base_url="https://unrelated.example.invalid",
+                                    auth=ok).status_code, 404)
+        response = client.get(route, base_url=STAGE, auth=ok)
+        self.assertEqual(response.status_code, 200)
+        self.assertIn(b"Akaun rekaan sahaja", response.data)
+        self.assertEqual(response.headers.get("X-Robots-Tag"), "noindex, nofollow")
+
+
 if __name__ == "__main__":
     unittest.main()
