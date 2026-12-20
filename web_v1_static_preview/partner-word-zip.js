@@ -1,3 +1,28 @@
+async function saveMath2DriveResponse(response,identity,saveBlob){
+ if((response.headers.get("content-type")||"").split(";",1)[0].trim().toLowerCase()!=="application/zip")return false;
+ const name="CikguLaju_RPH_Matematik_SK_Tahun_2_KSSR_Word.zip";
+ if(!response.ok||response.redirected||identity!=="kssr/2/MATH"||
+    response.headers.get("X-CikguLaju-Drive-Edition")!=="math2-tahun-unit-v3"||
+    response.headers.get("Content-Length")!=="4114397"||
+    response.headers.get("Content-Disposition")!=='attachment; filename="'+name+'"')
+  throw Error("ZIP belum tersedia.");
+ const finalURL=new URL(response.url);
+ if(finalURL.origin!==location.origin||finalURL.pathname!=="/api/web/rph/partner-word-zip"||
+    finalURL.search||finalURL.hash||finalURL.username||finalURL.password)
+  throw Error("Pautan muat turun tidak sah.");
+ const blob=await response.blob();
+ if(blob.size!==4114397)throw Error("ZIP belum tersedia.");
+ saveBlob(blob,name);
+ return true;
+}
+function saveLocalBlob(blob,name){
+ const href=URL.createObjectURL(blob);
+ try{
+  const a=document.createElement("a");a.href=href;a.download=name;a.rel="noreferrer";
+  document.body.appendChild(a);
+  try{a.click();}finally{a.remove();}
+ }finally{setTimeout(()=>URL.revokeObjectURL(href),60000);}
+}
 function brightDriveURL(url,data,identity){
  return identity==="kp2027/1/ENGLISH_SK_KP2027_V2" && data.layout==="drive-v4" && data.word_count===150
   && data.sha256==="40c9dfc981b93ef603355a9c1db33b03af38ae6081e4172baf7a68c4eb7379b6"
@@ -341,15 +366,24 @@ function brightDriveURL(url,data,identity){
     info.setAttribute("role","status");
     info.textContent="Tersedia untuk Rakan Pembangun. Tiada caj tambahan.";
     const btn=document.createElement("button");
+    const expectsMath2Drive=identity==="kssr/2/MATH"&&d.delivery==="drive-math2-unit-v3";
     btn.type="button";btn.textContent="Muat Turun";btn.setAttribute("data-zip-download","");
     btn.addEventListener("click",async ()=>{
      if(catalogueBusy||!card.isConnected)return;
      catalogueBusy=true;btn.disabled=true;
      try{
       const response=await fetch(api,{...opts,method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({...selection,layout:"tahun-unit"})});
+      if(!card.isConnected)return;
+      if(await saveMath2DriveResponse(response,identity,(blob,name)=>{
+       if(card.isConnected)saveLocalBlob(blob,name);
+      })){
+       if(card.isConnected)info.textContent="Muat turun disediakan.";
+       return;
+      }
       const received=await response.json();
       if(!card.isConnected)return;
       if(!response.ok)throw Error(received.error||"ZIP belum tersedia.");
+      if(expectsMath2Drive)throw Error("ZIP belum tersedia.");
       const url=new URL(received.url);
       if(!brightDriveURL(url,received,identity) && (url.origin!=="https://soxakntcanbycjoygrcx.supabase.co"||
           url.pathname!=="/storage/v1/object/sign/cikgulaju-materials/rph-partner-word/"+zipObject(pack,received)||
