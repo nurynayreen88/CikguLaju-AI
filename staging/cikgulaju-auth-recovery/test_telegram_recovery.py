@@ -1,6 +1,5 @@
 from unittest import TestCase
 
-from test_verifier_legacy import signed_payload
 from telegram_recovery import MigratedTelegram, begin_existing_telegram_recovery
 
 FIXTURE_TOKEN="test:token"
