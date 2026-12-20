@@ -114,5 +114,41 @@ class PrivateRuntimeGateTests(unittest.TestCase):
         self.assertEqual(response.headers.get("X-Robots-Tag"), "noindex, nofollow")
 
 
+
+    def test_serves_operator_page_over_real_verified_tls(self):
+        from pathlib import Path
+        from subprocess import run
+        from tempfile import TemporaryDirectory
+        from threading import Thread
+        from werkzeug.serving import make_server
+        import requests
+
+        with TemporaryDirectory() as root:
+            cert, key = Path(root) / "localhost.pem", Path(root) / "localhost-key.pem"
+            run(["openssl", "req", "-x509", "-newkey", "rsa:2048", "-nodes",
+                 "-keyout", str(key), "-out", str(cert), "-days", "1", "-sha256",
+                 "-subj", "/CN=127.0.0.1", "-addext", "subjectAltName=IP:127.0.0.1"],
+                capture_output=True, check=True, timeout=15)
+            server = make_server("127.0.0.1", 0,
+                                 create_isolated_preview_from_env(self.settings()),
+                                 ssl_context=(str(cert), str(key)))
+            thread = Thread(target=server.serve_forever, daemon=True)
+            thread.start()
+            try:
+                url = f"https://127.0.0.1:{server.server_port}/log-masuk-semula"
+                with requests.Session() as browser:
+                    browser.trust_env = False
+                    headers = {"Host": "pilot.example.invalid"}
+                    response = browser.get(url, verify=str(cert), timeout=3, headers=headers)
+                    self.assertEqual(response.status_code, 401)
+                    response = browser.get(url, verify=str(cert), timeout=3, headers=headers,
+                                           auth=("pilot", "2" * 64))
+                    self.assertEqual(response.status_code, 200)
+                    self.assertIn("Akaun rekaan sahaja", response.text)
+            finally:
+                server.shutdown()
+                thread.join(timeout=5)
+                server.server_close()
+
 if __name__ == "__main__":
     unittest.main()
