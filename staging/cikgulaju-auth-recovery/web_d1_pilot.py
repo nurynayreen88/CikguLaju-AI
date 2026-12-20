@@ -12,8 +12,26 @@ from recovery_pilot import COOKIE, digest, DUMMY_PASSWORD_HASH
 class BrokerUnavailable(Exception):
     pass
 
-def create_d1_pilot(origin, broker_url, broker_secret, *, local_fixture=False):
+def create_d1_pilot(
+    origin, broker_url, broker_secret, *, local_fixture=False, remote_preview=False,
+    remote_preview_broker_origin=None,
+):
+    # The browser preview is independent of the loopback HTTP exemption.
+    # A remote pilot never provisions users or accepts real email addresses.
+    if remote_preview:
+        browser = urlsplit(origin)
+        if (local_fixture or browser.scheme != 'https' or not browser.hostname
+            or browser.netloc != browser.hostname
+            or browser.path or browser.query or browser.fragment
+            or browser.hostname in {'localhost', '127.0.0.1', 'cikgulaju-web.onrender.com'}):
+            raise ValueError('Use a separate HTTPS preview origin')
+    show_forms = local_fixture or remote_preview
     parsed = urlsplit(broker_url)
+    if remote_preview and (parsed.scheme != 'https' or not parsed.hostname
+            or not parsed.hostname.endswith('.workers.dev')
+            or parsed.netloc != parsed.hostname
+            or remote_preview_broker_origin != f'https://{parsed.netloc}'):
+        raise ValueError('Remote preview requires the configured isolated pilot Worker')
     if parsed.username or parsed.password or parsed.query or parsed.fragment or parsed.path not in ('','/'):
         raise ValueError('Use a fixed broker origin')
     if not parsed.hostname or not (parsed.scheme == 'https' or
@@ -53,6 +71,8 @@ def create_d1_pilot(origin, broker_url, broker_secret, *, local_fixture=False):
 
     @app.post('/pilot/tetapkan')
     def setup():
+        if remote_preview:
+            return Response(status=404)
         code=request.form.get('code','')
         pw=request.form.get('password','')
         if not re.fullmatch('[a-zA-Z0-9_-]{43}',code) or not 12<=len(pw)<=128:
@@ -68,6 +88,8 @@ def create_d1_pilot(origin, broker_url, broker_secret, *, local_fixture=False):
     def login():
         email=request.form.get('email','').strip().casefold()
         pw=request.form.get('password','')
+        if remote_preview and not re.fullmatch(r'[a-z0-9][a-z0-9._+-]{0,63}@example\.invalid', email):
+            return Response(status=401)
         if not 3<=len(email)<=254 or not 1<=len(pw)<=128:
             return Response(status=401)
         user=call('login',email=email, ip=digest('login-ip:'+str(request.remote_addr)),
@@ -83,7 +105,7 @@ def create_d1_pilot(origin, broker_url, broker_secret, *, local_fixture=False):
         if call('authorize',session=digest(token),scope='app-login') is not True:
             call('signout',session=digest(token))
             return Response(status=403)
-        resp=redirect('/pilot/ruang-ujian',303) if local_fixture and request.form.get('preview')=='1' else Response(status=204)
+        resp=redirect('/pilot/ruang-ujian',303) if show_forms and request.form.get('preview')=='1' else Response(status=204)
         resp.set_cookie(COOKIE,token,max_age=3600,secure=True,httponly=True,samesite='Strict',path='/')
         return resp
 
@@ -110,7 +132,7 @@ def create_d1_pilot(origin, broker_url, broker_secret, *, local_fixture=False):
         out.delete_cookie(COOKIE,secure=True,httponly=True,samesite='Strict',path='/')
         return out
 
-    if local_fixture:
+    if show_forms:
         def form(title, body):
             return Response(f"""<!doctype html><html lang="ms"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} | CikguLaju</title>
@@ -125,8 +147,12 @@ button{{background:#086753;color:white;margin-top:16px;font-weight:700}}a{{color
 
         @app.get('/log-masuk-semula',endpoint='cikgulaju_recovery_form')
         def recovery_form():
-            return form('Ruang log masuk baharu', """
-<p>Gunakan e-mel akaun CikguLaju sedia ada.</p>
+            intro = ('<p>Akaun rekaan sahaja. Jangan masukkan kata laluan sebenar.</p>'
+                     if remote_preview else '<p>Gunakan e-mel akaun CikguLaju sedia ada.</p>')
+            setup_link = ('' if remote_preview else
+                          '<p><a href="/pilot/tetapkan">Ada kod persediaan? Tetapkan kata laluan</a></p>')
+            return form('Ruang log masuk baharu', f"""
+{intro}
 <form method="post" action="/pilot/masuk">
 <input type="hidden" name="preview" value="1">
 <label for="cl-email">E-mel akaun</label>
@@ -134,11 +160,13 @@ button{{background:#086753;color:white;margin-top:16px;font-weight:700}}a{{color
 <label for="cl-password">Kata laluan</label>
 <input id="cl-password" name="password" type="password" autocomplete="current-password" maxlength="128" required>
 <button type="submit">Log masuk</button></form>
-<p><a href="/pilot/tetapkan">Ada kod persediaan? Tetapkan kata laluan</a></p>
+{setup_link}
 <p><a href="/">Kembali ke CikguLaju</a></p>""")
 
         @app.get('/pilot/tetapkan')
         def setup_form():
+            if remote_preview:
+                return Response(status=404)
             return form('Tetapkan kata laluan', """
 <p>Masukkan kod persediaan sekali guna yang telah diberikan kepada anda.</p>
 <form method="post" action="/pilot/tetapkan">
