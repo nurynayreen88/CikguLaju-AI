@@ -6,8 +6,6 @@ from tempfile import SpooledTemporaryFile
 from time import monotonic
 import re
 
-from flask import send_file
-
 _TYPES = {
     "pdf": "application/pdf", "zip": "application/zip",
     "docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
@@ -91,6 +89,8 @@ def deliver_approved(blob, *, authorize, session_factory):
     expired during staging). Keep quota reservation/idempotency in the caller,
     never in authorize or in this helper. Never pass a client's raw ID or name.
     """
+    from flask import send_file
+
     if authorize() is not True:
         return None
     with session_factory() as session:
