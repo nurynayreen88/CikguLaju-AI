@@ -12,9 +12,10 @@ from web.kp2027_pilot_teacher_fields import EXTRA_FIELDS, TeacherFieldError, par
 from web.rph_delivery_quota import authorize_rendered_document, has_active_paid_access
 from web_v1_telegram_auth_routes import COOKIE, _config, _lookup
 from web_v1_sessions import verify_session_ticket
-from web import rpt_word_master_remote
+from web import bright_drive_client, rpt_word_master_remote
 
 FLAG = "CIKGULAJU_KP2027_ENGLISH_Y1_RPH_ENABLED"
+NATIVE_WORD_FLAG = "CIKGULAJU_BRIGHT_MINDS_NATIVE_WORD_ENABLED"
 BATCH02_FLAG = "CIKGULAJU_KP2027_ENGLISH_Y1_RPH_BATCH02_ENABLED"
 BATCH03_FLAG = "CIKGULAJU_KP2027_ENGLISH_Y1_RPH_BATCH03_ENABLED"
 APPROVED = frozenset(range(1, 152))
@@ -182,6 +183,7 @@ def create_blueprint(*, v2=False, sjk=False):
                 items=text_book.catalogue(config)
                 return jsonify({"lessons":[row["no"] for row in items],"items":items,
                                 "source":"kp2027-english-y1-text-book-v2","version":text_book.LABEL,
+                                "native_word":os.getenv(NATIVE_WORD_FLAG)=="1" and bright_drive_client.enabled(),
                                 "academic_status":"SEMAKAN PELAKSANAAN"})
             except Exception:
                 return error("Sumber RPH V2 belum tersedia.",503,"INVENTORY_UNAVAILABLE")
@@ -202,9 +204,17 @@ def create_blueprint(*, v2=False, sjk=False):
             return error("Maklumat RPH tidak sah.",400,"INVALID_REQUEST")
         payload=request.get_json(silent=True)
         if (not isinstance(payload,dict) or not {"lesson","format"}.issubset(payload)
-                or set(payload)-{"lesson","format"}-EXTRA_FIELDS):
+                or set(payload)-{"lesson","format","delivery"}-EXTRA_FIELDS):
             return error("Pilihan RPH tidak sah.",400,"INVALID_SELECTION")
         number,fmt=payload["lesson"],payload["format"]
+        delivery=payload.get("delivery", "personalized")
+        if delivery not in ("native", "personalized"):
+            return error("Cara muat turun tidak sah.",400,"INVALID_DELIVERY")
+        native=delivery=="native"
+        if native and (not v2 or sjk or fmt!="word" or os.getenv(NATIVE_WORD_FLAG)!="1" or not bright_drive_client.enabled()):
+            return error("Word asal belum tersedia untuk pilihan ini.",404,"NATIVE_WORD_UNAVAILABLE")
+        if native and set(EXTRA_FIELDS).intersection(payload):
+            return error("Word asal tidak menerima maklumat penyesuaian.",400,"NATIVE_WITH_TEACHER_FIELDS")
         if type(number) is not int or not (number in text_book.EXPECTED if (v2 or sjk) else released(number)) or not isinstance(fmt,str) or fmt not in FMTS:
             return error("PdP belum tersedia.",404,"LESSON_NOT_AVAILABLE")
         config,account,denied=account_for_request()
@@ -217,7 +227,9 @@ def create_blueprint(*, v2=False, sjk=False):
             if remaining==0:return error("10 janaan percuma telah habis.",403,"FREE_TRIAL_EXHAUSTED")
         try:
             fields={k:payload[k] for k in EXTRA_FIELDS if k in payload}
-            if v2 and fmt=="word":
+            if native:
+                output=bright_drive_client.read_native_word(number)
+            elif v2 and fmt=="word":
                 output=text_book.render_word(number,fields,config)
             else:
                 word,pdf=(compact_sjk.render_pair(number,fields,config) if sjk else
@@ -239,6 +251,7 @@ def create_blueprint(*, v2=False, sjk=False):
         ext,mime=FMTS[fmt]
         resp=send_file(BytesIO(output),mimetype=mime,as_attachment=True,
             download_name=(f"CIKGULAJU_KP2027_ENGLISH_SJK_Y1_PDP{number:03d}.{ext}" if sjk else f"CIKGULAJU_KP2027_ENGLISH_SK_Y1_{'V2_TEXT_BOOK_' if v2 else ''}PDP{number:03d}.{ext}"),conditional=False)
+        if native:resp.headers["X-CikguLaju-Delivery"]="native-word"
         resp.headers["X-RPH-QA-Status"]="SEMAKAN-PELAKSANAAN"
         if trial_remaining is not None:resp.headers["X-RPH-Trial-Remaining"]=str(trial_remaining)
         return resp
