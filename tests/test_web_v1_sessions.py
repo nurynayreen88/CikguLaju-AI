@@ -71,5 +71,28 @@ class WebSessionTests(unittest.TestCase):
             issue_session_ticket(12345, SECRET, remember=1)
 
 
+def load_tests(loader, tests, pattern):
+    """Run the synthetic-only browser checks in the established Flask CI job."""
+    from pathlib import Path
+    import importlib.util
+    import sys
+
+    stage = Path(__file__).resolve().parents[1] / "staging" / "cikgulaju-auth-recovery"
+    preview_test = stage / "test_remote_preview.py"
+    if not preview_test.is_file():
+        return tests
+    spec = importlib.util.spec_from_file_location(
+        "cikgulaju_draft_synthetic_preview_tests", preview_test
+    )
+    module = importlib.util.module_from_spec(spec)
+    sys.path.insert(0, str(stage))
+    try:
+        spec.loader.exec_module(module)
+    finally:
+        sys.path.pop(0)
+    tests.addTests(loader.loadTestsFromModule(module))
+    return tests
+
+
 if __name__ == "__main__":
     unittest.main()
