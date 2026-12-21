@@ -212,7 +212,13 @@ def install(app):
             csrf = secrets.token_urlsafe(32)
             if context is not None:
                 try:
-                    workspace = render_workspace(page, context, csrf, request.path, ROOT + "/logout")
+                    rph_query = None
+                    if request.path.rstrip("/") == "/menu/sediakan-rph":
+                        if (set(request.args)-{"bank","unit","lesson"}
+                            or any(len(request.args.getlist(k))!=1 or len(request.args[k])>300 for k in request.args)):
+                            return private(("Pilihan katalog tidak sah.",400))
+                        rph_query = dict(request.args)
+                    workspace = render_workspace(page, context, csrf, request.path.rstrip("/") or "/", ROOT + "/logout", rph_query)
                 except (ValueError, KeyError, TypeError):
                     return private(("Ruang Guru sandaran belum dapat dipaparkan. Cuba semula.", 503))
                 response.set_data(workspace)
