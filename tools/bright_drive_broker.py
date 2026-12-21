@@ -137,3 +137,77 @@ def _preload():
 if (os.environ.get("RENDER_SERVICE_NAME") == "cikgulaju-web-v1-api-test"
         and re.fullmatch(r"[a-f0-9]{64}",os.environ.get("CIKGULAJU_BRIGHT_DRIVE_RELAY_KEY",""))):
     Thread(target=_preload,name="bright-minds-drive-preload",daemon=True).start()
+
+# Add only to existing tools/bright_drive_broker.py, no changes to historical alias.
+import time as _sale_time
+_SALE_DRIVE_ID="1TRJjaZkB2AVR91cMRngZlzfVaYo7yu6O"
+_SALE_SIZE=12765240
+_SALE_SHA="3e88571db9e8b8abc84a829e94865b2141961c81ff41b7eaaa20df53c4a4b15a"
+_sale_lock=Lock()
+
+def _sale_archive():
+    # No persistent ZIP cache. Verify full bytes before sending.
+    from google.oauth2 import service_account
+    from google.auth.transport.requests import Request
+    import requests
+    deadline=_sale_time.monotonic()+35
+    with _READER.open("rb") as key:
+        data=key.read(16385)
+    if not 1<=len(data)<=16384:raise ValueError("Invalid credential length")
+    info=json.loads(data)
+    if (info.get("type")!="service_account" or info.get("token_uri")!=_TOKEN
+            or info.get("client_email")!=os.environ.get("CIKGULAJU_DRIVE_READER_EMAIL")
+            or info.get("universe_domain","googleapis.com")!="googleapis.com"):
+        raise ValueError("Invalid Drive reader")
+    cred=service_account.Credentials.from_service_account_info(info,scopes=["https://www.googleapis.com/auth/drive.readonly"])
+    transport=Request()
+    def auth(url,method="GET",body=None,headers=None,**kwargs):
+        if url!=_TOKEN or method!="POST":raise ValueError("Untrusted token endpoint")
+        if _sale_time.monotonic()>=deadline:raise ValueError("Timed out")
+        kwargs.update(timeout=6,allow_redirects=False)
+        return transport(url,method=method,body=body,headers=headers,**kwargs)
+    cred.refresh(auth)
+    if not cred.valid:raise ValueError("Drive access unavailable")
+    file=bytearray()
+    sha=hashlib.sha256()
+    with requests.get(_DRIVE+_SALE_DRIVE_ID,params={"alt":"media"},headers={
+           "Authorization":"Bearer "+cred.token,"Accept-Encoding":"identity"},
+           stream=True,timeout=(6,10),allow_redirects=False) as r:
+        if r.status_code!=200:raise ValueError("Drive archive unavailable")
+        for block in r.iter_content(262144):
+            if _sale_time.monotonic()>=deadline:raise ValueError("Timed out")
+            if len(block)+len(file)>_SALE_SIZE:raise ValueError("Unexpected archive size")
+            file.extend(block)
+            sha.update(block)
+    if len(file)!=_SALE_SIZE or not hmac.compare_digest(sha.hexdigest(),_SALE_SHA):
+        raise ValueError("Unexpected archive")
+    return bytes(file)
+
+@bp.post("/internal/bright-minds-sale")
+def sale_payload():
+    # Separate route-specific secret, not the old relay secret. Fail closed by default.
+    token=os.environ.get("CIKGULAJU_BRIGHT_SALE_RELAY_KEY","")
+    got=request.headers.get("Authorization","")
+    if (os.environ.get("RENDER_SERVICE_NAME")!="cikgulaju-web-v1-api-test"
+            or os.environ.get("CIKGULAJU_BRIGHT_SALE_RELAY_ENABLED")!="yes"
+            or not re.fullmatch(r"[a-f0-9]{64}",token)
+            or not re.fullmatch(r"Bearer [a-f0-9]{64}",got)
+            or not hmac.compare_digest(got[7:],token)
+            or request.query_string or request.headers.get("Transfer-Encoding")
+            or request.content_length not in (None,0)):
+        return Response(status=404)
+    if not _sale_lock.acquire(blocking=False):
+        return Response(status=503,headers={"Retry-After":"20","Cache-Control":"private, no-store"})
+    try:
+        body=_sale_archive()
+    except Exception:  # No credential details in error response; Google refresh errors also fail closed.
+        return Response(status=503,headers={"Retry-After":"20","Cache-Control":"private, no-store"})
+    finally:
+        _sale_lock.release()
+    return Response(body,mimetype="application/zip",headers={
+        "Cache-Control":"private, no-store",
+        "X-Archive-SHA256":_SALE_SHA,
+        "X-Content-Type-Options":"nosniff",
+        "X-Robots-Tag":"noindex, nofollow",
+    })
+
