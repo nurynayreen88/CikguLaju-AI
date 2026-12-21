@@ -33,7 +33,8 @@ def broker_call(op, data, env):
         raise RuntimeError('Pilot disabled')
     if op not in ('telegram-owner','authorize','signout'):
         raise ValueError('Invalid broker operation')
-    req=Request(BROKER+'/'+op,data=json.dumps(data,separators=(',',':')).encode(),headers={'Authorization':'Bearer '+secret,'Content-Type':'application/json'},method='POST')
+    # Identify this owned server-side client (Cloudflare rejects the default urllib UA).
+    req=Request(BROKER+'/'+op,data=json.dumps(data,separators=(',',':')).encode(),headers={'Authorization':'Bearer '+secret,'Content-Type':'application/json','User-Agent':'CikguLaju-AuthBridge/1.0 (+https://cikgulaju-web.onrender.com)'},method='POST')
     with build_opener(NoRedirect()).open(req,timeout=6) as response:
         if response.status!=200: raise RuntimeError('Broker unavailable')
         body=response.read(2049)
