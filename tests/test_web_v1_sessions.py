@@ -570,11 +570,26 @@ class TestBackupOwnerMainIntegration(unittest.TestCase):
         route=m.INDIVIDUAL
         result=route+"/result"
         with patch.dict(os.environ,env,clear=True),patch.object(drive,"enabled",return_value=True),patch.object(m,"broker_call",side_effect=broker) as call,patch.object(drive,"preparation",return_value="preparing") as prep,patch.object(drive,"read_archive",return_value=b"archive") as read,patch.object(m,"individual_member",return_value=b"synthetic docx") as member:
+            # Optional stage switch can explicitly disable even an existing owner pilot.
+            os.environ["CIKGULAJU_D1_OWNER_INDIVIDUAL_PILOT"]="0"
             self.assertEqual(self.client.get(result,base_url=ORIGIN).status_code,404)
             self.assertEqual(self.client.post(route,base_url=ORIGIN).status_code,404)
             call.assert_not_called()
             prep.assert_not_called()
-            os.environ["CIKGULAJU_D1_OWNER_INDIVIDUAL_PILOT"]="1"
+            del os.environ["CIKGULAJU_D1_OWNER_INDIVIDUAL_PILOT"]
+            # The existing explicit owner opt-in is sufficient; disabling any
+            # prerequisite still gates before broker or private relay work.
+            self.assertTrue(m.individual_enabled(os.environ))
+            for flag in ("CIKGULAJU_D1_OWNER_PILOT","CIKGULAJU_D1_OWNER_MAIN_PILOT",
+                         "CIKGULAJU_D1_OWNER_CONTEXT_PILOT","CIKGULAJU_KP2027_ENGLISH_Y1_V2_ENABLED"):
+                with patch.dict(os.environ,{flag:"0"}):
+                    self.assertFalse(m.individual_enabled(os.environ))
+                    self.assertEqual(self.client.get(result,base_url=ORIGIN).status_code,404)
+            with patch.object(drive,"enabled",return_value=False):
+                self.assertFalse(m.individual_enabled(os.environ))
+                self.assertEqual(self.client.post(route,base_url=ORIGIN).status_code,404)
+            call.assert_not_called()
+            prep.assert_not_called()
             row=load_bank("kp27-en-y1-bright")[0]
             query={"bank":"kp27-en-y1-bright","unit":row["unit"],"lesson":"1"}
             selected=self.client.get("/menu/sediakan-rph",base_url=ORIGIN,query_string=query)
