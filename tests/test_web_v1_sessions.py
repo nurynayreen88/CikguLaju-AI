@@ -71,5 +71,35 @@ class WebSessionTests(unittest.TestCase):
             issue_session_ticket(12345, SECRET, remember=1)
 
 
+import hashlib, hmac, os, time, unittest
+from unittest.mock import patch
+from flask import Flask
+import web_v1_backup_owner_routes as routes
+from web_v1_backup_owner_bridge import ORIGIN
+ENV={'CIKGULAJU_D1_OWNER_PILOT':'1','CIKGULAJU_WEB_ADMIN_IDS':'100','CIKGULAJU_WEB_BOT_USERNAME':'synthetic_bot','CIKGULAJU_WEB_BOT_TOKEN':'synthetic-token','CIKGULAJU_D1_AUTH_APP_SECRET':'a'*64}
+class TestOwnerWeb(unittest.TestCase):
+    def setUp(self):
+        self.app=Flask(__name__); self.app.register_blueprint(routes.bp)
+        self.c=self.app.test_client()
+    def test_disabled_default_and_ambiguous_admin(self):
+        with patch.dict(os.environ,{},clear=True):self.assertEqual(self.c.get('/log-masuk-semula',base_url=ORIGIN).status_code,404)
+        with patch.dict(os.environ,{**ENV,'CIKGULAJU_WEB_ADMIN_IDS':'100,200'},clear=True):self.assertEqual(self.c.get('/log-masuk-semula',base_url=ORIGIN).status_code,404)
+    def test_owner_route_requires_bound_same_origin_challenge(self):
+        with patch.dict(os.environ,ENV,clear=True),patch.object(routes,'login',return_value='a'*43) as login,patch.object(routes,'authorize',return_value=True):
+            r=self.c.get('/log-masuk-semula',base_url=ORIGIN)
+            self.assertEqual(r.status_code,200)
+            self.assertIn(b'synthetic_bot',r.data)
+            csrf=self.c.get_cookie(routes.CSRF,domain='cikgulaju-web.onrender.com').value
+            self.assertEqual(self.c.post('/log-masuk-semula/telegram',base_url=ORIGIN,json={},headers={'Origin':'https://other.invalid','X-CikguLaju-Challenge':csrf}).status_code,403)
+            self.assertEqual(self.c.post('/log-masuk-semula/telegram',base_url=ORIGIN,json={},headers={'Origin':ORIGIN,'X-CikguLaju-Challenge':'wrong'}).status_code,403)
+            self.assertFalse(login.called)
+            good=self.c.post('/log-masuk-semula/telegram',base_url=ORIGIN,json={'id':'100'},headers={'Origin':ORIGIN,'X-CikguLaju-Challenge':csrf})
+            self.assertEqual(good.status_code,200)
+            self.assertIn('HttpOnly',' '.join(good.headers.getlist('Set-Cookie')))
+            self.assertNotIn('cikgulaju_web_v1_session',' '.join(good.headers.getlist('Set-Cookie')))
+            self.assertEqual(self.c.get('/log-masuk-semula/status',base_url=ORIGIN).status_code,200)
+
+
+
 if __name__ == "__main__":
     unittest.main()
