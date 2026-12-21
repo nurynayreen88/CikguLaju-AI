@@ -32,7 +32,7 @@ def page():
     body=f'''<!doctype html><html lang="ms"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ujian log masuk CikguLaju</title>
 <style>body{{font:1rem system-ui;background:#eaf6ef;color:#16382d;margin:0;padding:1rem}}main{{max-width:34rem;background:white;padding:1.5rem;border-radius:1rem;margin:5vh auto}}h1{{font-size:1.5rem}}a{{color:#17684e}}button{{font:inherit}}</style><main><strong>CIKGULAJU</strong><h1>Ujian log masuk pemilik</h1><p>Sahkan dengan akaun Telegram yang biasa cikgu gunakan. Tiada kata laluan CikguLaju diperlukan.</p>
 <p>Ujian akses pemilik sahaja, bukan pembukaan akaun umum. Akaun pelanggan kekal terlindung.</p><p id="result" role="status"></p>
-<script nonce="{script_nonce}">async function onTelegramAuth(user){{const out=document.getElementById('result');out.textContent='Sedang menyemak…';try{{const r=await fetch('/log-masuk-semula/telegram',{{method:'POST',credentials:'same-origin',headers:{{'Content-Type':'application/json','X-CikguLaju-Challenge':'{nonce}'}},body:JSON.stringify(user)}});out.textContent=r.ok?'Identiti disahkan. Buka semakan sesi di bawah.':'Pengesahan belum berjaya.';if(r.ok)location.href='/log-masuk-semula/status';}}catch{{out.textContent='Sambungan belum tersedia.';}}}}</script>
+<script nonce="{script_nonce}">async function onTelegramAuth(user){{const out=document.getElementById('result');out.textContent='Sedang menyemak…';try{{const r=await fetch('/log-masuk-semula/telegram',{{method:'POST',credentials:'same-origin',headers:{{'Content-Type':'application/json','X-CikguLaju-Challenge':'{nonce}'}},body:JSON.stringify(user)}});out.textContent=r.ok?'Identiti disahkan. Membuka Ruang Guru…':'Pengesahan belum berjaya.';if(r.ok)location.href='/menu/panduan';}}catch{{out.textContent='Sambungan belum tersedia.';}}}}</script>
 <script async src="https://telegram.org/js/telegram-widget.js?22" data-telegram-login="{username}" data-size="large" data-onauth="onTelegramAuth(user)"></script>
 <p><a href="/log-masuk-semula/status">Semak sesi ujian</a></p><p><a href="/">Kembali ke laman utama</a></p></main></html>'''
     r=headers(make_response(body))
@@ -64,4 +64,4 @@ def status():
     try: ok=authorize(request.cookies.get(COOKIE),os.environ)
     except Exception:return headers(make_response('Sambungan belum tersedia.',503))
     if not ok:return headers(make_response('Sesi ujian belum disahkan. Kembali ke /log-masuk-semula.',401))
-    return headers(make_response('<!doctype html><meta name="viewport" content="width=device-width"><h1>Identiti Telegram pemilik disahkan</h1><p>Sesi sandaran aktif. Akses umum belum dibuka.</p><a href="/">Kembali ke laman CikguLaju</a>'))
+    return headers(make_response('<!doctype html><meta name="viewport" content="width=device-width"><h1>Identiti Telegram pemilik disahkan</h1><p>Sesi sandaran aktif. Akses umum belum dibuka.</p><a href="/menu/panduan">Buka Ruang Guru CikguLaju</a>'))

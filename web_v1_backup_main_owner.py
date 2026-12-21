@@ -12,6 +12,7 @@ import secrets
 from functools import wraps
 
 from web_v1_backup_owner_bridge import ORIGIN, broker_call
+from web_v1_backup_owner_workspace import render_workspace
 
 COOKIE = "__Host-cikgulaju-d1-owner"  # Existing proof pilot cookie.
 SIGNOUT_CSRF = "__Host-cikgulaju-d1-main-signout"
@@ -210,15 +211,20 @@ def install(app):
         if ok is True:
             csrf = secrets.token_urlsafe(32)
             if context is not None:
-                rakan = {True: "Disahkan", False: "Tiada rekod aktif", None: "Belum dapat disahkan"}[context["rakan_pembangun"]]
-                trial = context["free_remaining"] if context["free_remaining"] is not None else "Belum dapat disahkan"
-                subscription = {True: "Aktif", False: "Tiada langganan aktif", None: "Belum dapat disahkan"}[context["subscription_active"]]
-                detail = ("<dl><dt>Rakan Pembangun</dt><dd>" + rakan + "</dd>"
-                          "<dt>Langganan</dt><dd>" + subscription + "</dd>"
-                          "<dt>Baki percubaan</dt><dd>" + str(trial) + "</dd>"
-                          "<dt>Had ZIP</dt><dd>Belum disahkan</dd></dl>")
-            else:
-                detail = ""
+                try:
+                    workspace = render_workspace(page, context, csrf, request.path, ROOT + "/logout")
+                except (ValueError, KeyError, TypeError):
+                    return private(("Ruang Guru sandaran belum dapat dipaparkan. Cuba semula.", 503))
+                response.set_data(workspace)
+                response.set_cookie(SIGNOUT_CSRF, csrf, max_age=300, secure=True,
+                                    httponly=True, samesite="Strict", path="/")
+                response.headers["Content-Security-Policy"] = (
+                    "default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; "
+                    "form-action 'self'; base-uri 'none'; frame-ancestors 'none'")
+                response.headers.pop("ETag", None)
+                response.headers.pop("Last-Modified", None)
+                return private(response)
+            detail = ""
             panel = (
                 '<aside class="notice" id="backup-owner-main-status" role="status">'
                 '<strong>Sesi sandaran pemilik disahkan</strong>'
