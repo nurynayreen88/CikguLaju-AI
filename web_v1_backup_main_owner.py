@@ -22,8 +22,10 @@ APP_KEY = re.compile(r"[a-f0-9]{64}\Z")
 
 
 def enabled(env):
+    # The existing explicitly enabled owner-only pilot is the opt-in.
+    # Optional per-stage overrides may still disable either stage.
     return (
-        env.get("CIKGULAJU_D1_OWNER_MAIN_PILOT") == "1"
+        env.get("CIKGULAJU_D1_OWNER_MAIN_PILOT", "1") == "1"
         and env.get("CIKGULAJU_D1_OWNER_PILOT") == "1"
         and bool(OWNER.fullmatch(env.get("CIKGULAJU_WEB_ADMIN_IDS", "").strip()))
         and bool(APP_KEY.fullmatch(env.get("CIKGULAJU_D1_AUTH_APP_SECRET", "")))
@@ -58,7 +60,7 @@ def resolve_owner(ticket, env, call=None):
 
 
 def context_enabled(env):
-    return enabled(env) and env.get("CIKGULAJU_D1_OWNER_CONTEXT_PILOT") == "1"
+    return enabled(env) and env.get("CIKGULAJU_D1_OWNER_CONTEXT_PILOT", "1") == "1"
 
 
 def resolve_context(ticket, env, call=None):
