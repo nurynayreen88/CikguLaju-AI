@@ -367,7 +367,13 @@ class TestBackupOwnerMainIntegration(unittest.TestCase):
             page=self.client.get("/menu/sediakan-rph",base_url=ORIGIN)
             self.assertEqual(page.status_code,200)
             self.assertIn(b'id="view-backup-rph"',page.data)
-            self.assertIn(b'Bright Minds',page.data)
+            self.assertIn(b'name="curriculum"',page.data)
+            self.assertNotIn(b'name="bank"',page.data)
+            stage=self.client.get("/menu/sediakan-rph",base_url=ORIGIN,query_string={
+                "curriculum":"kp2027","stream":"sk","subject":"ENGLISH","year":"1"})
+            self.assertEqual(stage.status_code,200)
+            self.assertIn(b'name="version"',stage.data)
+            self.assertIn(b'Bright Minds',stage.data)
             choice=self.client.get("/menu/sediakan-rph",base_url=ORIGIN,query_string={
                 "bank":"kp27-en-y1-bright","unit":"Unit 1: Hello, Friends!","lesson":"1"})
             self.assertEqual(choice.status_code,200)
@@ -385,6 +391,50 @@ class TestBackupOwnerMainIntegration(unittest.TestCase):
             self.assertEqual(self.client.get("/legacy-protected",base_url=ORIGIN).status_code,401)
             for invocation in call.call_args_list:
                 self.assertEqual(invocation.args[:2],("account-context",{"session":self.digest}))
+        load_bank.cache_clear()
+
+
+
+    def test_d1_owner_category_chain_and_unsupported_aliran(self):
+        from web_v1_backup_owner_catalogue import load_bank
+        load_bank.cache_clear()
+        env={**self.env,"CIKGULAJU_D1_OWNER_CONTEXT_PILOT":"1",
+             "CIKGULAJU_KP2027_ENGLISH_Y1_V2_ENABLED":"1"}
+        good={"subject":"100","rakan_pembangun":True,"subscription_known":True,
+              "subscription_expires_at":None,"subscription_active":False,
+              "free_remaining":7,"zip_daily_remaining":None}
+        with patch.dict(os.environ,env,clear=True),patch.object(self.main,"broker_call",return_value=good):
+            path="/menu/sediakan-rph"
+            first=self.client.get(path,base_url=ORIGIN)
+            self.assertIn(b'name="curriculum"',first.data)
+            self.assertNotIn(b'name="bank"',first.data)
+            aliran=self.client.get(path,base_url=ORIGIN,query_string={"curriculum":"kp2027"})
+            for label in (b'SK (Sekolah Kebangsaan)',b'SJKC',b'SJKT',b'PPKI'):
+                self.assertIn(label,aliran.data)
+            unsupported=self.client.get(path,base_url=ORIGIN,query_string={
+                "curriculum":"kp2027","stream":"ppki","subject":"ENGLISH","year":"1","version":"bright"})
+            self.assertIn(b'Aliran ini belum disambungkan',unsupported.data)
+            self.assertNotIn(b'name="subject"',unsupported.data)
+            self.assertNotIn(b'Muat turun Word',unsupported.data)
+            q={"curriculum":"kp2027","stream":"sk","subject":"ENGLISH","year":"1"}
+            stage=self.client.get(path,base_url=ORIGIN,query_string=q)
+            self.assertIn(b'name="version"',stage.data)
+            self.assertIn(b'Dokumen Kurikulum',stage.data)
+            self.assertIn(b'Bright Minds',stage.data)
+            q.update({"version":"bright","unit":"Unit 1: Hello, Friends!","lesson":"1"})
+            actual=self.client.get(path,base_url=ORIGIN,query_string=q)
+            self.assertEqual(actual.status_code,200)
+            for key in ("curriculum","stream","subject","year","version","unit","lesson"):
+                self.assertIn(('name="'+key+'"').encode(),actual.data)
+            self.assertIn(b'Hello and good morning',actual.data)
+            self.assertIn(b'2.2.1',actual.data)
+            self.assertIn(b'disabled>Muat turun Word',actual.data)
+            self.assertNotIn(b'name="bank"',actual.data)
+            bad=self.client.get(path,base_url=ORIGIN,query_string={**q,"lesson":"150"})
+            self.assertIn(b'PdP tidak sepadan',bad.data)
+            self.assertNotIn(b'disabled>Muat turun Word',bad.data)
+            self.assertEqual(self.client.get(path+"?curriculum=kp2027&curriculum=kssr",base_url=ORIGIN).status_code,400)
+            self.assertEqual(self.client.get("/legacy-protected",base_url=ORIGIN).status_code,401)
         load_bank.cache_clear()
 
 
