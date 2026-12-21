@@ -360,4 +360,107 @@ class GuestReceiptPreview(unittest.TestCase):
         self.assertNotIn(b'name=buyer_receipt_ref', response.data)
 
 
+
+class BrightDriveDemandTests(unittest.TestCase):
+    def setUp(self):
+        from web import bright_drive_client as drive
+        self.drive=drive
+        original=(drive._archive,drive._preparing,drive._retry_at)
+        self.addCleanup(lambda: self._restore(original))
+        self._restore((None,False,0.0))
+        patcher=patch.object(drive,"enabled",return_value=True)
+        patcher.start()
+        self.addCleanup(patcher.stop)
+    def _restore(self, state):
+        self.drive._archive,self.drive._preparing,self.drive._retry_at=state
+    def test_demand_only_single_worker(self):
+        m=self.drive
+        with patch.object(m,"Thread") as thread:
+            self.assertEqual(m.preparation(),"idle")
+            thread.assert_not_called()
+            self.assertEqual(m.preparation(start=True),"preparing")
+            self.assertEqual(m.preparation(start=True),"preparing")
+            self.assertEqual(m.preparation(),"preparing")
+            thread.assert_called_once()
+            thread.return_value.start.assert_called_once()
+    def test_cold_503_retry_once_then_cache(self):
+        from urllib.error import HTTPError
+        m=self.drive
+        count=0
+        def read():
+            nonlocal count
+            count+=1
+            if count==1:
+                raise HTTPError("https://example.test",503,"fixture",{},None)
+            m._archive=b"fixture"
+            return m._archive
+        with patch.object(m,"_wake") as wake,patch.object(m,"read_archive",side_effect=read),patch.object(m.time,"sleep") as sleep:
+            m._prepare_worker()
+            wake.assert_called_once()
+            sleep.assert_called_once_with(10)
+            self.assertEqual(count,2)
+            self.assertEqual(m.preparation(),"ready")
+    def test_429_respects_cooldown_and_does_not_retry(self):
+        from urllib.error import HTTPError
+        m=self.drive
+        for stage in ("probe","read"):
+            with self.subTest(stage=stage),patch.object(m,"_wake") as wake,patch.object(m,"read_archive") as read,patch.object(m.time,"sleep") as sleep,patch.object(m.time,"monotonic",return_value=100):
+                self._restore((None,False,0.0))
+                (wake if stage=="probe" else read).side_effect=HTTPError("https://example.test",429,"fixture",{"Retry-After":"1800"},None)
+                m._prepare_worker()
+                self.assertEqual(m._retry_at,1900)
+                self.assertEqual(m.preparation(start=True),"unavailable")
+                self.assertEqual(read.call_count,0 if stage=="probe" else 1)
+                sleep.assert_not_called()
+    def test_integrity_failure_not_retried(self):
+        m=self.drive
+        with patch.object(m,"_wake"),patch.object(m,"read_archive",side_effect=ValueError("fixture integrity")) as read:
+            m._prepare_worker()
+            read.assert_called_once()
+            self.assertEqual(m.preparation(start=True),"unavailable")
+
+    def test_actual_route_checks_entitlement_before_prepare_and_final_reserve(self):
+        from web import rph_partner_zip as partner
+        app=Flask(__name__)
+        app.register_blueprint(partner.make_blueprint())
+        client=app.test_client()
+        data=dict(zip(("curriculum","year","subject"),self.drive.SELECTION))
+        cfg={"account_backend":"supabase","CIKGULAJU_WEB_SESSION_SECRET":"fixture"}
+        with patch.dict(os.environ,{"CIKGULAJU_PARTNER_WORD_ZIP":"1"}),patch.object(partner,"_account",return_value=({"telegram_user_id":44,"rakan_pembangun":True},None)) as account,patch.object(partner,"_config",return_value=cfg),patch.object(self.drive,"preparation",return_value="idle") as prepare,patch.object(partner,"_signed",return_value="/fixture") as sign,patch.object(partner,"_post",return_value=True) as reserve:
+            path="/api/web/rph/partner-word-zip"
+            r=client.get(path,query_string=data)
+            self.assertEqual(r.status_code,200)
+            self.assertFalse(r.json["available"])
+            self.assertTrue(r.json["preparation_available"])
+            prepare.assert_called_once_with(start=False)
+            prepare.reset_mock()
+            self.assertEqual(client.post(path,json=data).status_code,400)
+            prepare.assert_not_called()
+            account.return_value=({"telegram_user_id":44,"rakan_pembangun":False},None)
+            self.assertEqual(client.post(path,json=data,headers={"Origin":partner.ORIGIN}).status_code,403)
+            prepare.assert_not_called()
+            account.return_value=({"telegram_user_id":44,"rakan_pembangun":True},None)
+            prepare.return_value="preparing"
+            for _ in range(3):
+                self.assertEqual(client.post(path,json=data,headers={"Origin":partner.ORIGIN}).status_code,202)
+            sign.assert_not_called()
+            reserve.assert_not_called()
+            prepare.return_value="ready"
+            r=client.post(path,json=data,headers={"Origin":partner.ORIGIN})
+            self.assertEqual(r.status_code,200)
+            self.assertEqual(r.json["url"],"/fixture")
+            sign.assert_called_once()
+            reserve.assert_called_once()
+    def test_signed_route_rechecks_expiry_after_read(self):
+        from web import rph_partner_zip as partner
+        app=Flask(__name__)
+        app.register_blueprint(partner.make_blueprint())
+        client=app.test_client()
+        cfg={"CIKGULAJU_WEB_SESSION_SECRET":"fixture"}
+        with patch.object(partner,"_config",return_value=cfg),patch.object(self.drive,"valid",side_effect=[True,False]),patch.object(self.drive,"read_archive",return_value=b"fixture") as read:
+            r=client.get(self.drive.ROUTE,query_string={"token":"fixture"})
+            self.assertEqual(r.status_code,403)
+            self.assertNotIn(b"fixture",r.data)
+            read.assert_called_once()
+
 if __name__=='__main__':unittest.main()
