@@ -9,7 +9,7 @@ import logging
 import os
 from pathlib import Path
 import re
-from threading import Lock
+from threading import Lock, Thread
 from time import monotonic
 
 from flask import Blueprint, Response, request
@@ -28,6 +28,15 @@ _CONNECT_TIMEOUT = 3.0
 _OAUTH_READ_TIMEOUT = 6.0
 _DRIVE_READ_TIMEOUT = 7.5
 _RETRY_MIN_REMAINING = 9.0
+# The opt-in staging background fill has its own budget; it never occupies a synchronous HTTP request.
+_WARM_BUDGET = 40.0
+_WARM_CONNECT_TIMEOUT = 3.0
+_WARM_DRIVE_READ_TIMEOUT = 18.0
+_WARM_TTL = 300.0
+_WARM_RETRY_AFTER = 12
+_WARM_FAILURE_BACKOFF = 60.0
+_recent_verified = None  # Per worker immutable bytes; never persisted.
+_warm_retry_at = 0.0
 _PINNED_SERVICES = {"staging": "cikgulaju-web-v1-api-test", "production": "cikgulaju-web"}
 _HEX = re.compile(r"[a-f0-9]{64}\Z")
 _BEARER = re.compile(r"Bearer ([a-f0-9]{64})\Z")
@@ -44,11 +53,30 @@ def _phase(stage, attempt=None):
             trace["attempts"] = attempt
 
 
-def _timeouts(remaining, read):
+def _cache_mode():
+    trace = _TRACE.get()
+    return bool(trace and trace.get("cache_mode"))
+
+
+def _staging_warm_enabled(env):
+    return (env.get("CIKGULAJU_RAKAN_RPH_EPHEMERAL_CACHE_ENABLED") == "yes"
+            and env.get("RENDER_SERVICE_NAME") == _PINNED_SERVICES["staging"]
+            and env.get("CIKGULAJU_RAKAN_RPH_RELAY_TARGET") == "staging")
+
+
+def _cached(now):
+    value = _recent_verified
+    if value is None or now >= value[0]:
+        return None
+    _phase("cache_hit", 0)
+    return value[1]
+
+
+def _timeouts(remaining, read, connect_cap=_CONNECT_TIMEOUT):
     available = remaining()
     if available < 1.0:
         raise TimeoutError("archive time budget too short")
-    connect = min(_CONNECT_TIMEOUT, available / 3)
+    connect = min(connect_cap, available / 3)
     return connect, min(read, available - connect)
 _PRIVATE = {"Cache-Control": "private, no-store", "Referrer-Policy": "no-referrer",
             "X-Content-Type-Options": "nosniff", "X-Robots-Tag": "noindex, nofollow"}
@@ -110,16 +138,19 @@ def _drive_chunks(remaining):
     cred.refresh(auth)
     if not cred.valid or not isinstance(cred.token, str) or not cred.token:
         raise ValueError("reader token")
-    for attempt in (1, 2):
+    warming = _cache_mode()
+    for attempt in ((1,) if warming else (1, 2)):
         _phase("drive_headers", attempt)
         try:
             connection = requests.get(_DRIVE + _FILE, params={"alt": "media"},
                                 headers={"Authorization": "Bearer " + cred.token, "Accept-Encoding": "identity"},
-                                stream=True, timeout=_timeouts(remaining, _DRIVE_READ_TIMEOUT), allow_redirects=False)
+                                stream=True, timeout=_timeouts(remaining, _WARM_DRIVE_READ_TIMEOUT if warming else _DRIVE_READ_TIMEOUT,
+                                                               _WARM_CONNECT_TIMEOUT if warming else _CONNECT_TIMEOUT),
+                                allow_redirects=False)
         except (requests.exceptions.ConnectTimeout, requests.exceptions.ReadTimeout):
             # Retry only while no HTTP response exists; do not retry partial streams,
             # upstream HTTP errors, or malformed/incorrect content. No extra OAuth call.
-            if attempt != 1 or remaining() < _RETRY_MIN_REMAINING:
+            if warming or attempt != 1 or remaining() < _RETRY_MIN_REMAINING:
                 raise
             continue
         with connection as src:
@@ -139,7 +170,7 @@ def _drive_chunks(remaining):
 
 def _archive(chunks=None, timer=monotonic):
     chunks = _drive_chunks if chunks is None else chunks
-    deadline = timer() + _BUDGET
+    deadline = timer() + (_WARM_BUDGET if _cache_mode() else _BUDGET)
 
     def remaining():
         seconds = deadline - timer()
@@ -166,10 +197,70 @@ def _archive(chunks=None, timer=monotonic):
     return bytes(total)
 
 
+def _fill_staging_warm_once():
+    # The authorized POST has already returned or is about to return. Never use Flask request context here.
+    # This is called only after fork, with the worker's in-process single-flight lock held.
+    global _recent_verified, _warm_retry_at
+    started = monotonic()
+    trace = {"phase": "start", "bytes": 0, "attempts": 0, "cache_mode": True}
+    tracing = _TRACE.set(trace)
+    try:
+        data = _archive()
+        _recent_verified = (monotonic() + _WARM_TTL, data)
+        _warm_retry_at = 0.0
+        _LOG.info("RAKAN_RPH_WARM_READY elapsed_ms=%d bytes=%d drive_attempts=%d",
+                  int((monotonic() - started) * 1000), len(data), trace["attempts"])
+    except Exception as exc:
+        _recent_verified = None
+        _warm_retry_at = monotonic() + _WARM_FAILURE_BACKOFF
+        _LOG.warning("RAKAN_RPH_WARM_UNAVAILABLE phase=%s elapsed_ms=%d bytes=%d drive_attempts=%d class=%s",
+                     trace["phase"], int((monotonic() - started) * 1000), trace["bytes"], trace["attempts"], type(exc).__name__)
+    finally:
+        _TRACE.reset(tracing)
+        _LOCK.release()
+
+
+def _staging_warm_response():
+    global _recent_verified, _warm_retry_at
+
+    def available(data):
+        _LOG.info("RAKAN_RPH_WARM_HIT bytes=%d drive_attempts=0", len(data))
+        return _reply(200, data, {"Content-Length": str(_SIZE), "X-Verified-Sha256": _SHA})
+
+    data = _cached(monotonic())
+    if data is not None:
+        return available(data)
+    if not _LOCK.acquire(blocking=False):
+        return _reply(503, headers={"Retry-After": str(_WARM_RETRY_AFTER)})
+
+    launched = False
+    try:
+        now = monotonic()
+        data = _cached(now)
+        if data is not None:
+            return available(data)
+        _recent_verified = None
+        if now < _warm_retry_at:
+            return _reply(503, headers={"Retry-After": str(max(1, int(_warm_retry_at - now + .999)))})
+        try:
+            Thread(target=_fill_staging_warm_once, name="rakan-rph-archive-warm", daemon=True).start()
+            launched = True
+        except RuntimeError:
+            _warm_retry_at = monotonic() + _WARM_FAILURE_BACKOFF
+            _LOG.warning("RAKAN_RPH_WARM_START_UNAVAILABLE")
+            return _reply(503, headers={"Retry-After": str(int(_WARM_FAILURE_BACKOFF))})
+        return _reply(503, headers={"Retry-After": str(_WARM_RETRY_AFTER)})
+    finally:
+        if not launched:
+            _LOCK.release()
+
+
 @bp.route("/internal/rakan-rph/<alias>/<digest>", methods=["GET","POST","OPTIONS"], provide_automatic_options=False)
 def archive(alias, digest):
     if not _admit(os.environ, request, alias, digest):
         return _reply(404)
+    if _staging_warm_enabled(os.environ):
+        return _staging_warm_response()
     if not _LOCK.acquire(blocking=False):
         return _reply(503, headers={"Retry-After": "8"})
     trace = {"phase": "start", "bytes": 0, "attempts": 0}
