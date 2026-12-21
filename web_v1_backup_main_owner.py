@@ -214,7 +214,7 @@ def install(app):
                 try:
                     rph_query = None
                     if request.path.rstrip("/") == "/menu/sediakan-rph":
-                        if (set(request.args)-{"bank","unit","lesson"}
+                        if (set(request.args)-{"bank","curriculum","stream","subject","year","version","unit","lesson"}
                             or any(len(request.args.getlist(k))!=1 or len(request.args[k])>300 for k in request.args)):
                             return private(("Pilihan katalog tidak sah.",400))
                         rph_query = dict(request.args)
