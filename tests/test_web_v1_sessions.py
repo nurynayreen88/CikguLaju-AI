@@ -161,6 +161,16 @@ class TestBackupOwnerMainIntegration(unittest.TestCase):
         self.ticket="t"*43
         self.digest=hashlib.sha256(self.ticket.encode("ascii")).hexdigest()
         self.app=Flask(__name__)
+        # Mirror the deployed order: preview assigns its actual shared policy,
+        # production's later registration only sets a default (Flask reverse order).
+        @self.app.after_request
+        def preview_policy(response):
+            response.headers["Referrer-Policy"]=main.preview_referrer_policy(routes.request.blueprint)
+            return response
+        @self.app.after_request
+        def production_policy(response):
+            response.headers.setdefault("Referrer-Policy","strict-origin-when-cross-origin")
+            return response
         @self.app.get("/", endpoint="preview")
         def preview():
             if main.context_enabled(os.environ):
@@ -512,6 +522,33 @@ class TestBackupOwnerMainIntegration(unittest.TestCase):
         load_bank.cache_clear()
 
 
+
+    def test_owner_native_form_referrer_policy_is_only_verified_workspace(self):
+        env={**self.env,"CIKGULAJU_D1_OWNER_CONTEXT_PILOT":"1"}
+        good={"subject":"100","rakan_pembangun":True,"subscription_known":True,
+              "subscription_expires_at":None,"subscription_active":False,
+              "free_remaining":7,"zip_daily_remaining":None}
+        public=self.app.test_client()
+        # Request-controlled headers must never mark the server-side context.
+        headers={"X-Cikgulaju-Verified-Owner-Forms":"true"}
+        with patch.dict(os.environ,env,clear=True),patch.object(self.main,"broker_call",return_value=good):
+            self.assertEqual(public.get("/",base_url=ORIGIN,headers=headers).headers["Referrer-Policy"],"no-referrer")
+            self.assertEqual(public.get("/menu/sediakan-rph",base_url=ORIGIN).headers["Referrer-Policy"],"no-referrer")
+            page=self.client.get("/menu/sediakan-rph",base_url=ORIGIN)
+            self.assertIn(b'Sesi sandaran pemilik disahkan',page.data)
+            self.assertEqual(page.headers["Referrer-Policy"],"same-origin")
+            self.assertEqual(page.headers["Cache-Control"],"no-store, private")
+            self.assertEqual(self.client.get(self.status,base_url=ORIGIN).headers["Referrer-Policy"],"no-referrer")
+            self.assertEqual(self.client.get("/legacy-protected",base_url=ORIGIN).headers["Referrer-Policy"],"no-referrer")
+        for answer in (False,{"subject":"200"},None):
+            with patch.dict(os.environ,env,clear=True),patch.object(self.main,"broker_call",return_value=answer):
+                response=self.client.get("/menu/sediakan-rph",base_url=ORIGIN)
+                self.assertEqual(response.headers["Referrer-Policy"],"no-referrer")
+        with self.app.test_request_context():
+            self.assertEqual(self.main.preview_referrer_policy("transisi_guest"),"same-origin")
+            self.assertEqual(self.main.preview_referrer_policy("transisi_guest.support"),"same-origin")
+            self.assertEqual(self.main.preview_referrer_policy("other"),"no-referrer")
+
     def test_owner_individual_pending_cookie_bound_to_ticket_and_expiry(self):
         token=self.main.individual_pending(self.ticket,1800000000)
         self.assertTrue(self.main.valid_individual_pending(self.ticket,token,1800000150))
@@ -599,6 +636,8 @@ class TestBackupOwnerMainIntegration(unittest.TestCase):
             self.assertIn(csrf.encode(),selected.data)
             self.assertEqual(self.client.get(result,base_url=ORIGIN).status_code,403)
             self.assertEqual(self.client.post(route,base_url=ORIGIN,data={"csrf":csrf}).status_code,403)
+            self.assertEqual(self.client.post(route,base_url=ORIGIN,data={"csrf":csrf},headers={"Origin":"null"}).status_code,403)
+            self.assertEqual(self.client.post(route,base_url=ORIGIN,data={"csrf":csrf},headers={"Origin":"https://outside.invalid"}).status_code,403)
             self.assertEqual(self.client.post(route,base_url=ORIGIN,data={"csrf":"x"*43},headers={"Origin":ORIGIN}).status_code,403)
             prep.assert_not_called()
             paid=False

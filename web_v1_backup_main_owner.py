@@ -198,8 +198,21 @@ def individual_member(raw):
         raise ValueError("member integrity")
     return data
 
+def preview_referrer_policy(blueprint):
+    """Only verified, server-rendered owner forms need a serialized Origin.
+
+    Flask g is request-local and set only after a canonical owner context
+    successfully rendered our no-script workspace. Keep all unrelated
+    response policies, including the existing Transisi exception.
+    """
+    from flask import g
+    if getattr(g,"cikgulaju_verified_owner_forms",False) is True or blueprint in {"transisi_guest","transisi_guest.support"}:
+        return "same-origin"
+    return "no-referrer"
+
+
 def install(app):
-    from flask import jsonify, request, make_response, redirect, send_file
+    from flask import jsonify, request, make_response, redirect, send_file, g
 
     def private(response):
         response = app.make_response(response)
@@ -389,6 +402,10 @@ def install(app):
                     "form-action 'self'; base-uri 'none'; frame-ancestors 'none'")
                 response.headers.pop("ETag", None)
                 response.headers.pop("Last-Modified", None)
+                # Native form POSTs under no-referrer send Origin: null.
+                # Mark only this successful verified workspace for the global
+                # after-request policy; the existing strict Origin/CSRF stay.
+                g.cikgulaju_verified_owner_forms=True
                 return private(response)
             detail = ""
             panel = (
