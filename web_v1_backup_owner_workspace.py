@@ -66,7 +66,7 @@ def _catalog(page):
             '<div style="overflow-x:auto"><table><thead><tr><th>Kurikulum</th><th>Tahun</th><th>Subjek</th>'
             '<th>RPH Word</th><th>Muat turun</th></tr></thead><tbody>'+"".join(result)+'</tbody></table></div></section>')
 
-def render_workspace(page,context,csrf,path,logout,rph_query=None):
+def render_workspace(page,context,csrf,path,logout,rph_query=None,individual_csrf=None):
     if not isinstance(context,dict) or context.get("account_context_verified") is not True:
         raise ValueError("verified context required")
     # Use the original native shell styles, not the original page scripts.
@@ -89,7 +89,7 @@ def render_workspace(page,context,csrf,path,logout,rph_query=None):
             '</dd><dt>Langganan</dt><dd>'+sub+'</dd><dt>Baki percubaan</dt><dd>'+escape(str(trial))+
             '</dd><dt>Had ZIP</dt><dd>Belum disahkan</dd></dl><p>Maklumat ini ialah rekod yang disahkan daripada sistem sandaran. '
             'Akses muat turun, sunting profil dan operasi berbayar belum disambungkan.</p></section>')
-    content=detail if selected=="/menu/profil" else _catalog(page) if selected=="/menu/set-zip-rph" else render_catalogue(rph_query) if selected=="/menu/sediakan-rph" else _guide(page)
+    content=detail if selected=="/menu/profil" else _catalog(page) if selected=="/menu/set-zip-rph" else render_catalogue(rph_query,individual_csrf=individual_csrf) if selected=="/menu/sediakan-rph" else _guide(page)
     return ('<!doctype html><html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<title>Ruang Guru | CikguLaju</title><link rel="icon" href="/assets/cikgulaju-logo.svg">'
             +"".join("<style>"+style+"</style>" for style in styles)
@@ -103,5 +103,5 @@ def render_workspace(page,context,csrf,path,logout,rph_query=None):
             '<button class="sidebar-logout" type="submit">Log keluar sesi sandaran</button></form></aside><div class="app-main">'
             '<aside id="backup-owner-main-status" class="notice" role="status"><strong>Sesi sandaran pemilik disahkan</strong>'
             '<p>Ruang Guru CikguLaju · Ujian akses pemilik. Panduan, profil akses (baca sahaja), Sediakan RPH dan katalog ZIP boleh dilihat. '
-            'Menu lain belum diaktifkan; tiada muat turun atau bayaran dibuat melalui sesi ini.</p></aside>'
+            +('Menu lain belum diaktifkan. Hanya salinan Word PdP 001 Bright Minds ditawarkan kepada pemilik dalam ujian Rakan; tiada jualan baharu.</p></aside>' if individual_csrf else 'Menu lain belum diaktifkan; tiada muat turun atau bayaran dibuat melalui sesi ini.</p></aside>')
             +content+'</div></div></section><footer class="foot">CikguLaju AI · Web</footer></div></body></html>')

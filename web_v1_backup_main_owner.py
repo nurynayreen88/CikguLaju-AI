@@ -9,6 +9,9 @@ import hmac
 import os
 import re
 import secrets
+import time
+from io import BytesIO
+from zipfile import ZipFile, BadZipFile
 from functools import wraps
 
 from web_v1_backup_owner_bridge import ORIGIN, broker_call
@@ -17,6 +20,14 @@ from web_v1_backup_owner_workspace import render_workspace
 COOKIE = "__Host-cikgulaju-d1-owner"  # Existing proof pilot cookie.
 SIGNOUT_CSRF = "__Host-cikgulaju-d1-main-signout"
 ROOT = "/api/auth/backup-owner"
+INDIVIDUAL = ROOT + "/individual-rph"
+INDIVIDUAL_CSRF = "__Host-cikgulaju-d1-rph-csrf"
+INDIVIDUAL_PENDING = "__Host-cikgulaju-d1-rph-pending"
+INDIVIDUAL_FILENAME = "CikguLaju_BI_SK_Tahun_1_Bright_Minds_001.docx"
+INDIVIDUAL_MEMBER = "03 - RPH Individu Ikut Unit/Unit 01 Hello, Friends!/" + INDIVIDUAL_FILENAME
+INDIVIDUAL_BYTES = 38867
+INDIVIDUAL_SHA = "c0e90e6a239164f51810de3fba60c28450e1971f909fc8e7e2b410aad3959de2"
+INDIVIDUAL_TTL = 150
 TOKEN = re.compile(r"[A-Za-z0-9_-]{43}\Z")
 OWNER = re.compile(r"[1-9][0-9]{0,17}\Z")
 APP_KEY = re.compile(r"[a-f0-9]{64}\Z")
@@ -39,8 +50,8 @@ def _session_digest(ticket):
     return hashlib.sha256(ticket.encode("ascii")).hexdigest()
 
 
-def _authorize_digest(digest, env, call):
-    reply = call("authorize", {"session": digest, "scope": "app-login"}, env)
+def _authorize_digest(digest, env, call, scope="app-login"):
+    reply = call("authorize", {"session": digest, "scope": scope}, env)
     if reply is False:
         return False
     owner = env["CIKGULAJU_WEB_ADMIN_IDS"].strip()
@@ -128,8 +139,67 @@ def status_snapshot():
     }
 
 
+
+def individual_enabled(env):
+    from web import bright_drive_client as drive
+    return (context_enabled(env)
+            and env.get("CIKGULAJU_D1_OWNER_INDIVIDUAL_PILOT")=="1"
+            and env.get("CIKGULAJU_KP2027_ENGLISH_Y1_V2_ENABLED")=="1"
+            and drive.enabled())
+
+
+def individual_access(ticket, env, call=None):
+    """Independent D1 paid scope, neither browser identity nor legacy cookie."""
+    if not individual_enabled(env):
+        return 404
+    digest=_session_digest(ticket)
+    if digest is None:
+        return 401
+    context=resolve_context(ticket,env,call)
+    if context is None:
+        return 401
+    if context["rakan_pembangun"] is not True:
+        return 403
+    if not _authorize_digest(digest,env,call or broker_call,"rakan-download"):
+        return 403
+    return 200
+
+
+def individual_pending(ticket, now=None):
+    if _session_digest(ticket) is None:
+        raise ValueError("invalid session")
+    issued=int(time.time() if now is None else now)
+    tag=hmac.new(ticket.encode("ascii"),
+                 ("individual-bright-001\0"+str(issued)).encode("ascii"),hashlib.sha256).hexdigest()
+    return str(issued)+"."+tag
+
+
+def valid_individual_pending(ticket, value, now=None):
+    if (_session_digest(ticket) is None or not isinstance(value,str)
+            or not re.fullmatch(r"[0-9]{10}\.[a-f0-9]{64}",value)):
+        return False
+    issued=int(value.split(".",1)[0])
+    age=int(time.time() if now is None else now)-issued
+    return 0<=age<=INDIVIDUAL_TTL and hmac.compare_digest(value,individual_pending(ticket,issued))
+
+
+def individual_member(raw):
+    """Extract one exact member from the already SHA-pinned immutable relay."""
+    from web import bright_drive_client as drive
+    if (not isinstance(raw,bytes) or len(raw)!=drive.SIZE
+            or not hmac.compare_digest(hashlib.sha256(raw).hexdigest(),drive.DIGEST)):
+        raise ValueError("archive integrity")
+    with ZipFile(BytesIO(raw)) as archive:
+        selected=[entry for entry in archive.infolist() if entry.filename==INDIVIDUAL_MEMBER]
+        if len(selected)!=1 or selected[0].is_dir() or selected[0].file_size!=INDIVIDUAL_BYTES or selected[0].flag_bits&1:
+            raise ValueError("member mismatch")
+        data=archive.read(selected[0])
+    if len(data)!=INDIVIDUAL_BYTES or not hmac.compare_digest(hashlib.sha256(data).hexdigest(),INDIVIDUAL_SHA):
+        raise ValueError("member integrity")
+    return data
+
 def install(app):
-    from flask import jsonify, request, make_response, redirect
+    from flask import jsonify, request, make_response, redirect, send_file
 
     def private(response):
         response = app.make_response(response)
@@ -137,6 +207,89 @@ def install(app):
         response.headers["X-Robots-Tag"] = "noindex, nofollow"
         response.headers["X-Content-Type-Options"] = "nosniff"
         response.vary.add("Cookie")
+        return response
+
+
+    def pending_page():
+        # No JS or external requests. Browser rechecks the same origin only;
+        # the GET cannot initiate a new relay read.
+        response=private(('<!doctype html><html lang="ms"><head><meta charset="utf-8">'
+                        '<meta name="viewport" content="width=device-width,initial-scale=1">'
+                        '<meta http-equiv="refresh" content="3;url='+INDIVIDUAL+'/result">'
+                        '<title>Menyediakan RPH</title></head><body>'
+                        '<h1>Sedang menyediakan fail asal</h1><p>Tunggu sebentar. '
+                        'Muat turun Word akan bermula secara automatik apabila fail tersedia.</p>'
+                        '<p><a href="'+INDIVIDUAL+'/result">Semak sekarang</a></p></body></html>',202))
+        response.headers['Content-Security-Policy']="default-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"
+        response.headers['Referrer-Policy']='no-referrer'
+        return response
+
+    def access():
+        try:
+            verdict=individual_access(request.cookies.get(COOKIE),os.environ)
+        except Exception:
+            verdict=503
+        return verdict
+
+    @app.post(INDIVIDUAL)
+    def backup_owner_individual_start():
+        if not individual_enabled(os.environ):
+            return private(("",404))
+        csrf=request.cookies.get(INDIVIDUAL_CSRF,"")
+        if (request.headers.get("Origin")!=ORIGIN or request.args
+                or request.mimetype!="application/x-www-form-urlencoded"
+                or request.content_length is None or not 1<=request.content_length<=256
+                or not TOKEN.fullmatch(csrf)):
+            return private(("Permintaan muat turun tidak sah.",403))
+        values=request.form.getlist("csrf")
+        if (set(request.form)!={"csrf"}
+                or len(values)!=1 or not TOKEN.fullmatch(values[0])
+                or not hmac.compare_digest(csrf,values[0])):
+            return private(("Permintaan muat turun tidak sah.",403))
+        verdict=access()
+        if verdict!=200:
+            return private(("Akses RPH belum disahkan.",verdict))
+        from web import bright_drive_client as drive
+        state=drive.preparation(start=True)
+        if state not in ("ready","preparing"):
+            return private(("Fail belum tersedia. Sila kembali dan cuba kemudian.",503))
+        response=private(redirect(INDIVIDUAL+"/result",code=303)) if state=="ready" else pending_page()
+        response.set_cookie(INDIVIDUAL_PENDING,individual_pending(request.cookies.get(COOKIE)),
+                            max_age=INDIVIDUAL_TTL,secure=True,httponly=True,samesite="Strict",path="/")
+        return response
+
+    @app.get(INDIVIDUAL + "/result")
+    def backup_owner_individual_result():
+        if not individual_enabled(os.environ):
+            return private(("",404))
+        ticket=request.cookies.get(COOKIE)
+        pending=request.cookies.get(INDIVIDUAL_PENDING)
+        if request.args or not valid_individual_pending(ticket,pending):
+            return private(("Permintaan muat turun tamat atau tidak sah. Kembali ke Sediakan RPH.",403))
+        verdict=access()
+        if verdict!=200:
+            return private(("Akses RPH belum disahkan.",verdict))
+        from web import bright_drive_client as drive
+        state=drive.preparation()
+        if state=="preparing":
+            return pending_page()
+        if state!="ready":
+            return private(("Fail belum tersedia. Sila kembali dan cuba kemudian.",503))
+        try:
+            data=individual_member(drive.read_archive())
+        except (ValueError,OSError,BadZipFile,RuntimeError,NotImplementedError):
+            return private(("Fail asal tidak dapat disahkan.",503))
+        # Source integrity is not permission. Re-read authoritative paid
+        # scope and session after extraction, and never extend pending TTL.
+        verdict=access()
+        if verdict!=200:
+            return private(("Akses RPH belum disahkan.",verdict))
+        if not valid_individual_pending(ticket,pending):
+            return private(("Permintaan muat turun tamat. Kembali ke Sediakan RPH.",403))
+        response=private(send_file(BytesIO(data),
+            mimetype="application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            as_attachment=True,download_name=INDIVIDUAL_FILENAME,conditional=False,etag=False))
+        response.delete_cookie(INDIVIDUAL_PENDING,path="/",secure=True,httponly=True,samesite="Strict")
         return response
 
     @app.get(ROOT + "/session")
@@ -182,6 +335,8 @@ def install(app):
         response = private(redirect("/", code=303))
         response.delete_cookie(COOKIE, path="/", secure=True, httponly=True, samesite="Strict")
         response.delete_cookie(SIGNOUT_CSRF, path="/", secure=True, httponly=True, samesite="Strict")
+        response.delete_cookie(INDIVIDUAL_CSRF, path="/", secure=True, httponly=True, samesite="Strict")
+        response.delete_cookie(INDIVIDUAL_PENDING, path="/", secure=True, httponly=True, samesite="Strict")
         return response
 
     # The home page and native menu route both call the existing "preview"
@@ -218,10 +373,15 @@ def install(app):
                             or any(len(request.args.getlist(k))!=1 or len(request.args[k])>300 for k in request.args)):
                             return private(("Pilihan katalog tidak sah.",400))
                         rph_query = dict(request.args)
-                    workspace = render_workspace(page, context, csrf, request.path.rstrip("/") or "/", ROOT + "/logout", rph_query)
+                    rph_csrf = secrets.token_urlsafe(32) if (rph_query is not None
+                        and individual_enabled(os.environ) and context["rakan_pembangun"] is True) else None
+                    workspace = render_workspace(page, context, csrf, request.path.rstrip("/") or "/", ROOT + "/logout", rph_query, rph_csrf)
+
                 except (ValueError, KeyError, TypeError):
                     return private(("Ruang Guru sandaran belum dapat dipaparkan. Cuba semula.", 503))
                 response.set_data(workspace)
+                if rph_csrf:
+                    response.set_cookie(INDIVIDUAL_CSRF,rph_csrf,max_age=300,secure=True,httponly=True,samesite="Strict",path="/")
                 response.set_cookie(SIGNOUT_CSRF, csrf, max_age=300, secure=True,
                                     httponly=True, samesite="Strict", path="/")
                 response.headers["Content-Security-Policy"] = (
