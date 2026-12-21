@@ -151,5 +151,162 @@ class TestOwnerWeb(unittest.TestCase):
 
 
 
+class TestBackupOwnerMainIntegration(unittest.TestCase):
+    """The pilot does not become a substitute account or entitlement adapter."""
+    def setUp(self):
+        import web_v1_backup_main_owner as main
+        self.main=main
+        self.env={**ENV,"CIKGULAJU_D1_OWNER_MAIN_PILOT":"1"}
+        self.ticket="t"*43
+        self.digest=hashlib.sha256(self.ticket.encode("ascii")).hexdigest()
+        self.app=Flask(__name__)
+        @self.app.get("/", endpoint="preview")
+        def preview():
+            return '<!doctype html><html><body><p>Portal asal</p></body></html>'
+        @self.app.get("/menu/<name>")
+        def menu(name):
+            return self.app.view_functions["preview"]()
+        @self.app.get("/legacy-protected")
+        def protected():
+            # Existing normal route would require its own verified signed ticket.
+            from web_v1_sessions import verify_session_ticket
+            uid=verify_session_ticket(routes.request.cookies.get("cikgulaju_web_v1_session"),SECRET)
+            return ("legacy protected",200) if uid else ("",401)
+        self.app.register_blueprint(routes.bp)
+        main.install(self.app)
+        self.client=self.app.test_client()
+        self.client.set_cookie(main.COOKIE,self.ticket,domain="cikgulaju-web.onrender.com",secure=True)
+        self.status=main.ROOT+"/session"
+        self.logout=main.ROOT+"/logout"
+
+    def test_main_owner_flag_defaults_closed_and_public_shell_unchanged(self):
+        with patch.dict(os.environ,ENV,clear=True),patch.object(self.main,"broker_call") as call:
+            response=self.client.get("/",base_url=ORIGIN)
+            self.assertEqual(response.status_code,200)
+            self.assertEqual(response.data,b'<!doctype html><html><body><p>Portal asal</p></body></html>')
+            self.assertEqual(self.client.get(self.status,base_url=ORIGIN).status_code,404)
+            self.assertFalse(call.called)
+        public=self.app.test_client()
+        with patch.dict(os.environ,self.env,clear=True),patch.object(self.main,"broker_call") as call:
+            self.assertNotIn(b'backup-owner-main-status',public.get("/",base_url=ORIGIN).data)
+            self.assertEqual(public.get(self.status,base_url=ORIGIN).status_code,401)
+            self.assertFalse(call.called)
+
+    def test_owner_d1_proof_on_same_main_and_menu_shell_never_grants_legacy_access(self):
+        with patch.dict(os.environ,self.env,clear=True),patch.object(self.main,"broker_call",return_value={"subject":"100"}) as call:
+            for path in ("/","/menu/panduan"):
+                response=self.client.get(path,base_url=ORIGIN)
+                self.assertIn(b'Portal asal',response.data)
+                self.assertIn(b'Sesi sandaran pemilik disahkan',response.data)
+                self.assertIn(b'Log keluar sesi sandaran',response.data)
+                self.assertNotIn('cikgulaju_web_v1_session',' '.join(response.headers.getlist('Set-Cookie')))
+                self.assertEqual(response.headers["Cache-Control"],"no-store, private")
+            response=self.client.get(self.status,base_url=ORIGIN)
+            self.assertEqual(response.status_code,200)
+            snapshot=response.get_json()
+            self.assertTrue(snapshot["authenticated"])
+            self.assertTrue(snapshot["main_shell_only"])
+            self.assertFalse(snapshot["legacy_account_session_issued"])
+            self.assertFalse(snapshot["rakan_download_available"])
+            self.assertFalse(snapshot["subscription_download_available"])
+            self.assertFalse(snapshot["zip_quota_verified"])
+            self.assertIsNone(snapshot["zip_daily_remaining"])
+            self.assertNotIn("subject",snapshot)
+            self.assertNotIn("telegram_user_id",snapshot)
+            self.assertNotIn("email",snapshot)
+            self.assertEqual(self.client.get("/legacy-protected",base_url=ORIGIN).status_code,401)
+            for call_arg in call.call_args_list:
+                self.assertEqual(call_arg.args[:2],("authorize",{"session":self.digest,"scope":"app-login"}))
+
+    def test_revoked_wrong_owner_broker_outage_no_fallback(self):
+        with patch.dict(os.environ,self.env,clear=True):
+            for result in (False,{"subject":"200"},None,{"subject":100}):
+                with self.subTest(result=result),patch.object(self.main,"broker_call",return_value=result):
+                    status=self.client.get(self.status,base_url=ORIGIN)
+                    self.assertIn(status.status_code,(401,503))
+                    self.assertFalse(status.get_json()["authenticated"])
+                    self.assertNotIn(b'Sesi sandaran pemilik disahkan',self.client.get("/",base_url=ORIGIN).data)
+            with patch.object(self.main,"broker_call",side_effect=OSError):
+                self.assertEqual(self.client.get(self.status,base_url=ORIGIN).status_code,503)
+                response=self.client.get("/",base_url=ORIGIN)
+                self.assertIn(b'backup-owner-main-unavailable',response.data)
+                self.assertNotIn(b'Sesi sandaran pemilik disahkan',response.data)
+            self.assertEqual(self.client.get("/legacy-protected",base_url=ORIGIN).status_code,401)
+
+    def test_signout_csrf_revoke_and_replay_denied(self):
+        active=True
+        def broker(op,data,env):
+            nonlocal active
+            self.assertEqual(data["session"],self.digest)
+            if op=="authorize":
+                self.assertEqual(data["scope"],"app-login")
+                return {"subject":"100"} if active else False
+            self.assertEqual(op,"signout")
+            active=False
+            return True
+        with patch.dict(os.environ,self.env,clear=True),patch.object(self.main,"broker_call",side_effect=broker) as call:
+            self.client.get("/",base_url=ORIGIN)
+            csrf=self.client.get_cookie(self.main.SIGNOUT_CSRF,domain="cikgulaju-web.onrender.com").value
+            initial_calls=call.call_count
+            for origin,value in (("https://other.invalid",csrf),(ORIGIN,"wrong")):
+                response=self.client.post(self.logout,base_url=ORIGIN,data={"csrf":value},headers={"Origin":origin})
+                self.assertEqual(response.status_code,403)
+            self.assertEqual(call.call_count,initial_calls)
+            response=self.client.post(self.logout,base_url=ORIGIN,data={"csrf":csrf},headers={"Origin":ORIGIN})
+            self.assertEqual(response.status_code,303)
+            self.assertEqual(response.headers["Location"],"/")
+            self.assertFalse(active)
+            self.assertIsNone(self.client.get_cookie(self.main.COOKIE,domain="cikgulaju-web.onrender.com"))
+            self.assertIsNone(self.client.get_cookie(self.main.SIGNOUT_CSRF,domain="cikgulaju-web.onrender.com"))
+            # Replay stolen former ticket cannot pass broker after signout.
+            self.client.set_cookie(self.main.COOKIE,self.ticket,domain="cikgulaju-web.onrender.com",secure=True)
+            self.assertEqual(self.client.get(self.status,base_url=ORIGIN).status_code,401)
+
+    def test_signout_not_claimed_when_broker_still_authorizes(self):
+        with patch.dict(os.environ,self.env,clear=True),patch.object(self.main,"broker_call",return_value={"subject":"100"}):
+            self.client.get("/",base_url=ORIGIN)
+            csrf=self.client.get_cookie(self.main.SIGNOUT_CSRF,domain="cikgulaju-web.onrender.com").value
+            result=self.client.post(self.logout,base_url=ORIGIN,data={"csrf":csrf},headers={"Origin":ORIGIN})
+            self.assertEqual(result.status_code,503)
+            self.assertIsNotNone(self.client.get_cookie(self.main.COOKIE,domain="cikgulaju-web.onrender.com"))
+
+
+    def test_owner_context_uses_existing_same_web_and_redacts_identity(self):
+        env={**self.env,"CIKGULAJU_D1_OWNER_CONTEXT_PILOT":"1"}
+        good={"subject":"100","rakan_pembangun":True,"subscription_known":True,
+              "subscription_expires_at":None,"subscription_active":False,
+              "free_remaining":7,"zip_daily_remaining":None}
+        with patch.dict(os.environ,env,clear=True),patch.object(self.main,"broker_call",return_value=good) as call:
+            public=self.app.test_client()
+            self.assertEqual(public.get(self.status,base_url=ORIGIN).status_code,401)
+            self.assertFalse(call.called)
+            response=self.client.get(self.status,base_url=ORIGIN)
+            self.assertEqual(response.status_code,200)
+            got=response.get_json()
+            self.assertTrue(got["account_context_verified"])
+            self.assertTrue(got["rakan_pembangun"])
+            self.assertEqual(got["free_remaining"],7)
+            self.assertFalse(got["rakan_download_available"])
+            self.assertIsNone(got["zip_daily_remaining"])
+            self.assertNotIn("subject",got)
+            self.assertNotIn("session",got)
+            self.assertEqual(response.headers["Cache-Control"],"no-store, private")
+            shell=self.client.get("/",base_url=ORIGIN)
+            self.assertIn(b'Portal asal',shell.data)
+            self.assertIn(b'Rakan Pembangun',shell.data)
+            self.assertIn(b'Belum disahkan',shell.data)
+            self.assertEqual(self.client.get("/legacy-protected",base_url=ORIGIN).status_code,401)
+            for invoked in call.call_args_list:
+                self.assertEqual(invoked.args[:2],("account-context",{"session":self.digest}))
+        for result,status in ((False,401),({**good,"subject":"200"},503),
+                              ({**good,"zip_daily_remaining":5},503),
+                              ({**good,"free_remaining":True},503)):
+            with patch.dict(os.environ,env,clear=True),patch.object(self.main,"broker_call",return_value=result) as call:
+                self.assertEqual(self.client.get(self.status,base_url=ORIGIN).status_code,status)
+                self.assertEqual(call.call_count,1)
+                self.assertEqual(call.call_args.args[:2],("account-context",{"session":self.digest}))
+
+
+
 if __name__ == "__main__":
     unittest.main()
