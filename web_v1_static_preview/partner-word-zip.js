@@ -334,20 +334,31 @@ function brightDriveURL(url,data,identity){
     if(r.status===403){await setupSale(card,selection,pack);return;}
     if(!r.ok)return;
     const d=await r.json();
-    if(d.available!==true||d.word_count!==pack[0]||!card.isConnected)return;
+    if((d.available!==true&&!(identity==="kp2027/1/ENGLISH_SK_KP2027_V2"&&d.preparation_available===true))||d.word_count!==pack[0]||!card.isConnected)return;
     if(catalogStatus)catalogStatus.textContent="Set RPH dipilih.";
     if(staticNotice)staticNotice.textContent="Set ZIP ini termasuk dalam akses Rakan Pembangun.";
     const info=document.createElement("p");
     info.setAttribute("role","status");
-    info.textContent="Tersedia untuk Rakan Pembangun. Tiada caj tambahan.";
+    info.textContent=d.available===true?"Tersedia untuk Rakan Pembangun. Tiada caj tambahan.":"Fail asal akan disediakan apabila anda menekan Muat Turun.";
     const btn=document.createElement("button");
     btn.type="button";btn.textContent="Muat Turun";btn.setAttribute("data-zip-download","");
     btn.addEventListener("click",async ()=>{
      if(catalogueBusy||!card.isConnected)return;
      catalogueBusy=true;btn.disabled=true;
      try{
-      const response=await fetch(api,{...opts,method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({...selection,layout:"tahun-unit"})});
-      const received=await response.json();
+      let response,received;
+      const deadline=Date.now()+100000;
+      do {
+       response=await fetch(api,{...opts,method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({...selection,layout:"tahun-unit"})});
+       received=await response.json();
+       if(response.status!==202)break;
+       if(identity!=="kp2027/1/ENGLISH_SK_KP2027_V2"||received.preparing!==true)throw Error("Status penyediaan tidak sah.");
+       if(!card.isConnected)return;
+       info.textContent="Sedang menyediakan fail asal. Tunggu sebentar, muat turun akan bermula automatik.";
+       await new Promise(resolve=>setTimeout(resolve,3000));
+       if(!card.isConnected)return;
+      }while(Date.now()<deadline);
+      if(response.status===202)throw Error("Fail mengambil masa lebih lama. Sila cuba lagi kemudian.");
       if(!card.isConnected)return;
       if(!response.ok)throw Error(received.error||"ZIP belum tersedia.");
       const url=new URL(received.url);
