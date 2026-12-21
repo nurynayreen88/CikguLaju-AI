@@ -271,14 +271,14 @@ def _choice(name,label,choices,current,previous):
     options='<option value="">Pilih '+escape(label.lower())+'</option>'+''.join(_option(k,v,current) for k,v in choices.items())
     return _form("".join(_hidden(k,v) for k,v in previous.items())+_select(name,label,options)+'<button type="submit">Pilih '+escape(label.lower())+'</button>')
 
-def render_catalogue(query=None, loader=load_bank):
+def render_catalogue(query=None, loader=load_bank, individual_csrf=None):
     """Only call inside verified owner context; no network/legacy auth."""
     q=_canonical_query({} if query is None else query)
     curriculum=q.get("curriculum","");stream=q.get("stream","");subject=q.get("subject","")
     year=q.get("year","");version=q.get("version","");unit=q.get("unit","");lesson=q.get("lesson","")
     html=['<section class="app-view" id="view-backup-rph"><h2>Sediakan RPH</h2>',
           '<p>Semak katalog PdP sedia ada melalui sumber tempatan sedia ada. Tiada sambungan Supabase digunakan. '
-          'Fail Word/PDF belum boleh dimuat turun melalui sandaran.</p>']
+          +('Hanya Word asal PdP 001 Bright Minds boleh diuji oleh pemilik yang telah disahkan; fail lain belum disambungkan.</p>' if individual_csrf else 'Fail Word/PDF belum boleh dimuat turun melalui sandaran.</p>')]
     def done(message=None):
         if message:html.append('<p class="notice">'+escape(message)+'</p>')
         return "".join(html)+"</section>"
@@ -335,5 +335,12 @@ def render_catalogue(query=None, loader=load_bank):
     html.append('<section class="rph-guide"><h3>'+escape(f'PdP {selected["no"]:03d} — {selected["title"]}')+'</h3><p><strong>Unit/Tajuk:</strong> '+escape(selected["unit"])+'</p>')
     if selected["sp"]:html.append('<p><strong>Standard Pembelajaran:</strong> '+escape(selected["sp"])+'</p>')
     if selected["reference"]:html.append('<p><strong>Rujukan:</strong> '+escape(selected["reference"])+'</p>')
-    html.append('<p><strong>Status:</strong> '+escape(selected["status"])+'</p><button type="button" disabled>Muat turun Word</button> <button type="button" disabled>Muat turun PDF</button></section>')
+    word='<button type="button" disabled>Muat turun Word</button>'
+    status=selected["status"]
+    if (bank=="kp27-en-y1-bright" and selected["no"]==1
+            and isinstance(individual_csrf,str) and re.fullmatch(r"[A-Za-z0-9_-]{43}",individual_csrf)):
+        status="Word asal tersedia untuk ujian akses pemilik; pengesahan dibuat apabila diminta."
+        word=('<form method="post" action="/api/auth/backup-owner/individual-rph">'
+              +_hidden("csrf",individual_csrf)+'<button type="submit">Muat turun Word</button></form>')
+    html.append('<p><strong>Status:</strong> '+escape(status)+'</p>'+word+' <button type="button" disabled>Muat turun PDF</button></section>')
     return done()
