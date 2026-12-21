@@ -475,7 +475,12 @@ def make_blueprint():
                 request.cookies.get(COOKIE), conf.get("CIKGULAJU_WEB_SESSION_SECRET"), request.args["token"]
             ):
                 return jsonify(error="Pautan tamat atau bukan daripada sesi ini."), 403
-            return send_file(BytesIO(_bright_drive.read_archive()), mimetype="application/zip",
+            data = _bright_drive.read_archive()
+            # A routed cache miss must not extend the short signed link lifetime.
+            if not _bright_drive.valid(request.cookies.get(COOKIE),
+                    conf.get("CIKGULAJU_WEB_SESSION_SECRET"), request.args["token"]):
+                return jsonify(error="Pautan tamat atau bukan daripada sesi ini."), 403
+            return send_file(BytesIO(data), mimetype="application/zip",
                 as_attachment=True, download_name=_bright_drive.FILENAME, conditional=False, etag=False)
         except (ValueError, OSError, KeyError, TypeError):
             return jsonify(error="ZIP Bright Minds belum tersedia."), 503
@@ -504,7 +509,21 @@ def make_blueprint():
         if not isinstance(config, dict) or config.get("account_backend") != "supabase":
             return jsonify(error="ZIP Word belum tersedia."), 503
         try:
-            ready = pack_ready(config, selection)
+            if selection == _bright_drive.SELECTION and _bright_drive.enabled():
+                state = _bright_drive.preparation(start=posting)
+                if not posting:
+                    # A catalogue preview must never wake or fetch the private relay.
+                    return jsonify(available=state=="ready",
+                                   preparation_available=state!="unavailable",
+                                   word_count=pack[2], archive_bytes=_bright_drive.SIZE,
+                                   teacher_guide=True)
+                if state=="preparing":
+                    return jsonify(preparing=True),202
+                if state!="ready":
+                    return jsonify(error="Fail sedang tidak tersedia. Sila cuba lagi kemudian."),503
+                ready=True
+            else:
+                ready = pack_ready(config, selection)
             if not ready:
                 return (jsonify(error="Bank RPH belum tersedia."), 404) if posting else jsonify(available=False)
             if not posting:
