@@ -271,5 +271,42 @@ class TestBackupOwnerMainIntegration(unittest.TestCase):
             self.assertIsNotNone(self.client.get_cookie(self.main.COOKIE,domain="cikgulaju-web.onrender.com"))
 
 
+    def test_owner_context_uses_existing_same_web_and_redacts_identity(self):
+        env={**self.env,"CIKGULAJU_D1_OWNER_CONTEXT_PILOT":"1"}
+        good={"subject":"100","rakan_pembangun":True,"subscription_known":True,
+              "subscription_expires_at":None,"subscription_active":False,
+              "free_remaining":7,"zip_daily_remaining":None}
+        with patch.dict(os.environ,env,clear=True),patch.object(self.main,"broker_call",return_value=good) as call:
+            public=self.app.test_client()
+            self.assertEqual(public.get(self.status,base_url=ORIGIN).status_code,401)
+            self.assertFalse(call.called)
+            response=self.client.get(self.status,base_url=ORIGIN)
+            self.assertEqual(response.status_code,200)
+            got=response.get_json()
+            self.assertTrue(got["account_context_verified"])
+            self.assertTrue(got["rakan_pembangun"])
+            self.assertEqual(got["free_remaining"],7)
+            self.assertFalse(got["rakan_download_available"])
+            self.assertIsNone(got["zip_daily_remaining"])
+            self.assertNotIn("subject",got)
+            self.assertNotIn("session",got)
+            self.assertEqual(response.headers["Cache-Control"],"no-store, private")
+            shell=self.client.get("/",base_url=ORIGIN)
+            self.assertIn(b'Portal asal',shell.data)
+            self.assertIn(b'Rakan Pembangun',shell.data)
+            self.assertIn(b'Belum disahkan',shell.data)
+            self.assertEqual(self.client.get("/legacy-protected",base_url=ORIGIN).status_code,401)
+            for invoked in call.call_args_list:
+                self.assertEqual(invoked.args[:2],("account-context",{"session":self.digest}))
+        for result,status in ((False,401),({**good,"subject":"200"},503),
+                              ({**good,"zip_daily_remaining":5},503),
+                              ({**good,"free_remaining":True},503)):
+            with patch.dict(os.environ,env,clear=True),patch.object(self.main,"broker_call",return_value=result) as call:
+                self.assertEqual(self.client.get(self.status,base_url=ORIGIN).status_code,status)
+                self.assertEqual(call.call_count,1)
+                self.assertEqual(call.call_args.args[:2],("account-context",{"session":self.digest}))
+
+
+
 if __name__ == "__main__":
     unittest.main()
