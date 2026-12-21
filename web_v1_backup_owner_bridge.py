@@ -31,7 +31,7 @@ def broker_call(op, data, env):
     secret=env.get('CIKGULAJU_D1_AUTH_APP_SECRET','')
     if env.get('CIKGULAJU_D1_OWNER_PILOT')!='1' or not HEX.fullmatch(secret):
         raise RuntimeError('Pilot disabled')
-    if op not in ('telegram-owner','authorize','signout'):
+    if op not in ('telegram-owner','authorize','signout','account-context'):
         raise ValueError('Invalid broker operation')
     # Identify this owned server-side client (Cloudflare rejects the default urllib UA).
     req=Request(BROKER+'/'+op,data=json.dumps(data,separators=(',',':')).encode(),headers={'Authorization':'Bearer '+secret,'Content-Type':'application/json','User-Agent':'CikguLaju-AuthBridge/1.0 (+https://cikgulaju-web.onrender.com)'},method='POST')
@@ -61,3 +61,4 @@ def authorize(session,env,call=broker_call):
     if not ID.fullmatch(owner): return False
     result=call('authorize',{'session':hashlib.sha256(session.encode('ascii')).hexdigest(),'scope':'app-login'},env)
     return isinstance(result,dict) and result.get('subject')==owner
+
