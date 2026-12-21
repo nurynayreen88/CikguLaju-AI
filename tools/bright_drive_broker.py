@@ -167,11 +167,18 @@ _SALE_CONNECT_TIMEOUT=3.0
 _SALE_OAUTH_READ_TIMEOUT=6.0
 _SALE_DRIVE_READ_TIMEOUT=8.0
 _SALE_MIN_RETRY_BUDGET=10.0
+_SALE_WARM_BUDGET=64.0
+_SALE_WARM_DRIVE_READ_TIMEOUT=40.0
+_SALE_WARM_TTL=300.0
+_SALE_WARM_RETRY_AFTER=12
+_SALE_WARM_FAILURE_BACKOFF=60.0
 _sale_lock=Lock()
+_sale_recent_verified=None  # Staging worker memory only; never written to disk.
+_sale_warm_retry_at=0.0
 
-def _sale_archive(trace=None):
+def _sale_archive(trace=None,*,warming=False):
     # On-demand only, after worker fork. No ZIP cache, partial response, or cross-scope credential.
-    deadline=_sale_time.monotonic()+_SALE_BUDGET
+    deadline=_sale_time.monotonic()+(_SALE_WARM_BUDGET if warming else _SALE_BUDGET)
     def phase(name,attempt=None):
         if trace is None:
             return
@@ -214,15 +221,15 @@ def _sale_archive(trace=None):
         raise ValueError("Drive access unavailable")
     file=bytearray()
     sha=hashlib.sha256()
-    for attempt in (1,2):
+    for attempt in ((1,) if warming else (1,2)):
         phase("drive_headers",attempt)
         try:
             response=requests.get(_DRIVE+_SALE_DRIVE_ID,params={"alt":"media"},headers={
                "Authorization":"Bearer "+cred.token,"Accept-Encoding":"identity"},
-               stream=True,timeout=timeouts(_SALE_DRIVE_READ_TIMEOUT),allow_redirects=False)
+               stream=True,timeout=timeouts(_SALE_WARM_DRIVE_READ_TIMEOUT if warming else _SALE_DRIVE_READ_TIMEOUT),allow_redirects=False)
         except (requests.exceptions.ConnectTimeout,requests.exceptions.ReadTimeout):
             # Retry only a quick opening failure, before exposing a Response or reading bytes.
-            if attempt!=1 or remaining()<_SALE_MIN_RETRY_BUDGET:
+            if warming or attempt!=1 or remaining()<_SALE_MIN_RETRY_BUDGET:
                 raise
             continue
         with response as r:
@@ -249,6 +256,81 @@ def _sale_archive(trace=None):
         raise ValueError("Unexpected archive")
     return bytes(file)
 
+def _sale_warm_enabled(env):
+    return (env.get("RENDER_SERVICE_NAME")=="cikgulaju-web-v1-api-test"
+            and env.get("CIKGULAJU_BRIGHT_SALE_EPHEMERAL_CACHE_ENABLED")=="yes")
+
+
+def _sale_cached(now):
+    value=_sale_recent_verified
+    if value is None or now>=value[0]:
+        return None
+    return value[1]
+
+
+def _sale_fill_staging_warm_once():
+    # Exactly one authorized post-fork fill per worker. No Flask request context, retry timer or disk.
+    global _sale_recent_verified,_sale_warm_retry_at
+    trace={"phase":"start","bytes":0,"attempts":0}
+    started=_sale_time.monotonic()
+    try:
+        body=_sale_archive(trace,warming=True)
+        _sale_recent_verified=(_sale_time.monotonic()+_SALE_WARM_TTL,body)
+        _sale_warm_retry_at=0.0
+        _log.info("BRIGHT_SALE_WARM_READY elapsed_ms=%d bytes=%d drive_attempts=%d",
+                  int((_sale_time.monotonic()-started)*1000),len(body),trace["attempts"])
+    except Exception as exc:
+        _sale_recent_verified=None
+        _sale_warm_retry_at=_sale_time.monotonic()+_SALE_WARM_FAILURE_BACKOFF
+        _log.warning("BRIGHT_SALE_WARM_UNAVAILABLE phase=%s elapsed_ms=%d bytes=%d drive_attempts=%d class=%s",
+                     trace["phase"],int((_sale_time.monotonic()-started)*1000),trace["bytes"],trace["attempts"],type(exc).__name__)
+    finally:
+        _sale_lock.release()
+
+
+def _sale_staging_warm_response():
+    global _sale_recent_verified,_sale_warm_retry_at
+
+    def pending(seconds):
+        return Response(status=503,headers={"Retry-After":str(seconds),"Cache-Control":"private, no-store"})
+
+    def available(body):
+        _log.info("BRIGHT_SALE_WARM_HIT bytes=%d drive_attempts=0",len(body))
+        return Response(body,mimetype="application/zip",headers={
+            "Cache-Control":"private, no-store",
+            "Content-Length":str(_SALE_SIZE),
+            "X-Archive-SHA256":_SALE_SHA,
+            "X-Content-Type-Options":"nosniff",
+            "X-Robots-Tag":"noindex, nofollow",
+        })
+
+    body=_sale_cached(_sale_time.monotonic())
+    if body is not None:
+        return available(body)
+    if not _sale_lock.acquire(blocking=False):
+        return pending(_SALE_WARM_RETRY_AFTER)
+    launched=False
+    try:
+        now=_sale_time.monotonic()
+        body=_sale_cached(now)
+        if body is not None:
+            return available(body)
+        _sale_recent_verified=None
+        if now<_sale_warm_retry_at:
+            return pending(max(1,int(_sale_warm_retry_at-now+.999)))
+        try:
+            Thread(target=_sale_fill_staging_warm_once,name="bright-minds-sale-warm",daemon=True).start()
+            launched=True
+        except RuntimeError:
+            _sale_warm_retry_at=_sale_time.monotonic()+_SALE_WARM_FAILURE_BACKOFF
+            _log.warning("BRIGHT_SALE_WARM_START_UNAVAILABLE")
+            return pending(int(_SALE_WARM_FAILURE_BACKOFF))
+        return pending(_SALE_WARM_RETRY_AFTER)
+    finally:
+        if not launched:
+            _sale_lock.release()
+
+
 @bp.post("/internal/bright-minds-sale")
 def sale_payload():
     # Separate route-specific secret, not the old relay secret. Fail closed by default.
@@ -262,6 +344,8 @@ def sale_payload():
             or request.query_string or request.headers.get("Transfer-Encoding")
             or request.content_length not in (None,0)):
         return Response(status=404)
+    if _sale_warm_enabled(os.environ):
+        return _sale_staging_warm_response()
     if not _sale_lock.acquire(blocking=False):
         return Response(status=503,headers={"Retry-After":"20","Cache-Control":"private, no-store"})
     trace={"phase":"start","bytes":0,"attempts":0}
