@@ -101,6 +101,10 @@ install_email_auth_ui(app)
 from web_v1_backup_owner_routes import bp as backup_owner_bp
 app.register_blueprint(backup_owner_bp)
 
+# Separate opt-in owner-only status on the existing main Web shell.
+from web_v1_backup_main_owner import install as install_backup_main_owner
+install_backup_main_owner(app)
+
 # Isolated KP2027 Year-1 Mathematics pilot; disabled by default and server-verified.
 from web.kp2027_math_canary_web import create_blueprint as create_kp2027_math_pilot
 app.register_blueprint(create_kp2027_math_pilot())
