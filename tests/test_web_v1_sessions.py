@@ -71,7 +71,7 @@ class WebSessionTests(unittest.TestCase):
             issue_session_ticket(12345, SECRET, remember=1)
 
 
-import hashlib, hmac, os, time, unittest
+import hashlib, hmac, os, re, time, unittest
 from unittest.mock import patch
 from flask import Flask
 import web_v1_backup_owner_routes as routes
@@ -84,6 +84,36 @@ class TestOwnerWeb(unittest.TestCase):
     def test_disabled_default_and_ambiguous_admin(self):
         with patch.dict(os.environ,{},clear=True):self.assertEqual(self.c.get('/log-masuk-semula',base_url=ORIGIN).status_code,404)
         with patch.dict(os.environ,{**ENV,'CIKGULAJU_WEB_ADMIN_IDS':'100,200'},clear=True):self.assertEqual(self.c.get('/log-masuk-semula',base_url=ORIGIN).status_code,404)
+    def test_owner_widget_csp_nonce_is_fresh_and_route_scoped(self):
+        with patch.dict(os.environ,ENV,clear=True):
+            first=self.c.get('/log-masuk-semula',base_url=ORIGIN)
+            self.assertEqual(first.status_code,200)
+            policy=first.headers['Content-Security-Policy']
+            scripts=next(p.strip().split() for p in policy.split(';') if p.strip().startswith('script-src '))
+            nonce=re.fullmatch(r"'nonce-([A-Za-z0-9_-]{43})'",scripts[1]).group(1)
+            self.assertIn("'unsafe-eval'",scripts)
+            self.assertNotIn("'unsafe-inline'",scripts)
+            self.assertEqual(set(scripts[2:]),{"'unsafe-eval'","https://telegram.org","https://oauth.telegram.org"})
+            self.assertEqual(first.data.count(('<script nonce="'+nonce+'">').encode('ascii')),1)
+            self.assertNotIn(b'<script>',first.data)
+            self.assertIn(b'src="https://telegram.org/js/telegram-widget.js?22"',first.data)
+            self.assertIn(b'data-onauth="onTelegramAuth(user)"',first.data)
+            csrf=self.c.get_cookie(routes.CSRF,domain='cikgulaju-web.onrender.com').value
+            self.assertNotEqual(nonce,csrf)
+            self.assertIn(("'X-CikguLaju-Challenge':'"+csrf+"'").encode('ascii'),first.data)
+            second=self.c.get('/log-masuk-semula',base_url=ORIGIN)
+            self.assertNotIn("'nonce-"+nonce+"'",second.headers['Content-Security-Policy'])
+            self.assertEqual(second.headers['Cross-Origin-Opener-Policy'],'same-origin-allow-popups')
+            self.assertEqual(second.headers['Cache-Control'],'no-store')
+            self.assertIn("frame-ancestors 'none'",policy)
+            self.assertIn("base-uri 'none'",policy)
+            with patch.object(routes,'authorize',return_value=False):
+                status=self.c.get('/log-masuk-semula/status',base_url=ORIGIN)
+                self.assertEqual(status.status_code,401)
+                self.assertNotIn("'unsafe-eval'",status.headers.get('Content-Security-Policy',''))
+            callback=self.c.post('/log-masuk-semula/telegram',base_url=ORIGIN,json={})
+            self.assertEqual(callback.status_code,403)
+            self.assertNotIn("'unsafe-eval'",callback.headers.get('Content-Security-Policy',''))
     def test_owner_route_requires_bound_same_origin_challenge(self):
         with patch.dict(os.environ,ENV,clear=True),patch.object(routes,'login',return_value='a'*43) as login,patch.object(routes,'authorize',return_value=True):
             r=self.c.get('/log-masuk-semula',base_url=ORIGIN)
