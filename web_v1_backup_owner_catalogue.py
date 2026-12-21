@@ -63,13 +63,50 @@ def _approved_preview(source):
                       r["learning_standard"]["code"])
                  for n,r in sorted(source.inventory().items()) if source.released(n))
 
+# Exact expanded-activity source locks used by the native BM premium source.
+# Validate the same metadata parity here without importing its Word renderer.
+_BM_EXPANDED_PINS=(
+    ("001_003","06bd6245bccd5a9a586865c2f3056509fbcd4bcb"),
+    ("004_016","ddcfff2fe2ce5051e9b9284fa995e2261c8d6c62"),
+    ("017_033","31fa7add3df5fd974ba88a3d50c6c813701e1173"),
+    ("034_067","54dcafba4ab10424942746731e04094edc74009c"),
+    ("068_100","b81f6389c60c02a4d6219b36a4e9347edb3c2a20"),
+    ("101_129","b319bf284dd4808c82211c352161ccd8c5bd1264"),
+    ("130_152","e5ff32f12a6bc620a4dae72e7443c0f997e73917"),
+    ("153_178","6d18fde4c28e2cfcee894af121710455fc3e3c80"),
+)
+
+def _bm_expanded_ids(candidate,items):
+    by_number={row["no"]:row for row in items}
+    if len(by_number)!=len(items) or set(by_number)!=set(range(1,179)):
+        raise ValueError("Bank tema tidak lengkap")
+    result=[]
+    for span,pin in _BM_EXPANDED_PINS:
+        data=candidate.read_pinned("audits/kp2027_bm_expanded_activity_pdp"+span+"_20261204.json",pin)
+        first,last=map(int,span.split("_"))
+        theme_pin=next((x[3] for x in candidate.SPECS if x[1]<=first<=last<=x[2]),None)
+        records=data["records"]
+        if (data["status"]!="DRAFT_NOT_FOR_PUBLICATION" or theme_pin is None or data["source_blob"]!=theme_pin
+            or [x["pdp"] for x in records]!=list(range(first,last+1))):
+            raise ValueError("Bank tema tidak sepadan")
+        for row in records:
+            n=row["pdp"]
+            source=by_number[n]
+            if (n in result or row["sp_code"]!=source["sp"] or row["title"]!=source["tajuk"]
+                or len(row["activities"])!=3 or not all(a["title"].strip() and 3<=len(a["steps"])<=5
+                         and all(step.strip() for step in a["steps"]) for a in row["activities"])):
+                raise ValueError("Aktiviti sumber tidak lengkap")
+            result.append(n)
+    if result!=list(range(1,179)):raise ValueError("Bank tema tidak lengkap")
+    return result
+
 def _bm_kp27():
     from web import kp2027_bm_rpt_aligned as source, kp2027_bm_rph_web as route
     if not source.ready():return ()
     if route.thematic_enabled():
-        from web import kp2027_bm_theme_candidate_20261204 as candidate, kp2027_bm_premium_candidate_20261204 as premium
+        from web import kp2027_bm_theme_candidate_20261204 as candidate
         items=candidate.candidate_catalogue()
-        if [x["no"] for x in items]!=list(premium.expanded()) or len(items)!=178:
+        if [x["no"] for x in items]!=_bm_expanded_ids(candidate,items) or len(items)!=178:
             raise ValueError("Bank tema tidak lengkap")
         return tuple(_row(x["no"],x["unit"],x["tajuk"]+" • "+x["skill"],
                           "Bank tema dalam sumber terkunci — muat turun belum disambungkan",x["sp"])
