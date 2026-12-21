@@ -157,24 +157,48 @@ def _start_legacy_preload_after_fork():
             return
         _preload_started=True
 
-# Add only to existing tools/bright_drive_broker.py, no changes to historical alias.
+# Bright new-sale relay only; the historical and Rakan downloads are independent.
 import time as _sale_time
-_SALE_DRIVE_ID="1TRJjaZkB2AVR91cMRngZlzfVaYo7yu6O"
-_SALE_SIZE=12765240
-_SALE_SHA="3e88571db9e8b8abc84a829e94865b2141961c81ff41b7eaaa20df53c4a4b15a"
+_SALE_DRIVE_ID="1RbMLvUOyUMUQm6gPW_eo3d6Y_PP7bN9G"
+_SALE_SIZE=8259286
+_SALE_SHA="e28792e640c355d124ab2a4a9c5a5598742fd586e5a644d93b5cc92a4587b7dd"
+_SALE_BUDGET=17.0
+_SALE_CONNECT_TIMEOUT=3.0
+_SALE_OAUTH_READ_TIMEOUT=6.0
+_SALE_DRIVE_READ_TIMEOUT=8.0
+_SALE_MIN_RETRY_BUDGET=10.0
 _sale_lock=Lock()
 
-def _sale_archive():
-    # No persistent ZIP cache. Verify full bytes before sending.
+def _sale_archive(trace=None):
+    # On-demand only, after worker fork. No ZIP cache, partial response, or cross-scope credential.
+    deadline=_sale_time.monotonic()+_SALE_BUDGET
+    def phase(name,attempt=None):
+        if trace is None:
+            return
+        trace["phase"]=name
+        if attempt is not None:
+            trace["attempts"]=attempt
+    def remaining():
+        budget=deadline-_sale_time.monotonic()
+        if budget<=0:
+            raise TimeoutError("sale archive deadline")
+        return budget
+    def timeouts(max_read):
+        budget=remaining()
+        if budget<1.0:
+            raise TimeoutError("sale network budget")
+        connect=min(_SALE_CONNECT_TIMEOUT,budget/3)
+        return connect,min(max_read,budget-connect)
+    phase("worker_import")
     from google.oauth2 import service_account
     from google.auth.transport.requests import Request
     import requests
-    deadline=_sale_time.monotonic()+35
+    phase("reader")
     with _READER.open("rb") as key:
         data=key.read(16385)
     if not 1<=len(data)<=16384:raise ValueError("Invalid credential length")
     info=json.loads(data)
-    if (info.get("type")!="service_account" or info.get("token_uri")!=_TOKEN
+    if (not isinstance(info,dict) or info.get("type")!="service_account" or info.get("token_uri")!=_TOKEN
             or info.get("client_email")!=os.environ.get("CIKGULAJU_DRIVE_READER_EMAIL")
             or info.get("universe_domain","googleapis.com")!="googleapis.com"):
         raise ValueError("Invalid Drive reader")
@@ -182,22 +206,45 @@ def _sale_archive():
     transport=Request()
     def auth(url,method="GET",body=None,headers=None,**kwargs):
         if url!=_TOKEN or method!="POST":raise ValueError("Untrusted token endpoint")
-        if _sale_time.monotonic()>=deadline:raise ValueError("Timed out")
-        kwargs.update(timeout=6,allow_redirects=False)
+        kwargs.update(timeout=timeouts(_SALE_OAUTH_READ_TIMEOUT),allow_redirects=False)
         return transport(url,method=method,body=body,headers=headers,**kwargs)
+    phase("oauth")
     cred.refresh(auth)
-    if not cred.valid:raise ValueError("Drive access unavailable")
+    if not cred.valid or not isinstance(cred.token,str) or not cred.token:
+        raise ValueError("Drive access unavailable")
     file=bytearray()
     sha=hashlib.sha256()
-    with requests.get(_DRIVE+_SALE_DRIVE_ID,params={"alt":"media"},headers={
-           "Authorization":"Bearer "+cred.token,"Accept-Encoding":"identity"},
-           stream=True,timeout=(6,10),allow_redirects=False) as r:
-        if r.status_code!=200:raise ValueError("Drive archive unavailable")
-        for block in r.iter_content(262144):
-            if _sale_time.monotonic()>=deadline:raise ValueError("Timed out")
-            if len(block)+len(file)>_SALE_SIZE:raise ValueError("Unexpected archive size")
-            file.extend(block)
-            sha.update(block)
+    for attempt in (1,2):
+        phase("drive_headers",attempt)
+        try:
+            response=requests.get(_DRIVE+_SALE_DRIVE_ID,params={"alt":"media"},headers={
+               "Authorization":"Bearer "+cred.token,"Accept-Encoding":"identity"},
+               stream=True,timeout=timeouts(_SALE_DRIVE_READ_TIMEOUT),allow_redirects=False)
+        except (requests.exceptions.ConnectTimeout,requests.exceptions.ReadTimeout):
+            # Retry only a quick opening failure, before exposing a Response or reading bytes.
+            if attempt!=1 or remaining()<_SALE_MIN_RETRY_BUDGET:
+                raise
+            continue
+        with response as r:
+            if r.status_code!=200 or r.headers.get("Content-Encoding","identity").lower()!="identity":
+                raise ValueError("Drive archive unavailable")
+            size=r.headers.get("Content-Length")
+            if size is not None and size!=str(_SALE_SIZE):
+                raise ValueError("Unexpected upstream size")
+            phase("drive_body")
+            remaining()
+            for block in r.iter_content(65536):
+                remaining()
+                if not isinstance(block,bytes) or len(block)+len(file)>_SALE_SIZE:
+                    raise ValueError("Unexpected archive size")
+                if block:
+                    file.extend(block)
+                    sha.update(block)
+                    if trace is not None:
+                        trace["bytes"]=len(file)
+        break
+    phase("verify")
+    remaining()
     if len(file)!=_SALE_SIZE or not hmac.compare_digest(sha.hexdigest(),_SALE_SHA):
         raise ValueError("Unexpected archive")
     return bytes(file)
@@ -217,14 +264,21 @@ def sale_payload():
         return Response(status=404)
     if not _sale_lock.acquire(blocking=False):
         return Response(status=503,headers={"Retry-After":"20","Cache-Control":"private, no-store"})
+    trace={"phase":"start","bytes":0,"attempts":0}
+    started=_sale_time.monotonic()
     try:
-        body=_sale_archive()
-    except Exception:  # No credential details in error response; Google refresh errors also fail closed.
+        body=_sale_archive(trace)
+    except Exception as exc:
+        _log.warning("BRIGHT_SALE_UNAVAILABLE phase=%s elapsed_ms=%d bytes=%d drive_attempts=%d class=%s",
+                     trace["phase"],int((_sale_time.monotonic()-started)*1000),trace["bytes"],trace["attempts"],type(exc).__name__)
         return Response(status=503,headers={"Retry-After":"20","Cache-Control":"private, no-store"})
     finally:
         _sale_lock.release()
+    _log.info("BRIGHT_SALE_READY elapsed_ms=%d bytes=%d drive_attempts=%d",
+              int((_sale_time.monotonic()-started)*1000),len(body),trace["attempts"])
     return Response(body,mimetype="application/zip",headers={
         "Cache-Control":"private, no-store",
+        "Content-Length":str(_SALE_SIZE),
         "X-Archive-SHA256":_SALE_SHA,
         "X-Content-Type-Options":"nosniff",
         "X-Robots-Tag":"noindex, nofollow",
