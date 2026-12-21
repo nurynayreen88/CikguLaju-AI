@@ -156,7 +156,7 @@ class TestBackupOwnerMainIntegration(unittest.TestCase):
     def setUp(self):
         import web_v1_backup_main_owner as main
         self.main=main
-        self.env={**ENV,"CIKGULAJU_D1_OWNER_MAIN_PILOT":"1"}
+        self.env={**ENV,"CIKGULAJU_D1_OWNER_MAIN_PILOT":"1","CIKGULAJU_D1_OWNER_CONTEXT_PILOT":"0"}
         self.ticket="t"*43
         self.digest=hashlib.sha256(self.ticket.encode("ascii")).hexdigest()
         self.app=Flask(__name__)
@@ -179,8 +179,8 @@ class TestBackupOwnerMainIntegration(unittest.TestCase):
         self.status=main.ROOT+"/session"
         self.logout=main.ROOT+"/logout"
 
-    def test_main_owner_flag_defaults_closed_and_public_shell_unchanged(self):
-        with patch.dict(os.environ,ENV,clear=True),patch.object(self.main,"broker_call") as call:
+    def test_main_owner_flag_explicitly_closed_and_public_shell_unchanged(self):
+        with patch.dict(os.environ,{**ENV,"CIKGULAJU_D1_OWNER_MAIN_PILOT":"0"},clear=True),patch.object(self.main,"broker_call") as call:
             response=self.client.get("/",base_url=ORIGIN)
             self.assertEqual(response.status_code,200)
             self.assertEqual(response.data,b'<!doctype html><html><body><p>Portal asal</p></body></html>')
@@ -305,6 +305,39 @@ class TestBackupOwnerMainIntegration(unittest.TestCase):
                 self.assertEqual(self.client.get(self.status,base_url=ORIGIN).status_code,status)
                 self.assertEqual(call.call_count,1)
                 self.assertEqual(call.call_args.args[:2],("account-context",{"session":self.digest}))
+
+
+
+    def test_existing_owner_opt_in_defaults_to_context_and_explicit_overrides(self):
+        good={"subject":"100","rakan_pembangun":True,"subscription_known":True,
+              "subscription_expires_at":None,"subscription_active":False,
+              "free_remaining":7,"zip_daily_remaining":None}
+        # Legacy owner pilot was the only flag configured in production.
+        # The optional flags need not be added; the main stage and context
+        # defaults are still conditional on the existing owner-only opt-in.
+        self.assertNotIn("CIKGULAJU_D1_OWNER_MAIN_PILOT",ENV)
+        self.assertNotIn("CIKGULAJU_D1_OWNER_CONTEXT_PILOT",ENV)
+        with patch.dict(os.environ,ENV,clear=True),patch.object(self.main,"broker_call",return_value=good) as call:
+            self.assertTrue(self.main.enabled(os.environ))
+            self.assertTrue(self.main.context_enabled(os.environ))
+            response=self.client.get(self.status,base_url=ORIGIN)
+            self.assertEqual(response.status_code,200)
+            self.assertTrue(response.get_json()["account_context_verified"])
+            self.assertFalse(response.get_json()["rakan_download_available"])
+            self.assertIsNone(response.get_json()["zip_daily_remaining"])
+            self.assertEqual(call.call_args.args[:2],("account-context",{"session":self.digest}))
+            self.assertEqual(self.client.get("/legacy-protected",base_url=ORIGIN).status_code,401)
+        for override in ({"CIKGULAJU_D1_OWNER_PILOT":"0"},
+                         {"CIKGULAJU_D1_OWNER_MAIN_PILOT":"0"},
+                         {"CIKGULAJU_D1_OWNER_MAIN_PILOT":""}):
+            with patch.dict(os.environ,{**ENV,**override},clear=True),patch.object(self.main,"broker_call") as call:
+                self.assertEqual(self.client.get(self.status,base_url=ORIGIN).status_code,404)
+                self.assertFalse(call.called)
+        with patch.dict(os.environ,{**ENV,"CIKGULAJU_D1_OWNER_CONTEXT_PILOT":"0"},clear=True),patch.object(self.main,"broker_call",return_value={"subject":"100"}) as call:
+            response=self.client.get(self.status,base_url=ORIGIN)
+            self.assertEqual(response.status_code,200)
+            self.assertNotIn("account_context_verified",response.get_json())
+            self.assertEqual(call.call_args.args[:2],("authorize",{"session":self.digest,"scope":"app-login"}))
 
 
 
