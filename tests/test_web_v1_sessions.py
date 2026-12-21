@@ -439,5 +439,79 @@ class TestBackupOwnerMainIntegration(unittest.TestCase):
 
 
 
+    def test_d1_owner_extended_exact_local_sources_and_verified_category(self):
+        from web_v1_backup_owner_catalogue import load_bank
+        from web import (kp2027_math_canary_web as math, kp2027_alam_private_web as alam,
+                         kp2027_pj_private_web as pj, kp2027_pj_30_single as pj30)
+        load_bank.cache_clear()
+        env={**self.env,"CIKGULAJU_D1_OWNER_CONTEXT_PILOT":"1",
+             "CIKGULAJU_KP2027_PI_Y1_RPH_ENABLED":"1",
+             "CIKGULAJU_KP2027_MORAL_Y1_RPH_ENABLED":"1",
+             "CIKGULAJU_KP2027_ARABIC_Y1_RPH_ENABLED":"1",
+             "CIKGULAJU_KP2027_BM_THEME_V1_ENABLED":"1",
+             "CIKGULAJU_KP2027_MATH_CANARY_ENABLED":"1",
+             "CIKGULAJU_KP2027_ALAM_CANARY_ENABLED":"1",
+             "CIKGULAJU_KP2027_PJ_PRIVATE_ENABLED":"1"}
+        good={"subject":"100","rakan_pembangun":True,"subscription_known":True,
+              "subscription_expires_at":None,"subscription_active":False,
+              "free_remaining":7,"zip_daily_remaining":None}
+        with patch.dict(os.environ,env,clear=True),patch.object(self.main,"broker_call",return_value=good) as broker, \
+             patch.object(math,"fetch_approved_catalog",side_effect=AssertionError("storage must not be called")), \
+             patch.object(alam,"fetch_approved_lessons",side_effect=AssertionError("storage must not be called")), \
+             patch.object(pj,"approved_inventory",side_effect=AssertionError("storage must not be called")), \
+             patch.object(pj30,"ready",side_effect=AssertionError("storage must not be called")):
+            path="/menu/sediakan-rph"
+            initial=self.client.get(path,base_url=ORIGIN)
+            self.assertEqual(initial.status_code,200)
+            self.assertIn(b'name="curriculum"',initial.data)
+            self.assertNotIn(b'name="stream"',initial.data)
+            self.assertNotIn(b'name="bank"',initial.data)
+            categories=self.client.get(path,base_url=ORIGIN,query_string={"curriculum":"kp2027","stream":"sk"})
+            for label in (b'Bahasa Melayu',b'Bahasa Inggeris',b'Matematik',b'Alam dan Manusia',
+                          b'Pendidikan Islam',b'Pendidikan Moral',b'Bahasa Arab',b'Pendidikan Jasmani'):
+                self.assertIn(label,categories.data)
+            # Actual checked-in pinned source metadata. No storage readiness
+            # probe, no file delivery; native flags/released predicates used.
+            expected={"kp27-bm-y1":178,"kp27-math-y1":125,"kp27-alam-y1":64,
+                      "kp27-pj-y1":96,"kp27-pi-y1":4,"kp27-moral-y1":12,"kp27-arab-y1":4}
+            for bank,count in expected.items():
+                with self.subTest(bank=bank):
+                    rows=load_bank(bank)
+                    self.assertEqual(len(rows),count)
+                    first=rows[0]
+                    selected=self.client.get(path,base_url=ORIGIN,query_string={
+                        "curriculum":"kp2027","stream":"sk","subject":bank.split("-")[1].upper(),
+                        "year":"1","unit":first["unit"],"lesson":str(first["no"])})
+                    self.assertEqual(selected.status_code,200)
+                    self.assertIn((str(count)+" PdP").encode(),selected.data)
+                    self.assertIn(b'disabled>Muat turun Word',selected.data)
+                    self.assertNotIn(b'name="version"',selected.data)
+                    self.assertNotIn(b'<script',selected.data)
+            for year,count in ((2,147),(3,137),(4,142),(5,142),(6,144)):
+                with self.subTest(year=year):
+                    rows=load_bank(f"kssr-bm-y{year}")
+                    self.assertEqual(len(rows),count)
+                    self.assertTrue(all("pkjr" not in r["title"].casefold() for r in rows))
+                    first=rows[0]
+                    selected=self.client.get(path,base_url=ORIGIN,query_string={
+                        "curriculum":"kssr","stream":"sk","subject":"BM","year":str(year),
+                        "unit":first["unit"],"lesson":str(first["no"])})
+                    self.assertIn((str(count)+" PdP").encode(),selected.data)
+                    self.assertIn(b'disabled>Muat turun Word',selected.data)
+            # Full KSSR Matematik/Sains/PI source hierarchy not yet proven.
+            denied=self.client.get(path,base_url=ORIGIN,query_string={
+                "curriculum":"kssr","stream":"sk","subject":"MATH","year":"2"})
+            self.assertIn(b'belum disambungkan',denied.data)
+            self.assertNotIn(b'disabled>Muat turun Word',denied.data)
+            self.assertEqual(self.client.get("/legacy-protected",base_url=ORIGIN).status_code,401)
+            for invocation in broker.call_args_list:
+                self.assertEqual(invocation.args[:2],("account-context",{"session":self.digest}))
+        load_bank.cache_clear()
+        with patch.dict(os.environ,{"CIKGULAJU_KP2027_PI_Y1_RPH_ENABLED":"0"},clear=True):
+            self.assertEqual(load_bank("kp27-pi-y1"),())
+        load_bank.cache_clear()
+
+
+
 if __name__ == "__main__":
     unittest.main()
