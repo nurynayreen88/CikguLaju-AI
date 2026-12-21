@@ -75,8 +75,28 @@ import hashlib, hmac, os, re, time, unittest
 from unittest.mock import patch
 from flask import Flask
 import web_v1_backup_owner_routes as routes
+import web_v1_backup_owner_bridge as bridge
 from web_v1_backup_owner_bridge import ORIGIN
 ENV={'CIKGULAJU_D1_OWNER_PILOT':'1','CIKGULAJU_WEB_ADMIN_IDS':'100','CIKGULAJU_WEB_BOT_USERNAME':'synthetic_bot','CIKGULAJU_WEB_BOT_TOKEN':'synthetic-token','CIKGULAJU_D1_AUTH_APP_SECRET':'a'*64}
+class TestOwnerBrokerClient(unittest.TestCase):
+    def test_broker_identifies_client_and_keeps_redirects_disabled(self):
+        # No live request or real app secret.
+        with patch.object(bridge,'build_opener') as build:
+            opener=build.return_value
+            response=opener.open.return_value.__enter__.return_value
+            response.status=200
+            response.read.return_value=b'false'
+            self.assertIs(bridge.broker_call('authorize',{'session':'f'*64,'scope':'app-login'},ENV),False)
+            handler=build.call_args.args[0]
+            self.assertIsInstance(handler,bridge.NoRedirect)
+            self.assertIsNone(handler.redirect_request(None,None,302,None,{},'https://other.invalid'))
+            req=opener.open.call_args.args[0]
+            self.assertEqual(req.full_url,bridge.BROKER+'/authorize')
+            self.assertEqual(req.get_method(),'POST')
+            self.assertEqual(req.get_header('User-agent'),'CikguLaju-AuthBridge/1.0 (+https://cikgulaju-web.onrender.com)')
+            self.assertEqual(opener.open.call_args.kwargs,{'timeout':6})
+
+
 class TestOwnerWeb(unittest.TestCase):
     def setUp(self):
         self.app=Flask(__name__); self.app.register_blueprint(routes.bp)
