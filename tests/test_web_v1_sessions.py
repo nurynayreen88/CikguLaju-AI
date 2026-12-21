@@ -355,5 +355,39 @@ class TestBackupOwnerMainIntegration(unittest.TestCase):
 
 
 
+    def test_d1_owner_real_local_catalogue_without_legacy_api_or_download(self):
+        from web_v1_backup_owner_catalogue import load_bank
+        load_bank.cache_clear()
+        env={**self.env,"CIKGULAJU_D1_OWNER_CONTEXT_PILOT":"1",
+             "CIKGULAJU_KP2027_ENGLISH_Y1_V2_ENABLED":"1"}
+        good={"subject":"100","rakan_pembangun":True,"subscription_known":True,
+              "subscription_expires_at":None,"subscription_active":False,
+              "free_remaining":7,"zip_daily_remaining":None}
+        with patch.dict(os.environ,env,clear=True),patch.object(self.main,"broker_call",return_value=good) as call:
+            page=self.client.get("/menu/sediakan-rph",base_url=ORIGIN)
+            self.assertEqual(page.status_code,200)
+            self.assertIn(b'id="view-backup-rph"',page.data)
+            self.assertIn(b'Bright Minds',page.data)
+            choice=self.client.get("/menu/sediakan-rph",base_url=ORIGIN,query_string={
+                "bank":"kp27-en-y1-bright","unit":"Unit 1: Hello, Friends!","lesson":"1"})
+            self.assertEqual(choice.status_code,200)
+            self.assertIn(b'150 PdP',choice.data)
+            self.assertIn(b'Hello and good morning',choice.data)
+            self.assertIn(b'2.2.1',choice.data)
+            self.assertIn(b'disabled>Muat turun Word',choice.data)
+            self.assertNotIn(b'<script',choice.data)
+            self.assertNotIn(b'/api/auth/telegram/session',choice.data)
+            bad=self.client.get("/menu/sediakan-rph",base_url=ORIGIN,query_string={
+                "bank":"kp27-en-y1-bright","unit":"Unit 1: Hello, Friends!","lesson":"150"})
+            self.assertIn(b'PdP tidak sepadan',bad.data)
+            self.assertNotIn(b'disabled>Muat turun Word',bad.data)
+            self.assertEqual(self.client.get("/menu/sediakan-rph?bank=x&bank=y",base_url=ORIGIN).status_code,400)
+            self.assertEqual(self.client.get("/legacy-protected",base_url=ORIGIN).status_code,401)
+            for invocation in call.call_args_list:
+                self.assertEqual(invocation.args[:2],("account-context",{"session":self.digest}))
+        load_bank.cache_clear()
+
+
+
 if __name__ == "__main__":
     unittest.main()
