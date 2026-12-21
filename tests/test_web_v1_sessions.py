@@ -367,7 +367,13 @@ class TestBackupOwnerMainIntegration(unittest.TestCase):
             page=self.client.get("/menu/sediakan-rph",base_url=ORIGIN)
             self.assertEqual(page.status_code,200)
             self.assertIn(b'id="view-backup-rph"',page.data)
-            self.assertIn(b'Bright Minds',page.data)
+            self.assertIn(b'name="curriculum"',page.data)
+            self.assertNotIn(b'name="bank"',page.data)
+            stage=self.client.get("/menu/sediakan-rph",base_url=ORIGIN,query_string={
+                "curriculum":"kp2027","stream":"sk","subject":"ENGLISH","year":"1"})
+            self.assertEqual(stage.status_code,200)
+            self.assertIn(b'name="version"',stage.data)
+            self.assertIn(b'Bright Minds',stage.data)
             choice=self.client.get("/menu/sediakan-rph",base_url=ORIGIN,query_string={
                 "bank":"kp27-en-y1-bright","unit":"Unit 1: Hello, Friends!","lesson":"1"})
             self.assertEqual(choice.status_code,200)
