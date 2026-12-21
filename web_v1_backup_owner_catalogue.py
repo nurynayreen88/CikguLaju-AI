@@ -5,13 +5,24 @@ All document delivery remains disabled. Never infer approval from a lesson row.
 """
 from html import escape
 from functools import lru_cache
+from hashlib import sha256
+from pathlib import Path
+import json
+import re
 
 BANKS={
  "kp27-en-y1-dk":("KP2027 · Tahun 1","Bahasa Inggeris SK — Dokumen Kurikulum"),
  "kp27-en-y1-bright":("KP2027 · Tahun 1","Bahasa Inggeris SK — Bright Minds"),
+ "kp27-bm-y1":("KP2027 · Tahun 1","Bahasa Melayu SK"),
+ "kp27-math-y1":("KP2027 · Tahun 1","Matematik SK"),
+ "kp27-alam-y1":("KP2027 · Tahun 1","Alam dan Manusia SK"),
+ "kp27-pi-y1":("KP2027 · Tahun 1","Pendidikan Islam SK"),
+ "kp27-moral-y1":("KP2027 · Tahun 1","Pendidikan Moral SK"),
+ "kp27-arab-y1":("KP2027 · Tahun 1","Bahasa Arab SK"),
+ "kp27-pj-y1":("KP2027 · Tahun 1","Pendidikan Jasmani SK"),
 }
 for year in range(2,7):
-    for code,label in (("ENGLISH","Bahasa Inggeris"),("MORAL","Pendidikan Moral"),
+    for code,label in (("BM","Bahasa Melayu"),("ENGLISH","Bahasa Inggeris"),("MORAL","Pendidikan Moral"),
                        ("PJ","Pendidikan Jasmani"),("PK","Pendidikan Kesihatan"),("PSV","Pendidikan Seni Visual")):
         BANKS[f"kssr-{code.lower()}-y{year}"]=(f"KSSR · Tahun {year}",label+" (pratonton sumber)")
 
@@ -24,6 +35,111 @@ def _row(number,unit,title,status,sp="",reference=""):
         (sp and not _safe_text(sp,160)) or (reference and not _safe_text(reference,300))):
         raise ValueError("Invalid source catalogue record")
     return {"no":number,"unit":unit,"title":title,"status":status,"sp":sp,"reference":reference}
+
+# Exact checked-in file SHA256 independently verified against production.
+# These are curriculum metadata pins, NOT proof of runtime approved file delivery.
+METADATA_PINS={
+ "kp2027_math_v11_catalog.json":"440bdb0f96a41aad0b1cbf85ff65486e121c0cadfb008964fdcdf28ccb4f3361",
+ "kp2027_alam_v10_catalog.json":"fe2bb169afc34d543ed3a4d46b1c8f482e7ed2e883f74a5ace77ba60e05ce642",
+ "kp2027_pj_30_catalog.json":"0b18b645df9a74f4e9c3cb506b1c57eb533d52b6d31dae313e6988cba858e25f",
+ "kp2027_pdp_source_labels_v1.json":"790c43995cfd0f322a0e7af54c83d690f33f27b28d767288d978676d108c9c07",
+}
+
+@lru_cache(maxsize=4)
+def _pinned_metadata(name):
+    if name not in METADATA_PINS:raise ValueError("Unknown source metadata")
+    path=Path(__file__).resolve().parent/"web"/name
+    if path.is_symlink() or not path.is_file() or path.stat().st_size>100000:
+        raise ValueError("Source metadata unavailable")
+    raw=path.read_bytes()
+    if sha256(raw).hexdigest()!=METADATA_PINS[name]:raise ValueError("Source metadata changed")
+    return json.loads(raw)
+
+def _approved_preview(source):
+    import os
+    if os.getenv(source.FLAG)!="1":return ()
+    return tuple(_row(n,r["content_standard"]["text"],r["title"],
+                      "PdP dalam sumber terkunci — muat turun belum disambungkan",
+                      r["learning_standard"]["code"])
+                 for n,r in sorted(source.inventory().items()) if source.released(n))
+
+def _bm_kp27():
+    from web import kp2027_bm_rpt_aligned as source, kp2027_bm_rph_web as route
+    if not source.ready():return ()
+    if route.thematic_enabled():
+        from web import kp2027_bm_theme_candidate_20261204 as candidate, kp2027_bm_premium_candidate_20261204 as premium
+        items=candidate.candidate_catalogue()
+        if [x["no"] for x in items]!=list(premium.expanded()) or len(items)!=178:
+            raise ValueError("Bank tema tidak lengkap")
+        return tuple(_row(x["no"],x["unit"],x["tajuk"]+" • "+x["skill"],
+                          "Bank tema dalam sumber terkunci — muat turun belum disambungkan",x["sp"])
+                     for x in items)
+    # Same common A source as production fallback. Preserve its source label,
+    # not a fabricated theme replacement or archived B sequence.
+    rows=source.approved_source()["A"]
+    if set(rows)!={str(i) for i in range(1,179)}:raise ValueError("Bank BM asal tidak lengkap")
+    return tuple(_row(n,rows[str(n)]["unit"],rows[str(n)]["title"],
+                      "Bank asal RPT terkunci — muat turun belum disambungkan",rows[str(n)]["sp_code"])
+                 for n in range(1,179))
+
+def _kp27_math_alam(subject):
+    import os
+    if subject=="MATH":
+        from web import kp2027_math_canary_web as source
+        if os.getenv(source.FEATURE_FLAG)!="1":return ()
+        catalog=_pinned_metadata("kp2027_math_v11_catalog.json")
+        if catalog.get("source_archive_sha256")!=source.SOURCE_SHA:raise ValueError("Source archive mismatch")
+        items=catalog["A"]; count=125
+    elif subject=="ALAM":
+        from web import kp2027_alam_private_web as source
+        if os.getenv(source.FEATURE_FLAG)!="1":return ()
+        catalog=_pinned_metadata("kp2027_alam_v10_catalog.json")
+        if catalog.get("source_archive_sha256")!=source.SOURCE_SHA or catalog.get("lesson_count")!=64:
+            raise ValueError("Source archive mismatch")
+        items=catalog["items"];count=64
+    else:raise ValueError("Unknown subject")
+    if set(items)!={str(n) for n in range(1,count+1)}:raise ValueError("Source sequence incomplete")
+    labels=_pinned_metadata("kp2027_pdp_source_labels_v1.json")["sp_labels"][subject]
+    result=[]
+    for n in range(1,count+1):
+        row=items[str(n)];sp=row["sp"]
+        if any(not isinstance(row.get(fmt),str) or not re.fullmatch(r"[a-f0-9]{64}",row[fmt]) for fmt in ("word","pdf")):
+            raise ValueError("Source document manifest mismatch")
+        label=labels.get(sp)
+        if not isinstance(label,dict) or set(label)!={"unit","tajuk"}:
+            raise ValueError("Source unit/tajuk mismatch")
+        result.append(_row(n,label["unit"],label["tajuk"],
+                           "Metadata RPH sumber — kelulusan fail melalui sandaran belum disahkan",sp))
+    return tuple(result)
+
+def _kp27_pj30():
+    import os
+    from web import kp2027_pj_private_web as source
+    if os.getenv(source.FEATURE_FLAG)!="1":return ()
+    catalog=_pinned_metadata("kp2027_pj_30_catalog.json")
+    if catalog.get("edition")!="pj-sk-t1-2027-30m-v1":raise ValueError("Source PJ edition mismatch")
+    items=catalog["items"]
+    if [r["no"] for r in items]!=list(range(1,97)) or len({r["id"] for r in items})!=96:
+        raise ValueError("Source PJ sequence mismatch")
+    return tuple(_row(r["no"],r["unit"],r["tajuk"],
+                      "Katalog sumber 30 minit — kelulusan fail melalui sandaran belum disahkan",r["sp"])
+                 for r in items)
+
+def _bm_kssr(year):
+    from importlib import import_module
+    names={2:"bm_y2_ordinary_release_20261206",3:"bm_y3_ordinary_review_pilot_20261207",
+           4:"bm_y4_ordinary_release_20261207",5:"bm_y5_ordinary_release_20261207",6:"bm_y6_ordinary_release_20261207"}
+    source=import_module("web."+names[year])
+    if not source.enabled():return ()
+    result=[]
+    for n,r in sorted(source.APPROVED.items()):
+        if r.get("pdp")!=n or "pkjr" in r["title"].casefold():raise ValueError("Unexpected BM reviewed record")
+        # Preserve actual Tema/Unit and title, with skill label in PdP row.
+        # The local manifests have either SP code or code + full wording.
+        sp=r["sp"].split(" — ",1)[0]
+        result.append(_row(n,r["theme"]+" • "+r["unit"],r["title"]+" • "+r["skill"],
+                           "Allowlist editorial diluluskan — muat turun melalui sandaran belum disambungkan",sp))
+    return tuple(result)
 
 @lru_cache(maxsize=18)
 def load_bank(bank):
@@ -44,12 +160,26 @@ def load_bank(bank):
                           "PdP dalam sumber terkunci — muat turun belum disambungkan",
                           r["learning_standard"]["code"])
                      for n,r in sorted(source.inventory().items()) if source.released(n))
+    if bank=="kp27-pi-y1":
+        from web import kp2027_pi_y1_rph_web as source
+        return _approved_preview(source)
+    if bank=="kp27-moral-y1":
+        from web import kp2027_moral_y1_rph_web as source
+        return _approved_preview(source)
+    if bank=="kp27-arab-y1":
+        from web import kp2027_arabic_y1_rph_web as source
+        return _approved_preview(source)
+    if bank=="kp27-bm-y1":return _bm_kp27()
+    if bank=="kp27-math-y1":return _kp27_math_alam("MATH")
+    if bank=="kp27-alam-y1":return _kp27_math_alam("ALAM")
+    if bank=="kp27-pj-y1":return _kp27_pj30()
     # Actual existing public-facing source catalogue for KSSR, not verified
     # RPH files. It is intentionally described as the source preview.
-    from web.unified_rph_web import source_records
     _,subject,yr=bank.split("-")
     year=int(yr[1:])
     subject=subject.upper()
+    if subject=="BM":return _bm_kssr(year)
+    from web.unified_rph_web import source_records
     component=subject if subject in ("PJ","PK") else None
     if component:subject="PJPK"
     rows=source_records(year,subject,component)
@@ -69,8 +199,11 @@ def _hidden(name,value):
 # The available source families remain unchanged. The categories below map
 # to exact existing bank keys; nothing else becomes a downloadable source.
 CATEGORY_KEYS=frozenset(("curriculum","stream","subject","year","version","unit","lesson"))
-SUBJECTS={"ENGLISH":"Bahasa Inggeris","MORAL":"Pendidikan Moral","PJ":"Pendidikan Jasmani",
+SUBJECTS={"BM":"Bahasa Melayu","ENGLISH":"Bahasa Inggeris","MORAL":"Pendidikan Moral","PJ":"Pendidikan Jasmani",
           "PK":"Pendidikan Kesihatan","PSV":"Pendidikan Seni Visual"}
+KP2027_SUBJECTS={"BM":"Bahasa Melayu","ENGLISH":"Bahasa Inggeris","MATH":"Matematik",
+                 "ALAM":"Alam dan Manusia","PI":"Pendidikan Islam","MORAL":"Pendidikan Moral",
+                 "ARAB":"Bahasa Arab","PJ":"Pendidikan Jasmani"}
 STREAMS={"sk":"SK (Sekolah Kebangsaan)","sjkc":"SJKC — belum disambungkan",
          "sjkt":"SJKT — belum disambungkan","ppki":"PPKI — belum disambungkan"}
 VERSIONS={"dk":"Dokumen Kurikulum","bright":"Bright Minds (Berdasarkan Buku Teks)"}
@@ -84,9 +217,11 @@ def _canonical_query(query):
         if set(query)-{"bank","unit","lesson"}:raise ValueError("Mixed catalogue selection")
         bank=query["bank"]
         if bank not in BANKS:raise ValueError("Unknown bank")
-        if bank.startswith("kp27-"):
+        if bank.startswith("kp27-en-"):
             result={"curriculum":"kp2027","stream":"sk","subject":"ENGLISH","year":"1",
                     "version":"bright" if bank.endswith("-bright") else "dk"}
+        elif bank.startswith("kp27-"):
+            result={"curriculum":"kp2027","stream":"sk","subject":bank.split("-")[1].upper(),"year":"1"}
         else:
             _,subject,year=bank.split("-")
             result={"curriculum":"kssr","stream":"sk","subject":subject.upper(),"year":year[1:]}
@@ -126,7 +261,7 @@ def render_catalogue(query=None, loader=load_bank):
     prev["stream"]=stream
     if stream!="sk":
         return done("Aliran ini belum disambungkan ke katalog sandaran. Tiada pilihan atau fail disahkan untuk aliran ini.")
-    choices={"ENGLISH":SUBJECTS["ENGLISH"]} if curriculum=="kp2027" else {k:v+" (pratonton sumber)" for k,v in SUBJECTS.items()}
+    choices=KP2027_SUBJECTS if curriculum=="kp2027" else {k:v+(" (sumber disemak)" if k=="BM" else " (pratonton sumber)") for k,v in SUBJECTS.items()}
     stage=next_choice("subject","Subjek",choices,subject,prev,(year,version,unit,lesson))
     if stage is not True:
         return done("Pilihan subjek tidak sah atau belum disambungkan." if stage is False else "Subjek lain belum disambungkan ke katalog sandaran.")
@@ -136,14 +271,14 @@ def render_catalogue(query=None, loader=load_bank):
     if stage is not True:
         return done("Pilihan tahun tidak sah atau belum disambungkan." if stage is False else "Tahun lain belum disambungkan ke katalog sandaran.")
     prev["year"]=year
-    if curriculum=="kp2027":
+    if curriculum=="kp2027" and subject=="ENGLISH":
         stage=next_choice("version","Versi",VERSIONS,version,prev,(unit,lesson))
         if stage is not True:return done("Pilihan versi tidak sah." if stage is False else None)
         prev["version"]=version
         bank="kp27-en-y1-"+version
     else:
-        if version:return done("Versi ini tidak tersedia bagi sumber KSSR.")
-        bank=f"kssr-{subject.lower()}-y{year}"
+        if version:return done("Versi ini tidak tersedia bagi subjek yang dipilih.")
+        bank=f"kp27-{subject.lower()}-y1" if curriculum=="kp2027" else f"kssr-{subject.lower()}-y{year}"
     if bank not in BANKS:return done("Pilihan sumber belum disambungkan.")
     try:rows=loader(bank)
     except Exception:return done("Katalog sumber belum tersedia. Sila cuba kemudian.")
