@@ -1007,7 +1007,8 @@ def english_approved_rph():
 @app.after_request
 def preview_security_headers(response):
     response.headers["X-Content-Type-Options"] = "nosniff"
-    response.headers["Referrer-Policy"] = "same-origin" if request.blueprint in {"transisi_guest", "transisi_guest.support"} else "no-referrer"
+    from web_v1_backup_main_owner import preview_referrer_policy
+    response.headers["Referrer-Policy"] = preview_referrer_policy(request.blueprint)
     response.headers["X-Frame-Options"] = "DENY"
     response.headers["Cache-Control"] = "no-store, private"
     return response
