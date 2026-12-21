@@ -65,5 +65,37 @@ class LegacyBMOrderTest(unittest.TestCase):
                             return pdf.tobytes()
                     self.assertTrue(render(word, "pdf", converter=converter).startswith(b"%PDF-"))
 
+
+    def test_source_pinned_activity_pilot_is_scoped_and_manual_wins(self):
+        from web.kp2027_bm_rpt_aligned import approved_source, render as render_original
+        from web.kp2027_bm_legacy_activity_pilot import apply, SPEC
+        def table_fields(raw):
+            return {r.cells[0].text: r.cells[1].text
+                    for r in Document(BytesIO(raw)).tables[1].rows}
+        for group, rows in approved_source().items():
+            for key, row in rows.items():
+                i=int(key)
+                amended=apply(SPEC["bank"], SPEC["source_sha256"], group, i, row)
+                self.assertEqual(amended is not row, i in (2, 3, 4))
+                if i not in (2, 3, 4):
+                    continue
+                self.assertIs(apply("Bank Tema", SPEC["source_sha256"], group, i, row), row)
+                self.assertIs(apply(SPEC["bank"], "not-the-source", group, i, row), row)
+                tampered={**row, "title":"Berbeza"}
+                self.assertIs(apply(SPEC["bank"], SPEC["source_sha256"], group, i, tampered), tampered)
+                base=table_fields(render_original(group, i, "word", pilot=False))
+                changed=table_fields(render_original(group, i, "word", pilot=True))
+                self.assertEqual({k for k in base if base[k]!=changed[k]}, {"Aktiviti Utama","Refleksi"})
+                self.assertEqual(changed["Aktiviti Utama"].count("\n1. "), 3)
+                self.assertEqual(changed["Aktiviti Utama"].count("\n2. "), 3)
+                reflection=changed["Refleksi"].splitlines()
+                self.assertEqual(reflection[0], row["criteria"])
+                self.assertEqual(reflection[1].strip(), "Bilangan murid menguasai:")
+                self.assertEqual(reflection[2].strip(), "Bilangan murid belum menguasai:")
+                manual="Catatan guru dikekalkan."
+                manual_output=table_fields(render_original(group, i, "word",
+                    {"reflection_mode":"manual", "reflection":manual}, pilot=True))
+                self.assertEqual(manual_output["Refleksi"], manual)
+
 if __name__=="__main__":
     unittest.main()
