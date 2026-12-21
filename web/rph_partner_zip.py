@@ -513,10 +513,10 @@ def make_blueprint():
             (path, filename, count, size, archive_sha), layout = _layout_pack(config, selection, q.get("layout"))
             url = _signed(config, path, filename)
             ok = _post(config, "/rest/v1/rpc/cikgulaju_reserve_partner_word_zip", {"p_uid": uid})
-            if ok is False:
-                return jsonify(error="Had 5 muat turun ZIP hari ini sudah dicapai."), 429
+            # Audit every issuance. The database records usage without a daily cap.
+            # Fail closed until the companion counter migration has been applied.
             if ok is not True:
-                raise ValueError("Unconfirmed limit")
+                raise ValueError("Unconfirmed ZIP usage audit")
             return jsonify(url=url, word_count=count, sha256=archive_sha, layout=layout)
         except (ValueError, OSError, TypeError, AttributeError, KeyError):
             return jsonify(error="ZIP Word belum dapat disediakan. Sila cuba semula."), 503
