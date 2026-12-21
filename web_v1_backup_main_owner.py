@@ -143,7 +143,7 @@ def status_snapshot():
 def individual_enabled(env):
     from web import bright_drive_client as drive
     return (context_enabled(env)
-            and env.get("CIKGULAJU_D1_OWNER_INDIVIDUAL_PILOT")=="1"
+            and env.get("CIKGULAJU_D1_OWNER_INDIVIDUAL_PILOT","1")=="1"
             and env.get("CIKGULAJU_KP2027_ENGLISH_Y1_V2_ENABLED")=="1"
             and drive.enabled())
 
