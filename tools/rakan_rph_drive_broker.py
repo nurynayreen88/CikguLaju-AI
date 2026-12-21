@@ -29,9 +29,9 @@ _OAUTH_READ_TIMEOUT = 6.0
 _DRIVE_READ_TIMEOUT = 7.5
 _RETRY_MIN_REMAINING = 9.0
 # The opt-in staging background fill has its own budget; it never occupies a synchronous HTTP request.
-_WARM_BUDGET = 40.0
+_WARM_BUDGET = 64.0
 _WARM_CONNECT_TIMEOUT = 3.0
-_WARM_DRIVE_READ_TIMEOUT = 18.0
+_WARM_DRIVE_READ_TIMEOUT = 40.0
 _WARM_TTL = 300.0
 _WARM_RETRY_AFTER = 12
 _WARM_FAILURE_BACKOFF = 60.0
