@@ -512,6 +512,124 @@ class TestBackupOwnerMainIntegration(unittest.TestCase):
         load_bank.cache_clear()
 
 
+    def test_owner_individual_pending_cookie_bound_to_ticket_and_expiry(self):
+        token=self.main.individual_pending(self.ticket,1800000000)
+        self.assertTrue(self.main.valid_individual_pending(self.ticket,token,1800000150))
+        self.assertFalse(self.main.valid_individual_pending(self.ticket,token,1800000151))
+        self.assertFalse(self.main.valid_individual_pending(self.ticket,token,1799999999))
+        self.assertFalse(self.main.valid_individual_pending("a"*43,token,1800000001))
+        self.assertFalse(self.main.valid_individual_pending(self.ticket,token+"x",1800000001))
+
+    def test_owner_individual_archive_and_member_pin(self):
+        from web import bright_drive_client as drive
+        from io import BytesIO
+        from zipfile import ZipFile
+        m=self.main
+        fixture=b"synthetic original Word bytes"
+        def blob(path,duplicate=False):
+            stream=BytesIO()
+            with ZipFile(stream,"w") as z:
+                z.writestr(path,fixture)
+                if duplicate:
+                    import warnings
+                    with warnings.catch_warnings():
+                        warnings.simplefilter("ignore")
+                        z.writestr(path,fixture)
+            return stream.getvalue()
+        with patch.object(m,"INDIVIDUAL_BYTES",len(fixture)),patch.object(m,"INDIVIDUAL_SHA",hashlib.sha256(fixture).hexdigest()):
+            data=blob(m.INDIVIDUAL_MEMBER)
+            with patch.object(drive,"SIZE",len(data)),patch.object(drive,"DIGEST",hashlib.sha256(data).hexdigest()):
+                self.assertEqual(m.individual_member(data),fixture)
+                with self.assertRaises(ValueError):m.individual_member(data[:-1]+bytes([data[-1]^1]))
+                with patch.object(m,"INDIVIDUAL_SHA","0"*64):
+                    with self.assertRaises(ValueError):m.individual_member(data)
+            for bad in (blob("wrong.docx"),blob(m.INDIVIDUAL_MEMBER,True)):
+                with patch.object(drive,"SIZE",len(bad)),patch.object(drive,"DIGEST",hashlib.sha256(bad).hexdigest()):
+                    with self.assertRaises(ValueError):m.individual_member(bad)
+
+    def test_owner_individual_separate_authorized_demand_and_revocation(self):
+        from web import bright_drive_client as drive
+        from web_v1_backup_owner_catalogue import load_bank
+        load_bank.cache_clear()
+        m=self.main
+        env={**self.env,"CIKGULAJU_D1_OWNER_CONTEXT_PILOT":"1",
+             "CIKGULAJU_KP2027_ENGLISH_Y1_V2_ENABLED":"1"}
+        good={"subject":"100","rakan_pembangun":True,"subscription_known":True,
+              "subscription_expires_at":None,"subscription_active":False,
+              "free_remaining":7,"zip_daily_remaining":None}
+        active=True
+        paid=True
+        wrong=False
+        def broker(op,body,_env):
+            self.assertEqual(body["session"],self.digest)
+            if op=="account-context":
+                return {**good,"rakan_pembangun":paid} if active else False
+            self.assertEqual(op,"authorize")
+            self.assertEqual(body["scope"],"rakan-download")
+            return {"subject":"200" if wrong else "100"} if active and paid else False
+        route=m.INDIVIDUAL
+        result=route+"/result"
+        with patch.dict(os.environ,env,clear=True),patch.object(drive,"enabled",return_value=True),patch.object(m,"broker_call",side_effect=broker) as call,patch.object(drive,"preparation",return_value="preparing") as prep,patch.object(drive,"read_archive",return_value=b"archive") as read,patch.object(m,"individual_member",return_value=b"synthetic docx") as member:
+            self.assertEqual(self.client.get(result,base_url=ORIGIN).status_code,404)
+            self.assertEqual(self.client.post(route,base_url=ORIGIN).status_code,404)
+            call.assert_not_called()
+            prep.assert_not_called()
+            os.environ["CIKGULAJU_D1_OWNER_INDIVIDUAL_PILOT"]="1"
+            row=load_bank("kp27-en-y1-bright")[0]
+            query={"bank":"kp27-en-y1-bright","unit":row["unit"],"lesson":"1"}
+            selected=self.client.get("/menu/sediakan-rph",base_url=ORIGIN,query_string=query)
+            self.assertIn(b'action="/api/auth/backup-owner/individual-rph"',selected.data)
+            self.assertNotIn(b'<script',selected.data)
+            csrf=self.client.get_cookie(m.INDIVIDUAL_CSRF,domain="cikgulaju-web.onrender.com").value
+            self.assertIn(csrf.encode(),selected.data)
+            self.assertEqual(self.client.get(result,base_url=ORIGIN).status_code,403)
+            self.assertEqual(self.client.post(route,base_url=ORIGIN,data={"csrf":csrf}).status_code,403)
+            self.assertEqual(self.client.post(route,base_url=ORIGIN,data={"csrf":"x"*43},headers={"Origin":ORIGIN}).status_code,403)
+            prep.assert_not_called()
+            paid=False
+            self.assertEqual(self.client.post(route,base_url=ORIGIN,data={"csrf":csrf},headers={"Origin":ORIGIN}).status_code,403)
+            paid=True;wrong=True
+            self.assertEqual(self.client.post(route,base_url=ORIGIN,data={"csrf":csrf},headers={"Origin":ORIGIN}).status_code,503)
+            wrong=False
+            prep.assert_not_called()
+            a=self.client.post(route,base_url=ORIGIN,data={"csrf":csrf},headers={"Origin":ORIGIN})
+            self.assertEqual(a.status_code,202)
+            self.assertIn(b'http-equiv="refresh"',a.data)
+            self.assertIn(b'Muat turun Word',a.data)
+            self.assertEqual(prep.call_args.kwargs,{"start":True})
+            self.assertEqual(self.client.get(result,base_url=ORIGIN).status_code,202)
+            self.assertEqual(prep.call_args.kwargs,{})
+            read.assert_not_called()
+            active=False
+            self.assertEqual(self.client.get(result,base_url=ORIGIN).status_code,401)
+            read.assert_not_called()
+            active=True
+            prep.return_value="ready"
+            def revoke_after_extract(blob):
+                nonlocal active
+                active=False
+                return b"synthetic docx"
+            member.side_effect=revoke_after_extract
+            blocked=self.client.get(result,base_url=ORIGIN)
+            self.assertEqual(blocked.status_code,401)
+            self.assertNotIn(b"synthetic docx",blocked.data)
+            self.assertNotIn("Content-Disposition",blocked.headers)
+            active=True
+            member.side_effect=None
+            ok=self.client.get(result,base_url=ORIGIN)
+            self.assertEqual(ok.status_code,200)
+            self.assertEqual(ok.data,b"synthetic docx")
+            self.assertIn(m.INDIVIDUAL_FILENAME,ok.headers["Content-Disposition"])
+            self.assertEqual(ok.headers["Cache-Control"],"no-store, private")
+            self.assertIsNone(self.client.get_cookie(m.INDIVIDUAL_PENDING,domain="cikgulaju-web.onrender.com"))
+            self.assertEqual(self.client.get(result,base_url=ORIGIN).status_code,403)
+            self.assertEqual(self.client.get("/legacy-protected",base_url=ORIGIN).status_code,401)
+            other=load_bank("kp27-en-y1-bright")[1]
+            selected=self.client.get("/menu/sediakan-rph",base_url=ORIGIN,query_string={"bank":"kp27-en-y1-bright","unit":other["unit"],"lesson":str(other["no"])})
+            self.assertIn(b'disabled>Muat turun Word',selected.data)
+            self.assertNotIn(b'action="/api/auth/backup-owner/individual-rph"',selected.data)
+        load_bank.cache_clear()
+
 
 if __name__ == "__main__":
     unittest.main()
