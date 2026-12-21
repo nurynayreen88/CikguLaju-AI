@@ -57,6 +57,47 @@ def resolve_owner(ticket, env, call=None):
     return _authorize_digest(digest, env, call)
 
 
+def context_enabled(env):
+    return enabled(env) and env.get("CIKGULAJU_D1_OWNER_CONTEXT_PILOT") == "1"
+
+
+def resolve_context(ticket, env, call=None):
+    digest = _session_digest(ticket)
+    if not context_enabled(env) or digest is None:
+        return None
+    result = (call or broker_call)("account-context", {"session": digest}, env)
+    if result is False:
+        return None
+    expected = {"subject", "rakan_pembangun", "subscription_known",
+                "subscription_expires_at", "subscription_active", "free_remaining",
+                "zip_daily_remaining"}
+    owner = env["CIKGULAJU_WEB_ADMIN_IDS"].strip()
+    if (not isinstance(result, dict) or set(result) != expected
+            or type(result["subject"]) is not str
+            or not hmac.compare_digest(result["subject"], owner)):
+        raise RuntimeError("Broker context not verified")
+    rakan = result["rakan_pembangun"]
+    known = result["subscription_known"]
+    expiry = result["subscription_expires_at"]
+    active = result["subscription_active"]
+    trial = result["free_remaining"]
+    if (rakan is not None and type(rakan) is not bool
+            or type(known) is not bool
+            or expiry is not None and (type(expiry) is not int or not 1 <= expiry <= 2**53-1)
+            or known and type(active) is not bool
+            or not known and (expiry is not None or active is not None)
+            or known and expiry is None and active is not False
+            or trial is not None and (type(trial) is not int or not 0 <= trial <= 10)
+            or result["zip_daily_remaining"] is not None):
+        raise RuntimeError("Broker context malformed")
+    # Imported rights are status only, not usable feature grants. No identity
+    # or cookie is returned and no legacy session is issued.
+    return {**status_snapshot(), "account_context_verified": True,
+            "rakan_pembangun": rakan, "subscription_known": known,
+            "subscription_expires_at": expiry, "subscription_active": active,
+            "free_remaining": trial}
+
+
 def revoke_owner(ticket, env, call=None):
     call = call or broker_call
     digest = _session_digest(ticket)
@@ -102,6 +143,11 @@ def install(app):
         if request.args:
             return private((jsonify(authenticated=False), 400))
         try:
+            if context_enabled(os.environ):
+                context = resolve_context(request.cookies.get(COOKIE), os.environ)
+                if context is None:
+                    return private((jsonify(authenticated=False), 401))
+                return private(jsonify(context))
             ok = resolve_owner(request.cookies.get(COOKIE), os.environ)
         except Exception:
             return private((jsonify(authenticated=False, error="Sesi sandaran belum dapat disemak."), 503))
@@ -145,9 +191,11 @@ def install(app):
         if not enabled(os.environ) or not _session_digest(request.cookies.get(COOKIE)):
             return original()
         try:
-            ok = resolve_owner(request.cookies.get(COOKIE), os.environ)
+            context = resolve_context(request.cookies.get(COOKIE), os.environ) if context_enabled(os.environ) else None
+            ok = (context is not None) if context_enabled(os.environ) else resolve_owner(request.cookies.get(COOKIE), os.environ)
         except Exception:
             ok = None
+            context = None
         if ok is False:
             return original()
         response = app.make_response(original())
@@ -159,12 +207,22 @@ def install(app):
             return response
         if ok is True:
             csrf = secrets.token_urlsafe(32)
+            if context is not None:
+                rakan = {True: "Disahkan", False: "Tiada rekod aktif", None: "Belum dapat disahkan"}[context["rakan_pembangun"]]
+                trial = context["free_remaining"] if context["free_remaining"] is not None else "Belum dapat disahkan"
+                subscription = {True: "Aktif", False: "Tiada langganan aktif", None: "Belum dapat disahkan"}[context["subscription_active"]]
+                detail = ("<dl><dt>Rakan Pembangun</dt><dd>" + rakan + "</dd>"
+                          "<dt>Langganan</dt><dd>" + subscription + "</dd>"
+                          "<dt>Baki percubaan</dt><dd>" + str(trial) + "</dd>"
+                          "<dt>Had ZIP</dt><dd>Belum disahkan</dd></dl>")
+            else:
+                detail = ""
             panel = (
                 '<aside class="notice" id="backup-owner-main-status" role="status">'
                 '<strong>Sesi sandaran pemilik disahkan</strong>'
                 '<p>Ini laman utama CikguLaju yang sama. Ujian sesi sahaja: '
                 'akses akaun biasa, Rakan Pembangun, langganan dan had ZIP '
-                'belum disambungkan kepada sistem sandaran.</p>'
+                'belum disambungkan kepada sistem sandaran.</p>' + detail +
                 '<form method="post" action="' + ROOT + '/logout">'
                 '<input type="hidden" name="csrf" value="' + csrf + '">'
                 '<button type="submit">Log keluar sesi sandaran</button></form></aside>'
@@ -183,4 +241,5 @@ def install(app):
         return private(response)
 
     app.view_functions["preview"] = preview_with_backup_owner_status
+
 
