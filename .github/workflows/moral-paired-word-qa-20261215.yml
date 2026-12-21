@@ -1,0 +1,23 @@
+name: Moral paired Word and PDF route QA
+on:
+  pull_request:
+    paths:
+      - 'web/moral_m96*.py'
+      - 'audits/moral_t2_u1_*'
+      - 'tests/test_moral_m96_t2_paired*'
+      - '.github/workflows/moral-paired-word-qa-20261215.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  route:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Flask==3.1.0 requests==2.32.3 python-docx==1.1.2 reportlab==4.2.5 pypdf==5.1.0 PyMuPDF
+      - run: python -m unittest tests.test_moral_m96_t2_paired_word tests.test_moral_m96_t2_paired_web_http -v
