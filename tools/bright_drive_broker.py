@@ -134,9 +134,28 @@ def _preload():
             sleep(4)
 
 
-if (os.environ.get("RENDER_SERVICE_NAME") == "cikgulaju-web-v1-api-test"
-        and re.fullmatch(r"[a-f0-9]{64}",os.environ.get("CIKGULAJU_BRIGHT_DRIVE_RELAY_KEY",""))):
-    Thread(target=_preload,name="bright-minds-drive-preload",daemon=True).start()
+_preload_start_lock=Lock()
+_preload_started=False
+
+
+@bp.before_app_request
+def _start_legacy_preload_after_fork():
+    # Flask calls this in the serving WSGI worker, never at module import in
+    # Gunicorn's master. Do not leave a parent thread holding a Python import lock.
+    global _preload_started
+    if (_preload_started
+            or os.environ.get("RENDER_SERVICE_NAME")!="cikgulaju-web-v1-api-test"
+            or not re.fullmatch(r"[a-f0-9]{64}",os.environ.get("CIKGULAJU_BRIGHT_DRIVE_RELAY_KEY",""))):
+        return
+    with _preload_start_lock:
+        if _preload_started:
+            return
+        try:
+            Thread(target=_preload,name="bright-minds-drive-preload",daemon=True).start()
+        except RuntimeError:
+            _log.warning("BRIGHT_DRIVE_PRELOAD_START_FAIL")
+            return
+        _preload_started=True
 
 # Add only to existing tools/bright_drive_broker.py, no changes to historical alias.
 import time as _sale_time
@@ -211,3 +230,6 @@ def sale_payload():
         "X-Robots-Tag":"noindex, nofollow",
     })
 
+# Flask 3.1 nests the private Rakan blueprint without changing the existing URL prefix.
+from tools.rakan_rph_drive_broker import bp as _rakan_rph_bp
+bp.register_blueprint(_rakan_rph_bp)
