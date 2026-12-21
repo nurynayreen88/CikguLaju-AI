@@ -139,6 +139,7 @@ class TestOwnerWeb(unittest.TestCase):
             r=self.c.get('/log-masuk-semula',base_url=ORIGIN)
             self.assertEqual(r.status_code,200)
             self.assertIn(b'synthetic_bot',r.data)
+            self.assertIn(b"location.href='/menu/panduan'",r.data)
             csrf=self.c.get_cookie(routes.CSRF,domain='cikgulaju-web.onrender.com').value
             self.assertEqual(self.c.post('/log-masuk-semula/telegram',base_url=ORIGIN,json={},headers={'Origin':'https://other.invalid','X-CikguLaju-Challenge':csrf}).status_code,403)
             self.assertEqual(self.c.post('/log-masuk-semula/telegram',base_url=ORIGIN,json={},headers={'Origin':ORIGIN,'X-CikguLaju-Challenge':'wrong'}).status_code,403)
@@ -162,6 +163,9 @@ class TestBackupOwnerMainIntegration(unittest.TestCase):
         self.app=Flask(__name__)
         @self.app.get("/", endpoint="preview")
         def preview():
+            if main.context_enabled(os.environ):
+                from pathlib import Path
+                return (Path(__file__).resolve().parents[1] / 'web_v1_static_preview' / 'index.html').read_text(encoding='utf-8')
             return '<!doctype html><html><body><p>Portal asal</p></body></html>'
         @self.app.get("/menu/<name>")
         def menu(name):
@@ -292,9 +296,19 @@ class TestBackupOwnerMainIntegration(unittest.TestCase):
             self.assertNotIn("session",got)
             self.assertEqual(response.headers["Cache-Control"],"no-store, private")
             shell=self.client.get("/",base_url=ORIGIN)
-            self.assertIn(b'Portal asal',shell.data)
-            self.assertIn(b'Rakan Pembangun',shell.data)
-            self.assertIn(b'Belum disahkan',shell.data)
+            self.assertIn(b'id="workspace" class="panel"',shell.data)
+            self.assertIn(b'Panduan Penggunaan',shell.data)
+            self.assertNotIn(b'<script',shell.data)
+            self.assertNotIn(b'/api/auth/telegram/session',shell.data)
+            self.assertNotIn(b'href="/menu/pusat-admin"',shell.data)
+            self.assertIn("form-action 'self'",shell.headers["Content-Security-Policy"])
+            profile=self.client.get("/menu/profil",base_url=ORIGIN)
+            self.assertIn(b'Rakan Pembangun',profile.data)
+            self.assertIn(b'Belum disahkan',profile.data)
+            catalogue=self.client.get("/menu/set-zip-rph",base_url=ORIGIN)
+            self.assertIn(b'Bright Minds',catalogue.data)
+            self.assertIn(b'Belum diaktifkan',catalogue.data)
+            self.assertNotIn(b'<script',catalogue.data)
             self.assertEqual(self.client.get("/legacy-protected",base_url=ORIGIN).status_code,401)
             for invoked in call.call_args_list:
                 self.assertEqual(invoked.args[:2],("account-context",{"session":self.digest}))
