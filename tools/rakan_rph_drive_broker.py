@@ -1,6 +1,7 @@
 """Exact read-only Drive relay for the Rakan RPH catalogue. OFF by default.
 No preloader, thread, cache, or writes. Not a public file endpoint.
 """
+from contextvars import ContextVar
 import hashlib
 import hmac
 import json
@@ -22,13 +23,33 @@ _ALIAS = "sk-kp2027-bi-t1"
 _FILE = "1VKRs9VTvd4zFLiZsPIIkETc-wVnfPN4q"
 _SIZE = 5_501_132
 _SHA = "5ebddc96345f7933a7968415271c7f4991936c1ec0a7fc461008360978932ebb"
-_BUDGET = 17
-_IO = 4
+_BUDGET = 16.0  # Measured soft deadline; longest single network idle read remains bounded.
+_CONNECT_TIMEOUT = 3.0
+_OAUTH_READ_TIMEOUT = 6.0
+_DRIVE_READ_TIMEOUT = 7.5
+_RETRY_MIN_REMAINING = 9.0
 _PINNED_SERVICES = {"staging": "cikgulaju-web-v1-api-test", "production": "cikgulaju-web"}
 _HEX = re.compile(r"[a-f0-9]{64}\Z")
 _BEARER = re.compile(r"Bearer ([a-f0-9]{64})\Z")
 _LOCK = Lock()
 _LOG = logging.getLogger("gunicorn.error")
+_TRACE = ContextVar("rakan_rph_relay_trace", default=None)
+
+
+def _phase(stage, attempt=None):
+    trace = _TRACE.get()
+    if trace is not None:
+        trace["phase"] = stage
+        if attempt is not None:
+            trace["attempts"] = attempt
+
+
+def _timeouts(remaining, read):
+    available = remaining()
+    if available < 1.0:
+        raise TimeoutError("archive time budget too short")
+    connect = min(_CONNECT_TIMEOUT, available / 3)
+    return connect, min(read, available - connect)
 _PRIVATE = {"Cache-Control": "private, no-store", "Referrer-Policy": "no-referrer",
             "X-Content-Type-Options": "nosniff", "X-Robots-Tag": "noindex, nofollow"}
 
@@ -56,11 +77,13 @@ def _admit(env, req, alias, digest):
 
 
 def _drive_chunks(remaining):
+    _phase("worker_import")
     # Imports run only on verified demand, inside the serving WSGI worker. Nothing imports in a background thread.
     from google.oauth2 import service_account
     from google.auth.transport.requests import Request
     import requests
 
+    _phase("reader")
     with _READER.open("rb") as source:
         raw = source.read(16385)
     if not 1 <= len(raw) <= 16384:
@@ -77,28 +100,41 @@ def _drive_chunks(remaining):
     def auth(url, method="GET", body=None, headers=None, **kwargs):
         if url != _TOKEN or method != "POST":
             raise ValueError("OAuth endpoint")
-        kwargs.update(timeout=remaining(), allow_redirects=False)
+        kwargs.update(timeout=_timeouts(remaining, _OAUTH_READ_TIMEOUT), allow_redirects=False)
         reply = transport(url, method=method, body=body, headers=headers, **kwargs)
         if reply.status != 200:
             raise ValueError("OAuth response")
         return reply
 
+    _phase("oauth")
     cred.refresh(auth)
     if not cred.valid or not isinstance(cred.token, str) or not cred.token:
         raise ValueError("reader token")
-    timeout = remaining()
-    with requests.get(_DRIVE + _FILE, params={"alt": "media"},
-                      headers={"Authorization": "Bearer " + cred.token, "Accept-Encoding": "identity"},
-                      stream=True, timeout=(timeout, timeout), allow_redirects=False) as src:
-        if src.status_code != 200 or src.headers.get("Content-Encoding", "identity").lower() != "identity":
-            raise ValueError("Drive response")
-        reported = src.headers.get("Content-Length")
-        if reported is not None and reported != str(_SIZE):
-            raise ValueError("upstream size")
-        for block in src.iter_content(262144):
+    for attempt in (1, 2):
+        _phase("drive_headers", attempt)
+        try:
+            connection = requests.get(_DRIVE + _FILE, params={"alt": "media"},
+                                headers={"Authorization": "Bearer " + cred.token, "Accept-Encoding": "identity"},
+                                stream=True, timeout=_timeouts(remaining, _DRIVE_READ_TIMEOUT), allow_redirects=False)
+        except (requests.exceptions.ConnectTimeout, requests.exceptions.ReadTimeout):
+            # Retry only while no HTTP response exists; do not retry partial streams,
+            # upstream HTTP errors, or malformed/incorrect content. No extra OAuth call.
+            if attempt != 1 or remaining() < _RETRY_MIN_REMAINING:
+                raise
+            continue
+        with connection as src:
+            if src.status_code != 200 or src.headers.get("Content-Encoding", "identity").lower() != "identity":
+                raise ValueError("Drive response")
+            reported = src.headers.get("Content-Length")
+            if reported is not None and reported != str(_SIZE):
+                raise ValueError("upstream size")
+            _phase("drive_body")
             remaining()
-            if block:
-                yield block
+            for block in src.iter_content(65536):
+                remaining()
+                if block:
+                    yield block
+        return
 
 
 def _archive(chunks=None, timer=monotonic):
@@ -109,7 +145,7 @@ def _archive(chunks=None, timer=monotonic):
         seconds = deadline - timer()
         if seconds <= 0:
             raise TimeoutError("archive deadline")
-        return min(_IO, seconds)
+        return seconds
 
     remaining()
     total = bytearray()
@@ -120,6 +156,10 @@ def _archive(chunks=None, timer=monotonic):
             raise ValueError("archive size")
         digest.update(block)
         total.extend(block)
+        trace = _TRACE.get()
+        if trace is not None:
+            trace["bytes"] = len(total)
+    _phase("verify")
     remaining()
     if len(total) != _SIZE or not hmac.compare_digest(digest.hexdigest(), _SHA):
         raise ValueError("archive verification")
@@ -132,11 +172,17 @@ def archive(alias, digest):
         return _reply(404)
     if not _LOCK.acquire(blocking=False):
         return _reply(503, headers={"Retry-After": "8"})
+    trace = {"phase": "start", "bytes": 0, "attempts": 0}
+    started = monotonic()
+    tracing = _TRACE.set(trace)
     try:
         data = _archive()
     except Exception as exc:
-        _LOG.warning("RAKAN_RPH_RELAY_UNAVAILABLE class=%s", type(exc).__name__)
+        _LOG.warning("RAKAN_RPH_RELAY_UNAVAILABLE phase=%s elapsed_ms=%d bytes=%d drive_attempts=%d class=%s",
+                     trace["phase"], int((monotonic() - started) * 1000), trace["bytes"], trace["attempts"], type(exc).__name__)
         return _reply(503, headers={"Retry-After": "8"})
     finally:
+        _TRACE.reset(tracing)
         _LOCK.release()
+    _LOG.info("RAKAN_RPH_RELAY_READY elapsed_ms=%d bytes=%d drive_attempts=%d", int((monotonic() - started) * 1000), len(data), trace["attempts"])
     return _reply(200, data, {"Content-Length": str(_SIZE), "X-Verified-Sha256": _SHA})
