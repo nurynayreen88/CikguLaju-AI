@@ -1,1 +1,19 @@
-{"name":"cikgulaju-admin-app","version":"0.1.0","private":true,"type":"module","engines":{"node":">=22"},"scripts":{"test":"node --test admin-app.test.mjs admin-push.test.mjs"},"dependencies":{"@block65/webcrypto-web-push":"2.0.0"},"devDependencies":{"miniflare":"4.20260317.1"}}
+{
+  "name": "cikgulaju-admin-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test admin-app.test.mjs admin-push.test.mjs",
+    "start:phone-pilot": "node phone-pilot.mjs"
+  },
+  "dependencies": {
+    "@block65/webcrypto-web-push": "2.0.0"
+  },
+  "devDependencies": {
+    "miniflare": "4.20260317.1"
+  }
+}
