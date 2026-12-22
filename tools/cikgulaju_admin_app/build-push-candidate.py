@@ -26,7 +26,7 @@ def build(raw):
     code="""import {buildPushPayload as __clBuildPushPayload20261222} from '@block65/webcrypto-web-push';
 const [__clAdminPush20261222,__clAdminPushClient20261222]=(()=>{
 """+module+"""
-return [makeAdminPush({isAdmin:admin,allowedOrigin:publicUrl,payload:__clBuildPushPayload20261222}),clientPush];
+return [makeAdminPush({isAdmin:(...args)=>admin(...args),allowedOrigin:(...args)=>publicUrl(...args),payload:__clBuildPushPayload20261222}),clientPush];
 })();
 function __clQueueReceipt20261222(ctx,env,product){
   try{ctx?.waitUntil(__clAdminPush20261222.queue(env,product).then(()=>__clAdminPush20261222.drain(env)).catch(()=>{}));}catch{}
