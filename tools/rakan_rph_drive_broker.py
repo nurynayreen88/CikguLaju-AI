@@ -279,12 +279,38 @@ def archive(alias, digest):
     return _reply(200, data, {"Content-Length": str(_SIZE), "X-Verified-Sha256": _SHA})
 
 
-# Restricted owner pilot: one approved Drive archive, separate key and no cache.
+# Restricted owner pilot: one archive, separate key, bounded volatile RAM only.
 _PILOT_ALIAS = "rph-biasa-23"
 _PILOT_DRIVE_ID = re.compile(r"[A-Za-z0-9_-]{20,100}\Z")
 _PILOT_SIZE = 2693071
 _PILOT_SHA = "b8da1208ec9316971528c01477c01572691b063381bf9c485de296fe36014cf6"
 _PILOT_LOCK = Lock()
+_pilot_ready = None
+_pilot_retry_at = 0.0
+_PILOT_TTL = 180.0
+_PILOT_BACKOFF = 60.0
+
+def _pilot_fill_once(archive_file):
+    global _pilot_ready, _pilot_retry_at
+    trace = {"phase": "start", "bytes": 0, "attempts": 0, "cache_mode": True}
+    token = _TRACE.set(trace)
+    started = monotonic()
+    try:
+        data = _archive(chunks=lambda remaining: _drive_chunks(
+            remaining, archive_file=archive_file, archive_size=_PILOT_SIZE),
+            expected_size=_PILOT_SIZE, expected_sha=_PILOT_SHA, budget=64.0)
+        if (os.environ.get("CIKGULAJU_RAKAN_CANARY_RELAY_ENABLED") == "yes"
+                and os.environ.get("CIKGULAJU_RAKAN_CANARY_FILE_ID") == archive_file):
+            _pilot_ready = (monotonic()+_PILOT_TTL, archive_file, data)
+            _LOG.info("rakan_owner_reader_canary verified bytes=%d elapsed_ms=%d", len(data), int((monotonic()-started)*1000))
+    except Exception as exc:
+        _pilot_ready = None
+        _pilot_retry_at = monotonic()+_PILOT_BACKOFF
+        _LOG.warning("rakan_owner_reader_canary failed phase=%s kind=%s bytes=%d elapsed_ms=%d",
+                     trace["phase"], type(exc).__name__, trace["bytes"], int((monotonic()-started)*1000))
+    finally:
+        _TRACE.reset(token)
+        _PILOT_LOCK.release()
 
 @bp.route("/internal/rakan-rph-canary/<alias>/<digest>", methods=["GET", "POST", "OPTIONS"], provide_automatic_options=False)
 def owner_reader_canary(alias, digest):
@@ -305,23 +331,18 @@ def owner_reader_canary(alias, digest):
             and not any(hmac.compare_digest(key, v) for name in other
                         if _HEX.fullmatch(v := env.get(name, "")))):
         return _reply(404)
-    if not _PILOT_LOCK.acquire(blocking=False):
-        return _reply(503, headers={"Retry-After": "10"})
-    trace = {"phase": "start", "bytes": 0, "attempts": 0, "cache_mode": False}
-    trace_token = _TRACE.set(trace)
-    started = monotonic()
+    global _pilot_ready
+    now = monotonic()
+    ready = _pilot_ready
+    if ready is not None and now < ready[0] and archive_file == ready[1]:
+        return _reply(200, ready[2], {"Content-Disposition": 'attachment; filename="RPH-Pendidikan-Islam-Jawi-PPKI-Tahun-3-4.zip"',
+                                     "Content-Length": str(_PILOT_SIZE), "X-Verified-Sha256": _PILOT_SHA})
+    _pilot_ready = None
+    if now < _pilot_retry_at or not _PILOT_LOCK.acquire(blocking=False):
+        return _reply(503, headers={"Retry-After": "12"})
     try:
-        data = _archive(chunks=lambda remaining: _drive_chunks(
-            remaining, archive_file=archive_file, archive_size=_PILOT_SIZE, read_timeout=14.0),
-            expected_size=_PILOT_SIZE, expected_sha=_PILOT_SHA, budget=25.0)
-    except Exception as exc:
-        # Log only fixed phase names, sanitized exception class and measurements.
-        _LOG.warning("rakan_owner_reader_canary failed phase=%s kind=%s bytes=%d elapsed_ms=%d",
-                     trace["phase"], type(exc).__name__, trace["bytes"], int((monotonic()-started)*1000))
-        return _reply(503, headers={"Retry-After": "10"})
-    finally:
-        _TRACE.reset(trace_token)
+        Thread(target=_pilot_fill_once, args=(archive_file,), daemon=True).start()
+    except Exception:
         _PILOT_LOCK.release()
-    _LOG.info("rakan_owner_reader_canary verified bytes=%d elapsed_ms=%d", len(data), int((monotonic()-started)*1000))
-    return _reply(200, data, {"Content-Disposition": 'attachment; filename="RPH-Pendidikan-Islam-Jawi-PPKI-Tahun-3-4.zip"',
-                            "Content-Length": str(_PILOT_SIZE), "X-Verified-Sha256": _PILOT_SHA})
+        return _reply(503, headers={"Retry-After": "12"})
+    return _reply(503, headers={"Retry-After": "12"})
