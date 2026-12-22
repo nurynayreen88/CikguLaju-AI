@@ -17,9 +17,9 @@ async function smallJson(req){
 }
 const sw=`'use strict';
 self.addEventListener('push',event=>{let v;try{v=event.data?.json()}catch{return}
- if(!v||!['transisi','bright'].includes(v.product)||!/^[a-f0-9-]{36}$/.test(v.tag))return;
+ if(!v||!['transisi','bright','pilot'].includes(v.product)||!/^[a-f0-9-]{36}$/.test(v.tag))return;
  const name=v.product==='transisi'?'Set Transisi Tahun 1':'Bright Minds Year 1';
- event.waitUntil(self.registration.showNotification('CikguLaju · Resit baharu',{body:name+' menunggu semakan. Tekan untuk buka aplikasi admin.',icon:'/admin-app/icon-192.png',tag:'cl-admin-'+v.tag,renotify:false}));});
+ event.waitUntil(self.registration.showNotification(v.product==='pilot'?'CikguLaju · Ujian notifikasi':'CikguLaju · Resit baharu',{body:v.product==='pilot'?'Notifikasi ujian sahaja. Tiada pembelian atau resit baharu.':name+' menunggu semakan. Tekan untuk buka aplikasi admin.',icon:'/admin-app/icon-192.png',tag:'cl-admin-'+v.tag,renotify:false}));});
 self.addEventListener('notificationclick',event=>{event.notification.close();event.waitUntil((async()=>{
  const destination=new URL('/admin-app/',self.location.origin).href;
  const list=await self.clients.matchAll({type:'window',includeUncontrolled:true});
@@ -43,6 +43,13 @@ export const clientPush=`(()=>{
   const saved=await post('POST',sub.toJSON());if(!saved.ok){if(created)await sub.unsubscribe();throw Error()}
   line.textContent='Notifikasi aktif pada telefon ini.';
  }catch{line.textContent='Belum dapat diaktifkan. Cuba semula atau semak izin telefon.'}finally{b.disabled=false}};
+ const test=document.querySelector('#test-notice');
+ if(test)test.onclick=async()=>{test.disabled=true;try{
+  const sub=await known();if(!sub){line.textContent='Aktifkan notifikasi pada telefon ini dahulu.';return}
+  const r=await fetch('/admin-app/push-test',{method:'POST',credentials:'same-origin',cache:'no-store',headers:{'content-type':'application/json'},body:JSON.stringify({endpoint:sub.endpoint})});
+  if(!r.ok){line.textContent=r.status===429?'Tunggu seminit sebelum mencuba lagi.':'Ujian belum tersedia.';return}
+  line.textContent='Ujian dijadualkan. Tutup app sekarang dan tunggu notifikasi.';
+ }catch{line.textContent='Ujian belum tersedia.'}finally{test.disabled=false}};
  off.onclick=async()=>{off.disabled=true;try{const sub=await known();if(sub){const r=await post('DELETE',{endpoint:sub.endpoint});if(!r.ok&&r.status!==404)throw Error();if(!await sub.unsubscribe())throw Error()}line.textContent='Notifikasi dimatikan pada telefon ini.'}
  catch{line.textContent='Belum berjaya dimatikan. Cuba lagi atau matikan kebenaran dalam Chrome.'}finally{off.disabled=false}};
 })();`;
@@ -52,18 +59,30 @@ export function makeAdminPush({isAdmin,allowedOrigin,payload,deliver=fetch,clock
  const get=(env,q,...args)=>bind(env,q,...args).all();
  const run=(env,q,...args)=>bind(env,q,...args).run();
  const reply=(body,status=200,type='application/json',rest={})=>new Response(body,{status,headers:{'content-type':type,'cache-control':'private, no-store','x-content-type-options':'nosniff','x-robots-tag':'noindex, nofollow',...rest}});
- async function route(req,env){
+ async function route(req,env,ctx){
   const u=new URL(req.url),p=u.pathname;
-  if(![APP+'push-key',APP+'push-device',APP+'sw.js'].includes(p))return null;
+  if(![APP+'push-key',APP+'push-device',APP+'sw.js',APP+'push-test'].includes(p))return null;
   if(u.origin!==allowedOrigin(env)||u.search||!active(env))return reply(null,404);
   if(p===APP+'sw.js')return req.method==='GET'?reply(sw,200,'application/javascript; charset=utf-8'):reply(null,405);
   if(!await isAdmin(req,env))return reply(null,401,undefined,{'WWW-Authenticate':'Basic realm="CikguLaju"'});
   if(p===APP+'push-key')return req.method==='GET'?reply(JSON.stringify({key:env.CL_ADMIN_VAPID_PUBLIC})):reply(null,405);
-  if(!['POST','DELETE'].includes(req.method))return reply(null,405);
+  if(!['POST','DELETE'].includes(req.method)||p.endsWith('/push-test')&&req.method!=='POST')return reply(null,405);
   if(req.headers.get('Origin')!==u.origin||req.headers.get('Sec-Fetch-Site')!=='same-origin')return reply(null,403);
   const data=await smallJson(req);
   try{
    if(!goodEndpoint(data?.endpoint))return reply(null,400);
+   if(p===APP+'push-test'){
+    if(env.CL_ADMIN_PUSH_PILOT!=='1')return reply(null,404);
+    const stamp=clock(), id=crypto.randomUUID();
+    const results=await env.DB.batch([
+     bind(env,"INSERT INTO cl_admin_push_queue_v1(id,endpoint,product,created_at,next_at) SELECT ?,endpoint,'pilot',?,? FROM cl_admin_push_device_v1 WHERE endpoint=? AND pilot_at<=?",id,stamp,stamp+12000,data.endpoint,stamp-60000),
+     bind(env,"UPDATE cl_admin_push_device_v1 SET pilot_at=? WHERE endpoint=? AND EXISTS (SELECT 1 FROM cl_admin_push_queue_v1 WHERE id=?)",stamp,data.endpoint,id)
+    ]);
+    if(results[0]?.meta?.changes!==1)return reply(null,429);
+    // The existing cron can recover the delayed row even if this invocation ends.
+    try{ctx?.waitUntil(new Promise(resolve=>setTimeout(resolve,12500)).then(()=>drain(env)).catch(()=>{}));}catch{}
+    return reply(null,202);
+   }
    if(req.method==='DELETE'){
     await env.DB.batch([bind(env,'DELETE FROM cl_admin_push_device_v1 WHERE endpoint=?',data.endpoint),bind(env,'DELETE FROM cl_admin_push_queue_v1 WHERE endpoint=?',data.endpoint)]);
     return reply(null,204);
@@ -88,7 +107,7 @@ export function makeAdminPush({isAdmin,allowedOrigin,payload,deliver=fetch,clock
    if(claimed.meta?.changes!==1)continue;
    const remove=()=>run(env,'DELETE FROM cl_admin_push_queue_v1 WHERE id=? AND lease=?',row.id,lease);
    let sub;try{sub=clean(JSON.parse(row.subscription));}catch{}
-   if(!sub||row.attempts>=5||!Object.hasOwn(names,row.product)){await remove();continue}
+   if(!sub||row.attempts>=5||!(Object.hasOwn(names,row.product)||row.product==='pilot')){await remove();continue}
    try{
     const init=await payload({data:{product:row.product,tag:row.id.slice(0,36)},options:{ttl:21600,urgency:'normal'}},sub,{subject:'mailto:cikgulaju@gmail.com',publicKey:env.CL_ADMIN_VAPID_PUBLIC,privateKey:env.CL_ADMIN_VAPID_PRIVATE});
     const res=await deliver(sub.endpoint,{...init,redirect:'error',signal:AbortSignal.timeout(3000)});
