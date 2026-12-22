@@ -104,7 +104,7 @@ def _admit(env, req, alias, digest):
             and hmac.compare_digest(auth[1], key))
 
 
-def _drive_chunks(remaining, *, archive_file=_FILE, archive_size=_SIZE):
+def _drive_chunks(remaining, *, archive_file=_FILE, archive_size=_SIZE, read_timeout=None):
     _phase("worker_import")
     # Imports run only on verified demand, inside the serving WSGI worker. Nothing imports in a background thread.
     from google.oauth2 import service_account
@@ -144,7 +144,7 @@ def _drive_chunks(remaining, *, archive_file=_FILE, archive_size=_SIZE):
         try:
             connection = requests.get(_DRIVE + archive_file, params={"alt": "media"},
                                 headers={"Authorization": "Bearer " + cred.token, "Accept-Encoding": "identity"},
-                                stream=True, timeout=_timeouts(remaining, _WARM_DRIVE_READ_TIMEOUT if warming else _DRIVE_READ_TIMEOUT,
+                                stream=True, timeout=_timeouts(remaining, _WARM_DRIVE_READ_TIMEOUT if warming else (read_timeout or _DRIVE_READ_TIMEOUT),
                                                                _WARM_CONNECT_TIMEOUT if warming else _CONNECT_TIMEOUT),
                                 allow_redirects=False)
         except (requests.exceptions.ConnectTimeout, requests.exceptions.ReadTimeout):
@@ -168,9 +168,9 @@ def _drive_chunks(remaining, *, archive_file=_FILE, archive_size=_SIZE):
         return
 
 
-def _archive(chunks=None, timer=monotonic, *, expected_size=_SIZE, expected_sha=_SHA):
+def _archive(chunks=None, timer=monotonic, *, expected_size=_SIZE, expected_sha=_SHA, budget=None):
     chunks = _drive_chunks if chunks is None else chunks
-    deadline = timer() + (_WARM_BUDGET if _cache_mode() else _BUDGET)
+    deadline = timer() + (budget if budget is not None else (_WARM_BUDGET if _cache_mode() else _BUDGET))
 
     def remaining():
         seconds = deadline - timer()
@@ -307,15 +307,21 @@ def owner_reader_canary(alias, digest):
         return _reply(404)
     if not _PILOT_LOCK.acquire(blocking=False):
         return _reply(503, headers={"Retry-After": "10"})
+    trace = {"phase": "start", "bytes": 0, "attempts": 0, "cache_mode": False}
+    trace_token = _TRACE.set(trace)
+    started = monotonic()
     try:
         data = _archive(chunks=lambda remaining: _drive_chunks(
-            remaining, archive_file=archive_file, archive_size=_PILOT_SIZE),
-            expected_size=_PILOT_SIZE, expected_sha=_PILOT_SHA)
-    except Exception:
-        # No credentials, file IDs, request data or exception strings reach logs.
-        _LOG.warning("rakan_owner_reader_canary failed")
+            remaining, archive_file=archive_file, archive_size=_PILOT_SIZE, read_timeout=14.0),
+            expected_size=_PILOT_SIZE, expected_sha=_PILOT_SHA, budget=25.0)
+    except Exception as exc:
+        # Log only fixed phase names, sanitized exception class and measurements.
+        _LOG.warning("rakan_owner_reader_canary failed phase=%s kind=%s bytes=%d elapsed_ms=%d",
+                     trace["phase"], type(exc).__name__, trace["bytes"], int((monotonic()-started)*1000))
         return _reply(503, headers={"Retry-After": "10"})
     finally:
+        _TRACE.reset(trace_token)
         _PILOT_LOCK.release()
+    _LOG.info("rakan_owner_reader_canary verified bytes=%d elapsed_ms=%d", len(data), int((monotonic()-started)*1000))
     return _reply(200, data, {"Content-Disposition": 'attachment; filename="RPH-Pendidikan-Islam-Jawi-PPKI-Tahun-3-4.zip"',
                             "Content-Length": str(_PILOT_SIZE), "X-Verified-Sha256": _PILOT_SHA})
