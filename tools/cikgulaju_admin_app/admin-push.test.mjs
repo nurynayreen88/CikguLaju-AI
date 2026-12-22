@@ -39,3 +39,15 @@ test('pinned Web Push dependency builds a fixture request without sending it',as
  const r=await buildPushPayload({data:{product:'bright',tag:crypto.randomUUID()},options:{ttl:21600,urgency:'normal'}},fixture,vapid);
  assert.equal(r.method.toUpperCase(),'POST');assert.equal(r.headers['content-encoding'],'aes128gcm');assert.ok(r.body.byteLength>0);
 });
+test('phone test targets only the opted-in device and fires after time to close the app',async()=>{
+ const f=setup();
+ await f.req('/admin-app/push-device','POST',subscription);
+ const second={...subscription,endpoint:ep+'B'};await f.req('/admin-app/push-device','POST',second);
+ assert.equal((await f.req('/admin-app/push-test','POST',{endpoint:ep})).status,404);
+ f.env.CL_ADMIN_PUSH_PILOT='1';
+ assert.equal((await f.req('/admin-app/push-test','POST',{endpoint:ep})).status,202);
+ assert.equal((await f.req('/admin-app/push-test','POST',{endpoint:ep})).status,429);
+ f.advance(11999);await f.push.drain(f.env);assert.equal(f.delivered.length,0);
+ f.advance(2);await f.push.drain(f.env);assert.equal(f.delivered.length,1);
+ assert.equal(f.delivered[0][0],ep);assert.equal(f.delivered[0][1].product,'pilot');
+});
