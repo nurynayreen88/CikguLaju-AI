@@ -262,8 +262,67 @@ def _staging_warm_response():
             _LOCK.release()
 
 
+_CATALOGUE_PIN_FILE = Path("/etc/secrets/cikgulaju-rakan-catalogue-pins.json")
+_CATALOGUE_ALIAS = re.compile(r"(?:rph-biasa-(?:0[1-9]|[12][0-9]|3[01])|sk-kssr-bm-t2-batch61-110)\Z")
+_DRIVE_ID = re.compile(r"[A-Za-z0-9_-]{16,100}\Z")
+_CATALOGUE_MAX_BYTES = 24 * 1024 * 1024
+
+
+def _catalogue_verified_row(env, alias, digest):
+    # Operator mounts only pins allowed to use the dedicated reader. No Drive ID in requests.
+    if (env.get("CIKGULAJU_RAKAN_CATALOGUE_RELAY_ENABLED") != "yes"
+            or not _CATALOGUE_ALIAS.fullmatch(alias) or not _HEX.fullmatch(digest)):
+        return None
+    try:
+        with _CATALOGUE_PIN_FILE.open("rb") as f:
+            raw = f.read(24577)
+        if not raw or len(raw) > 24576:
+            return None
+        def reject_duplicates(pairs):
+            d = dict(pairs)
+            if len(d) != len(pairs):
+                raise ValueError("duplicate registry key")
+            return d
+        registry = json.loads(raw, object_pairs_hook=reject_duplicates)
+        if not isinstance(registry, dict) or len(registry) > 32:
+            return None
+        row = registry.get(alias)
+        if (not isinstance(row, dict) or set(row) != {"file", "sha256", "bytes"}
+                or not isinstance(row.get("file"), str) or not _DRIVE_ID.fullmatch(row["file"])
+                or not isinstance(row.get("sha256"), str) or not _HEX.fullmatch(row["sha256"])
+                or not hmac.compare_digest(digest, row["sha256"])
+                or type(row["bytes"]) is not int or not 1 <= row["bytes"] <= _CATALOGUE_MAX_BYTES):
+            return None
+        return row
+    except (OSError, ValueError, TypeError):
+        return None
+
+
+def _catalogue_reply(alias, digest):
+    if not _admit(os.environ, request, alias, digest, pin_alias=alias, pin_sha=digest):
+        return _reply(404)
+    row = _catalogue_verified_row(os.environ, alias, digest)
+    if not row:
+        return _reply(404)
+    if not _LOCK.acquire(blocking=False):
+        return _reply(503, headers={"Retry-After":"8"})
+    trace = _TRACE.set({"phase":"start", "bytes":0, "attempts":0})
+    try:
+        data = _archive(lambda time_left: _drive_chunks(time_left,
+                         archive_file=row["file"], archive_size=row["bytes"]),
+                         expected_sha=digest, expected_size=row["bytes"])
+        return _reply(200, data, {"Content-Length":str(row["bytes"]), "X-Verified-Sha256":digest})
+    except Exception:
+        return _reply(503, headers={"Retry-After":"8"})
+    finally:
+        _TRACE.reset(trace)
+        _LOCK.release()
+
+
 @bp.route("/internal/rakan-rph/<alias>/<digest>", methods=["GET","POST","OPTIONS"], provide_automatic_options=False)
 def archive(alias, digest):
+    if _CATALOGUE_ALIAS.fullmatch(alias):
+        return _catalogue_reply(alias, digest)
     if alias == _FULL_ALIAS and digest == _FULL_SHA:
         if not _admit(os.environ, request, alias, digest, pin_alias=_FULL_ALIAS, pin_sha=_FULL_SHA):
             return _reply(404)
@@ -350,3 +409,4 @@ def _full_warm_response():
     finally:
         if not launched:
             _FULL_LOCK.release()
+
