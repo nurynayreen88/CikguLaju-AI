@@ -9,21 +9,32 @@ def one(s,a,b):
     if s.count(a)!=1: raise ValueError("Active source does not match expected anchor: "+a[:120])
     return s.replace(a,b,1)
 
-def auth(base):
-    assert "export class RakanTransisiEntrypoint" in base
-    assert " async beginTelegram(" not in base
+def auth_module():
     core=(HERE/"rakan_telegram_broker.mjs").read_text().replace("export function ","function ")
     http=(HERE/"rakan_telegram_http.mjs").read_text().split("\n",1)[1].replace("export function ","function ").replace("export const ","const ").replace("export async function ","async function ")
-    config='''function pilotPolicy(env) {
+    config=r'''function pilotPolicy(env) {
   const owner=env.RAKAN_PILOT_OWNER_SUBJECT, email=env.RAKAN_PILOT_OWNER_EMAIL;
   const pilot=env.RAKAN_PILOT_OWNER_ONLY==='1';
   const general=env.RAKAN_MEMBER_ROLLOUT_VERIFIED==='1';
   // Fail closed when neither explicit owner-only pilot nor post-test release is selected.
   return {enabled:pilot||general, owner:pilot ? (/^[1-9][0-9]{0,17}$/.test(owner||'')?owner:'invalid') : null,
-    email:pilot ? (/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email||'') ? email.trim().toLowerCase() : '') : null};
+    email:pilot ? (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email||'') ? email.trim().toLowerCase() : '') : null};
 }'''
-    joined=core+"\n"+http+"\n"+config
-    src=base+"\n\nconst __rakanTelegramBridge20261222=(()=>{\n"+joined+"\nreturn {rakanTelegramHttp,rakanTelegramReady,focusedTelegramBroker,pilotPolicy};\n})();\n"
+    # Keep the broker's private constants separate from the HTTP adapter's.
+    # Both standalone modules declare HEX.
+    joined=("const telegramRakanBroker=(()=>{\n"+core+
+            "\nreturn telegramRakanBroker;\n})();\n"+http+"\n"+config)
+    src="const __rakanTelegramBridge20261222=(()=>{\n"+joined+"\nreturn {rakanTelegramHttp,rakanTelegramReady,focusedTelegramBroker,pilotPolicy};\n})();\n"
+    src=one(src,"const key=env.RAKAN_TELEGRAM_ATTEST_KEY;\n return env.RAKAN_TELEGRAM_ENABLED==='1'", "const key=env.RAKAN_TELEGRAM_ATTEST_KEY;\n return pilotPolicy(env).enabled&&env.RAKAN_TELEGRAM_ENABLED==='1'")
+    src=one(src,"const proof=await focusedTelegramBroker(env).claimVerifiedTelegram(obj);",
+      """const pilot=pilotPolicy(env);if(pilot.owner!==null&&obj.subject!==pilot.owner)return reply(403);
+  const proof=await focusedTelegramBroker(env).claimVerifiedTelegram(obj);""")
+    return src
+
+def auth(base):
+    assert "export class RakanTransisiEntrypoint" in base
+    assert " async beginTelegram(" not in base
+    src=base+"\n\n"+auth_module()
     src=one(src,"export default {async fetch(req,env){",
       "export default {async fetch(req,env){\n const telegramClaim=await __rakanTelegramBridge20261222.rakanTelegramHttp(req,env,validKey);\n if(telegramClaim)return telegramClaim;")
     src=one(src,"function rakanBroker({db,enabled=false,lookupEmail,clock",
@@ -40,10 +51,6 @@ def auth(base):
       """ #scope(){const p=__rakanTelegramBridge20261222.pilotPolicy(this.env);return __CikguRakanBroker369af17b.rakanBroker({db:this.env.DB,enabled:p.enabled&&this.env.RAKAN_TRANSISI_EMAIL_ENABLED==='1',telegramEnabled:__rakanTelegramBridge20261222.rakanTelegramReady(this.env),owner:p.owner,ownerEmail:p.email,lookupEmail:email=>emailLookup(this.env.AUTH_LOOKUP_SECRET,email)});}
  beginTelegram(b){return __rakanTelegramBridge20261222.focusedTelegramBroker(this.env).beginTelegram(b);}
  consumeTelegram(p,b){return __rakanTelegramBridge20261222.focusedTelegramBroker(this.env).consumeTelegram(p,b);}""")
-    src=one(src,"const key=env.RAKAN_TELEGRAM_ATTEST_KEY;\n return env.RAKAN_TELEGRAM_ENABLED==='1'", "const key=env.RAKAN_TELEGRAM_ATTEST_KEY;\n return pilotPolicy(env).enabled&&env.RAKAN_TELEGRAM_ENABLED==='1'")
-    src=one(src,"const proof=await focusedTelegramBroker(env).claimVerifiedTelegram(obj);",
-      """const pilot=pilotPolicy(env);if(pilot.owner!==null&&obj.subject!==pilot.owner)return reply(403);
-  const proof=await focusedTelegramBroker(env).claimVerifiedTelegram(obj);""")
     return src
 
 def checkout(base):
