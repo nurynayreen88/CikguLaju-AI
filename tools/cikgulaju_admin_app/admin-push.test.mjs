@@ -28,3 +28,14 @@ test('opt-in branch only, two sets, once each and no identity fields',async()=>{
 test('failed send retries only after delay using same notification tag',async()=>{const f=setup();await f.req('/admin-app/push-device','POST',subscription);await f.push.queue(f.env,'bright');f.status(503);await f.push.drain(f.env);await f.push.drain(f.env);assert.equal(f.delivered.length,1);f.status(201);f.advance(90001);await f.push.drain(f.env);assert.equal(f.delivered.length,2);assert.equal(f.delivered[0][1].tag,f.delivered[1][1].tag);});
 test('disable or expired registration removes queue',async()=>{const f=setup();await f.req('/admin-app/push-device','POST',subscription);await f.push.queue(f.env,'bright');assert.equal((await f.req('/admin-app/push-device','DELETE',{endpoint:ep})).status,204);await f.push.drain(f.env);assert.equal(f.delivered.length,0);await f.req('/admin-app/push-device','POST',subscription);await f.push.queue(f.env,'bright');f.status(410);await f.push.drain(f.env);assert.equal(f.db.prepare('SELECT COUNT(*) n FROM cl_admin_push_device_v1').get().n,0);assert.equal(f.db.prepare('SELECT COUNT(*) n FROM cl_admin_push_queue_v1').get().n,0);});
 test('disabled by default and notification click opens fixed admin area',async()=>{const f=setup();const sw=await f.req('/admin-app/sw.js');const js=await sw.text();assert.match(js,/showNotification/);assert.match(js,/new URL\('\/admin-app\/'/);f.env.CL_ADMIN_PUSH_ENABLED='0';assert.equal((await f.req('/admin-app/sw.js')).status,404);});
+test('pinned Web Push dependency builds a fixture request without sending it',async()=>{
+ const {buildPushPayload}=await import('@block65/webcrypto-web-push');
+ const s=crypto.subtle;
+ const sender=await s.generateKey({name:'ECDSA',namedCurve:'P-256'},true,['sign','verify']);
+ const phone=await s.generateKey({name:'ECDH',namedCurve:'P-256'},true,['deriveBits']);
+ const encoded=async k=>Buffer.from(await s.exportKey('raw',k)).toString('base64url');
+ const vapid={subject:'mailto:cikgulaju@gmail.com',publicKey:await encoded(sender.publicKey),privateKey:(await s.exportKey('jwk',sender.privateKey)).d};
+ const fixture={endpoint:ep,expirationTime:null,keys:{p256dh:await encoded(phone.publicKey),auth:Buffer.from(crypto.getRandomValues(new Uint8Array(16))).toString('base64url')}};
+ const r=await buildPushPayload({data:{product:'bright',tag:crypto.randomUUID()},options:{ttl:21600,urgency:'normal'}},fixture,vapid);
+ assert.equal(r.method.toUpperCase(),'POST');assert.equal(r.headers['content-encoding'],'aes128gcm');assert.ok(r.body.byteLength>0);
+});
