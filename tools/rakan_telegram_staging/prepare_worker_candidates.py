@@ -38,7 +38,7 @@ def auth(base):
     src=one(src,"export default {async fetch(req,env){",
       "export default {async fetch(req,env){\n const telegramClaim=await __rakanTelegramBridge20261222.rakanTelegramHttp(req,env,validKey);\n if(telegramClaim)return telegramClaim;")
     src=one(src,"function rakanBroker({db,enabled=false,lookupEmail,clock",
-      "function rakanBroker({db,enabled=false,telegramEnabled=false,owner=null,ownerEmail=null,lookupEmail,clock")
+      "function rakanBroker({db,enabled=false,emailEnabled=enabled,telegramEnabled=false,owner=null,ownerEmail=null,lookupEmail,clock")
     src=one(src,"const now=clock(),ident=await lookupEmail(email);",
       "if(ownerEmail!==null&&email!==ownerEmail)return null;\n  const now=clock(),ident=await lookupEmail(email);")
     src=one(src,"AND (SELECT COUNT(*) FROM \"+authority+\" WHERE identity_digest=?)=1\",d,now+600,ident,ident)",
@@ -48,9 +48,13 @@ def auth(base):
     src=one(src,"AND (SELECT COUNT(*) FROM \"+authority+\" WHERE identity_digest=c.identity_digest)=1\",d,now,0)",
       """AND (SELECT COUNT(*) FROM "+authority+" WHERE identity_digest=c.identity_digest)=1 AND (? IS NULL OR c.subject=?)",d,now,telegramEnabled?1:0,owner,owner)""")
     src=one(src," #scope(){return __CikguRakanBroker369af17b.rakanBroker({db:this.env.DB,enabled:this.env.RAKAN_TRANSISI_EMAIL_ENABLED==='1',lookupEmail:email=>emailLookup(this.env.AUTH_LOOKUP_SECRET,email)});}",
-      """ #scope(){const p=__rakanTelegramBridge20261222.pilotPolicy(this.env);return __CikguRakanBroker369af17b.rakanBroker({db:this.env.DB,enabled:p.enabled&&this.env.RAKAN_TRANSISI_EMAIL_ENABLED==='1',telegramEnabled:__rakanTelegramBridge20261222.rakanTelegramReady(this.env),owner:p.owner,ownerEmail:p.email,lookupEmail:email=>emailLookup(this.env.AUTH_LOOKUP_SECRET,email)});}
+      """ #scope(){const p=__rakanTelegramBridge20261222.pilotPolicy(this.env);return __CikguRakanBroker369af17b.rakanBroker({db:this.env.DB,enabled:p.enabled&&(this.env.RAKAN_TRANSISI_EMAIL_ENABLED==='1'||__rakanTelegramBridge20261222.rakanTelegramReady(this.env)),emailEnabled:this.env.RAKAN_TRANSISI_EMAIL_ENABLED==='1',telegramEnabled:__rakanTelegramBridge20261222.rakanTelegramReady(this.env),owner:p.owner,ownerEmail:p.email,lookupEmail:email=>emailLookup(this.env.AUTH_LOOKUP_SECRET,email)});}
  beginTelegram(b){return __rakanTelegramBridge20261222.focusedTelegramBroker(this.env).beginTelegram(b);}
  consumeTelegram(p,b){return __rakanTelegramBridge20261222.focusedTelegramBroker(this.env).consumeTelegram(p,b);}""")
+    src=one(src,"  if(!enabled||typeof email!=='string'||email.length>254",
+      "  if(!enabled||!emailEnabled||typeof email!=='string'||email.length>254")
+    src=one(src,"  if(!enabled||typeof proof!=='string'||!HEX.test(proof))return null;",
+      "  if(!enabled||!emailEnabled||typeof proof!=='string'||!HEX.test(proof))return null;")
     return src
 
 def checkout(base):
