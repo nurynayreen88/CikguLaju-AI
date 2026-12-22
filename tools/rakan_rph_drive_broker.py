@@ -104,7 +104,7 @@ def _admit(env, req, alias, digest):
             and hmac.compare_digest(auth[1], key))
 
 
-def _drive_chunks(remaining):
+def _drive_chunks(remaining, *, archive_file=_FILE, archive_size=_SIZE):
     _phase("worker_import")
     # Imports run only on verified demand, inside the serving WSGI worker. Nothing imports in a background thread.
     from google.oauth2 import service_account
@@ -142,7 +142,7 @@ def _drive_chunks(remaining):
     for attempt in ((1,) if warming else (1, 2)):
         _phase("drive_headers", attempt)
         try:
-            connection = requests.get(_DRIVE + _FILE, params={"alt": "media"},
+            connection = requests.get(_DRIVE + archive_file, params={"alt": "media"},
                                 headers={"Authorization": "Bearer " + cred.token, "Accept-Encoding": "identity"},
                                 stream=True, timeout=_timeouts(remaining, _WARM_DRIVE_READ_TIMEOUT if warming else _DRIVE_READ_TIMEOUT,
                                                                _WARM_CONNECT_TIMEOUT if warming else _CONNECT_TIMEOUT),
@@ -157,7 +157,7 @@ def _drive_chunks(remaining):
             if src.status_code != 200 or src.headers.get("Content-Encoding", "identity").lower() != "identity":
                 raise ValueError("Drive response")
             reported = src.headers.get("Content-Length")
-            if reported is not None and reported != str(_SIZE):
+            if reported is not None and reported != str(archive_size):
                 raise ValueError("upstream size")
             _phase("drive_body")
             remaining()
@@ -168,7 +168,7 @@ def _drive_chunks(remaining):
         return
 
 
-def _archive(chunks=None, timer=monotonic):
+def _archive(chunks=None, timer=monotonic, *, expected_size=_SIZE, expected_sha=_SHA):
     chunks = _drive_chunks if chunks is None else chunks
     deadline = timer() + (_WARM_BUDGET if _cache_mode() else _BUDGET)
 
@@ -183,7 +183,7 @@ def _archive(chunks=None, timer=monotonic):
     digest = hashlib.sha256()
     for block in chunks(remaining):
         remaining()
-        if not isinstance(block, bytes) or len(total) + len(block) > _SIZE:
+        if not isinstance(block, bytes) or len(total) + len(block) > expected_size:
             raise ValueError("archive size")
         digest.update(block)
         total.extend(block)
@@ -192,7 +192,7 @@ def _archive(chunks=None, timer=monotonic):
             trace["bytes"] = len(total)
     _phase("verify")
     remaining()
-    if len(total) != _SIZE or not hmac.compare_digest(digest.hexdigest(), _SHA):
+    if len(total) != expected_size or not hmac.compare_digest(digest.hexdigest(), expected_sha):
         raise ValueError("archive verification")
     return bytes(total)
 
@@ -277,3 +277,45 @@ def archive(alias, digest):
         _LOCK.release()
     _LOG.info("RAKAN_RPH_RELAY_READY elapsed_ms=%d bytes=%d drive_attempts=%d", int((monotonic() - started) * 1000), len(data), trace["attempts"])
     return _reply(200, data, {"Content-Length": str(_SIZE), "X-Verified-Sha256": _SHA})
+
+
+# Restricted owner pilot: one approved Drive archive, separate key and no cache.
+_PILOT_ALIAS = "rph-biasa-23"
+_PILOT_DRIVE_ID = re.compile(r"[A-Za-z0-9_-]{20,100}\Z")
+_PILOT_SIZE = 2693071
+_PILOT_SHA = "b8da1208ec9316971528c01477c01572691b063381bf9c485de296fe36014cf6"
+_PILOT_LOCK = Lock()
+
+@bp.route("/internal/rakan-rph-canary/<alias>/<digest>", methods=["GET", "POST", "OPTIONS"], provide_automatic_options=False)
+def owner_reader_canary(alias, digest):
+    env = os.environ
+    key = env.get("CIKGULAJU_RAKAN_CANARY_RELAY_KEY", "")
+    auth = _BEARER.fullmatch(request.headers.get("Authorization", ""))
+    archive_file = env.get("CIKGULAJU_RAKAN_CANARY_FILE_ID", "")
+    other = ("CIKGULAJU_BRIGHT_SALE_RELAY_KEY", "CIKGULAJU_BRIGHT_DRIVE_RELAY_KEY",
+             "CIKGULAJU_D1_AUTH_APP_SECRET", "CIKGULAJU_RAKAN_RPH_RELAY_KEY",
+             "CIKGULAJU_BACKUP_BRIDGE_SECRET")
+    if not (env.get("RENDER_SERVICE_NAME") == _PINNED_SERVICES["staging"]
+            and env.get("CIKGULAJU_RAKAN_CANARY_RELAY_ENABLED") == "yes"
+            and request.method == "POST" and not request.query_string
+            and not request.headers.get("Transfer-Encoding") and not request.headers.get("Range")
+            and request.content_length in (None, 0)
+            and alias == _PILOT_ALIAS and digest == _PILOT_SHA and _PILOT_DRIVE_ID.fullmatch(archive_file)
+            and _HEX.fullmatch(key) and auth and hmac.compare_digest(auth[1], key)
+            and not any(hmac.compare_digest(key, v) for name in other
+                        if _HEX.fullmatch(v := env.get(name, "")))):
+        return _reply(404)
+    if not _PILOT_LOCK.acquire(blocking=False):
+        return _reply(503, headers={"Retry-After": "10"})
+    try:
+        data = _archive(chunks=lambda remaining: _drive_chunks(
+            remaining, archive_file=archive_file, archive_size=_PILOT_SIZE),
+            expected_size=_PILOT_SIZE, expected_sha=_PILOT_SHA)
+    except Exception:
+        # No credentials, file IDs, request data or exception strings reach logs.
+        _LOG.warning("rakan_owner_reader_canary failed")
+        return _reply(503, headers={"Retry-After": "10"})
+    finally:
+        _PILOT_LOCK.release()
+    return _reply(200, data, {"Content-Disposition": 'attachment; filename="RPH-Pendidikan-Islam-Jawi-PPKI-Tahun-3-4.zip"',
+                            "Content-Length": str(_PILOT_SIZE), "X-Verified-Sha256": _PILOT_SHA})
