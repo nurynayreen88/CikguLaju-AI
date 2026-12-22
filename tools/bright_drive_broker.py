@@ -451,3 +451,87 @@ def preserved_sale_payload():
 # Flask 3.1 nests the private Rakan blueprint without changing the existing URL prefix.
 from tools.rakan_rph_drive_broker import bp as _rakan_rph_bp
 bp.register_blueprint(_rakan_rph_bp)
+
+
+# Exact title-only guide revision; retain both historical release routes.
+_TITLEONLY_DRIVE_ID="15gnKMGYjCrIhH-6PhLlpEI6T680eLMzh"
+_TITLEONLY_SIZE=42697028
+_TITLEONLY_SHA="bd59a73235cf06c659ffd133bce87d4088cd74148d436b67b92c78a8c4161b3d"
+_titleonly_lock=Lock()
+_titleonly_cache=None
+_titleonly_retry_at=0.0
+
+
+def _titleonly_fill():
+    global _titleonly_cache,_titleonly_retry_at
+    trace={"phase":"start","bytes":0,"attempts":0}
+    try:
+        body=_sale_archive(trace,warming=True,archive_id=_TITLEONLY_DRIVE_ID,
+                           archive_size=_TITLEONLY_SIZE,archive_sha=_TITLEONLY_SHA)
+        _titleonly_cache=(_sale_time.monotonic()+_SALE_WARM_TTL,body)
+        _titleonly_retry_at=0.0
+        _log.info("BRIGHT_TITLEONLY_WARM_READY bytes=%d",len(body))
+    except Exception as exc:
+        _titleonly_cache=None
+        _titleonly_retry_at=_sale_time.monotonic()+_SALE_WARM_FAILURE_BACKOFF
+        _log.warning("BRIGHT_TITLEONLY_WARM_UNAVAILABLE phase=%s bytes=%d class=%s",
+                     trace["phase"],trace["bytes"],type(exc).__name__)
+    finally:
+        _titleonly_lock.release()
+
+
+@bp.post("/internal/bright-minds-sale-titleonly")
+def titleonly_sale_payload():
+    # Same Bright sale reader authority, same private interaction; no URL input or order data.
+    global _titleonly_cache,_titleonly_retry_at
+    token=os.environ.get("CIKGULAJU_BRIGHT_SALE_RELAY_KEY","")
+    got=request.headers.get("Authorization","")
+    if (not _sale_warm_enabled(os.environ)
+            or os.environ.get("CIKGULAJU_BRIGHT_SALE_RELAY_ENABLED")!="yes"
+            or not re.fullmatch(r"[a-f0-9]{64}",token)
+            or not re.fullmatch(r"Bearer [a-f0-9]{64}",got)
+            or not hmac.compare_digest(got[7:],token)
+            or request.query_string or request.headers.get("Transfer-Encoding")
+            or request.content_length not in (None,0)):
+        return Response(status=404)
+
+    def pending(seconds):
+        return Response(status=503,headers={"Retry-After":str(seconds),
+                                           "Cache-Control":"private, no-store"})
+
+    def available(body):
+        return Response(body,mimetype="application/zip",headers={
+            "Cache-Control":"private, no-store","Content-Length":str(_TITLEONLY_SIZE),
+            "X-Archive-SHA256":_TITLEONLY_SHA,"X-Content-Type-Options":"nosniff",
+            "X-Robots-Tag":"noindex, nofollow",
+        })
+
+    value=_titleonly_cache
+    if value and _sale_time.monotonic()<value[0]:
+        return available(value[1])
+    if not _titleonly_lock.acquire(blocking=False):
+        return pending(_SALE_WARM_RETRY_AFTER)
+    launched=False
+    try:
+        now=_sale_time.monotonic()
+        value=_titleonly_cache
+        if value and now<value[0]:
+            return available(value[1])
+        _titleonly_cache=None
+        if now<_titleonly_retry_at:
+            return pending(max(1,int(_titleonly_retry_at-now+.999)))
+        try:
+            Thread(target=_titleonly_fill,name="bright-sale-titleonly-warm",daemon=True).start()
+            launched=True
+        except RuntimeError:
+            _titleonly_retry_at=_sale_time.monotonic()+_SALE_WARM_FAILURE_BACKOFF
+            return pending(int(_SALE_WARM_FAILURE_BACKOFF))
+        return pending(_SALE_WARM_RETRY_AFTER)
+    finally:
+        if not launched:
+            _titleonly_lock.release()
+
+
+# Flask 3.1 nests the private Rakan blueprint without changing the existing URL prefix.
+from tools.rakan_rph_drive_broker import bp as _rakan_rph_bp
+bp.register_blueprint(_rakan_rph_bp)
