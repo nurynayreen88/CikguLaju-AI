@@ -58,6 +58,10 @@ def checkout(base):
     assert "BRIGHT_MINDS_TITLEONLY_RELAY_SHA" in base, "Do not overwrite active buyer ZIP"
     src=one(base," isEmailEnabled:__cikguRakanEmailReady,\n rateMail:rakanEmailRate,",
       " isEmailEnabled:__cikguRakanEmailReady,\n isTelegramEnabled:__cikguRakanTelegramReady,\n rateTelegram:rakanTelegramRate,\n rateMail:rakanEmailRate,")
+    src=one(src," return env.RAKAN_TRANSISI_EMAIL_ENABLED==='1'&&Boolean(env.RAKAN_TRANSISI_BROKER);",
+      " return Boolean(env.RAKAN_TRANSISI_BROKER)&&(env.RAKAN_TRANSISI_EMAIL_ENABLED==='1'||env.RAKAN_TELEGRAM_ENABLED==='1');")
+    src=one(src," return __cikguRakanAuthReady(env)&&mailEnabled(env);",
+      " return __cikguRakanAuthReady(env)&&env.RAKAN_TRANSISI_EMAIL_ENABLED==='1'&&mailEnabled(env);")
     src=one(src,"function __cikguRakanEmailReady(env){",
       """function __cikguRakanTelegramReady(env){
  return __cikguRakanAuthReady(env)&&env.RAKAN_TELEGRAM_ENABLED==='1';
@@ -85,6 +89,12 @@ return {releasedArchives,forEnv};})();""")
  const full=archive.id==='sk-kp2027-bi-t1-set'&&archive.sha256==='"""+NEW_HASH+"""'&&archive.bytes==="""+str(NEW_SIZE)+"""&&env.RAKAN_BRIGHT_FULL_VERIFIED_SHA===archive.sha256;
  if(!original&&!full)return null;
  const u=hosts[env.RAKAN_RPH_RELAY_TARGET]+'/internal/rakan-rph/'+archive.id+'/'+archive.sha256;""")
+    # When both collections are enabled, land on the existing member hub.
+    redirect="__cikguRphReady(env)?ROOT+'/rph':__cikguRakanTransisiZipReady(env)?ROOT+'/muat-turun':ROOT"
+    assert src.count(redirect)==2, "Expected one redirect per verification method"
+    src=src.replace(redirect, "__cikguRphReady(env)&&__cikguRakanTransisiZipReady(env)?ROOT:"+redirect)
+    src=one(src,"Muat turun RPH Terbeza (Word)</a>","Pilih set RPH, termasuk Bright Minds</a>")
+    assert "Muat turun Set Transisi" in src, "Existing separately gated Transisi action must remain available"
     before=base.split("/* Bright Minds private checkout module.",1)[-1]
     after=src.split("/* Bright Minds private checkout module.",1)[-1]
     assert after==before, "Buyer routes, checkout, and sample content must remain byte-identical"
