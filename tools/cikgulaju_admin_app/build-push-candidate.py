@@ -12,7 +12,7 @@ def change(src, before, after):
 
 def build(raw):
     s=base.build(raw).decode('utf-8')
-    s=change(s,base.HOOK,'if(path==="/admin-app"||path.startsWith("/admin-app/")){const push=await __clAdminPush20261222.route(req,env);if(push)return push;return __clAdminApp20261222(req,env);}')
+    s=change(s,base.HOOK,'if(path==="/admin-app"||path.startsWith("/admin-app/")){const push=await __clAdminPush20261222.route(req,env,ctx);if(push)return push;return __clAdminApp20261222(req,env);}')
     s=change(s,'return {async fetch(req,env){','return {async fetch(req,env,ctx){')
     for line,product in [
       ("if(!result.meta.changes) return reply('Resit sudah diterima.',409);",'transisi'),
