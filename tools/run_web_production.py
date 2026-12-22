@@ -101,6 +101,10 @@ install_email_auth_ui(app)
 from web_v1_backup_owner_routes import bp as backup_owner_bp
 app.register_blueprint(backup_owner_bp)
 
+# The separate Rakan Telegram bridge is opt-in; it is off without its own scoped key.
+from web_v1_rakan_telegram_bridge import bp as rakan_telegram_bridge_bp
+app.register_blueprint(rakan_telegram_bridge_bp)
+
 # Separate opt-in owner-only status on the existing main Web shell.
 from web_v1_backup_main_owner import install as install_backup_main_owner
 install_backup_main_owner(app)
