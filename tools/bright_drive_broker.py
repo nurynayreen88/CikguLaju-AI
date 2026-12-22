@@ -176,7 +176,7 @@ _sale_lock=Lock()
 _sale_recent_verified=None  # Staging worker memory only; never written to disk.
 _sale_warm_retry_at=0.0
 
-def _sale_archive(trace=None,*,warming=False):
+def _sale_archive(trace=None,*,warming=False,archive_id=_SALE_DRIVE_ID,archive_size=_SALE_SIZE,archive_sha=_SALE_SHA):
     # On-demand only, after worker fork. No ZIP cache, partial response, or cross-scope credential.
     deadline=_sale_time.monotonic()+(_SALE_WARM_BUDGET if warming else _SALE_BUDGET)
     def phase(name,attempt=None):
@@ -224,7 +224,7 @@ def _sale_archive(trace=None,*,warming=False):
     for attempt in ((1,) if warming else (1,2)):
         phase("drive_headers",attempt)
         try:
-            response=requests.get(_DRIVE+_SALE_DRIVE_ID,params={"alt":"media"},headers={
+            response=requests.get(_DRIVE+archive_id,params={"alt":"media"},headers={
                "Authorization":"Bearer "+cred.token,"Accept-Encoding":"identity"},
                stream=True,timeout=timeouts(_SALE_WARM_DRIVE_READ_TIMEOUT if warming else _SALE_DRIVE_READ_TIMEOUT),allow_redirects=False)
         except (requests.exceptions.ConnectTimeout,requests.exceptions.ReadTimeout):
@@ -236,13 +236,13 @@ def _sale_archive(trace=None,*,warming=False):
             if r.status_code!=200 or r.headers.get("Content-Encoding","identity").lower()!="identity":
                 raise ValueError("Drive archive unavailable")
             size=r.headers.get("Content-Length")
-            if size is not None and size!=str(_SALE_SIZE):
+            if size is not None and size!=str(archive_size):
                 raise ValueError("Unexpected upstream size")
             phase("drive_body")
             remaining()
             for block in r.iter_content(65536):
                 remaining()
-                if not isinstance(block,bytes) or len(block)+len(file)>_SALE_SIZE:
+                if not isinstance(block,bytes) or len(block)+len(file)>archive_size:
                     raise ValueError("Unexpected archive size")
                 if block:
                     file.extend(block)
@@ -252,7 +252,7 @@ def _sale_archive(trace=None,*,warming=False):
         break
     phase("verify")
     remaining()
-    if len(file)!=_SALE_SIZE or not hmac.compare_digest(sha.hexdigest(),_SALE_SHA):
+    if len(file)!=archive_size or not hmac.compare_digest(sha.hexdigest(),archive_sha):
         raise ValueError("Unexpected archive")
     return bytes(file)
 
@@ -367,6 +367,86 @@ def sale_payload():
         "X-Content-Type-Options":"nosniff",
         "X-Robots-Tag":"noindex, nofollow",
     })
+
+
+# An additive sale edition. Existing Bright orders keep their immutable route and archive.
+_PRESERVED_DRIVE_ID="1IaQmfq5uB2kyaseAduEi16SAho_EmjWX"
+_PRESERVED_SIZE=43417150
+_PRESERVED_SHA="bc285d47907b0c4bec1254e7110b0017e2988831f75196dbc7d9b577dca9bbe5"
+_preserved_lock=Lock()
+_preserved_cache=None
+_preserved_retry_at=0.0
+
+
+def _preserved_fill():
+    global _preserved_cache,_preserved_retry_at
+    trace={"phase":"start","bytes":0,"attempts":0}
+    try:
+        body=_sale_archive(trace,warming=True,archive_id=_PRESERVED_DRIVE_ID,
+                           archive_size=_PRESERVED_SIZE,archive_sha=_PRESERVED_SHA)
+        _preserved_cache=(_sale_time.monotonic()+_SALE_WARM_TTL,body)
+        _preserved_retry_at=0.0
+        _log.info("BRIGHT_PRESERVED_WARM_READY bytes=%d",len(body))
+    except Exception as exc:
+        _preserved_cache=None
+        _preserved_retry_at=_sale_time.monotonic()+_SALE_WARM_FAILURE_BACKOFF
+        _log.warning("BRIGHT_PRESERVED_WARM_UNAVAILABLE phase=%s bytes=%d class=%s",
+                     trace["phase"],trace["bytes"],type(exc).__name__)
+    finally:
+        _preserved_lock.release()
+
+
+@bp.post("/internal/bright-minds-sale-preserved")
+def preserved_sale_payload():
+    # Same Bright sale reader authority, same private interaction; no URL input or order data.
+    global _preserved_cache,_preserved_retry_at
+    token=os.environ.get("CIKGULAJU_BRIGHT_SALE_RELAY_KEY","")
+    got=request.headers.get("Authorization","")
+    if (not _sale_warm_enabled(os.environ)
+            or os.environ.get("CIKGULAJU_BRIGHT_SALE_RELAY_ENABLED")!="yes"
+            or not re.fullmatch(r"[a-f0-9]{64}",token)
+            or not re.fullmatch(r"Bearer [a-f0-9]{64}",got)
+            or not hmac.compare_digest(got[7:],token)
+            or request.query_string or request.headers.get("Transfer-Encoding")
+            or request.content_length not in (None,0)):
+        return Response(status=404)
+
+    def pending(seconds):
+        return Response(status=503,headers={"Retry-After":str(seconds),
+                                           "Cache-Control":"private, no-store"})
+
+    def available(body):
+        return Response(body,mimetype="application/zip",headers={
+            "Cache-Control":"private, no-store","Content-Length":str(_PRESERVED_SIZE),
+            "X-Archive-SHA256":_PRESERVED_SHA,"X-Content-Type-Options":"nosniff",
+            "X-Robots-Tag":"noindex, nofollow",
+        })
+
+    value=_preserved_cache
+    if value and _sale_time.monotonic()<value[0]:
+        return available(value[1])
+    if not _preserved_lock.acquire(blocking=False):
+        return pending(_SALE_WARM_RETRY_AFTER)
+    launched=False
+    try:
+        now=_sale_time.monotonic()
+        value=_preserved_cache
+        if value and now<value[0]:
+            return available(value[1])
+        _preserved_cache=None
+        if now<_preserved_retry_at:
+            return pending(max(1,int(_preserved_retry_at-now+.999)))
+        try:
+            Thread(target=_preserved_fill,name="bright-sale-preserved-warm",daemon=True).start()
+            launched=True
+        except RuntimeError:
+            _preserved_retry_at=_sale_time.monotonic()+_SALE_WARM_FAILURE_BACKOFF
+            return pending(int(_SALE_WARM_FAILURE_BACKOFF))
+        return pending(_SALE_WARM_RETRY_AFTER)
+    finally:
+        if not launched:
+            _preserved_lock.release()
+
 
 # Flask 3.1 nests the private Rakan blueprint without changing the existing URL prefix.
 from tools.rakan_rph_drive_broker import bp as _rakan_rph_bp
