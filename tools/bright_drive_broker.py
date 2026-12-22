@@ -531,7 +531,3 @@ def titleonly_sale_payload():
         if not launched:
             _titleonly_lock.release()
 
-
-# Flask 3.1 nests the private Rakan blueprint without changing the existing URL prefix.
-from tools.rakan_rph_drive_broker import bp as _rakan_rph_bp
-bp.register_blueprint(_rakan_rph_bp)
