@@ -54,6 +54,12 @@ def create_blueprint():
         return jsonify({"error":message,"code":code}),status
 
     def account_for_request():
+        from native_original_access import native_account_for_endpoint
+        native = native_account_for_endpoint()
+        if native is not None:
+            if native.get("native_verified_member") is True and has_active_paid_access(native):
+                return {}, native, None
+            return None,None,error("Akaun belum disahkan.",403,"ACCOUNT_NOT_VERIFIED")
         config=_config()
         if not config or config.get("account_backend")!="supabase":
             return None,None,error("Semakan akses Web belum tersedia.",503,"LOGIN_BACKEND_UNAVAILABLE")
@@ -70,7 +76,7 @@ def create_blueprint():
 
     @bp.get("/api/kp2027/sk/tahun-1/bahasa-melayu-sk/available")
     def available():
-        _,_,denied=account_for_request()
+        _,account,denied=account_for_request()
         if denied is not None:return denied
         if not bm.ready():
             return error("Sumber RPH Bahasa Melayu SK masih dalam semakan.",503,"BM_SOURCE_UNAVAILABLE")
@@ -86,10 +92,10 @@ def create_blueprint():
             return jsonify({"groups":{"A":[x["no"] for x in items],"B":[]},"items":{"A":items,"B":[]},
                             "source":"kp2027-bm-theme-v1","catalog_mode":THEME_BANK,
                             "academic_status":"SEMAKAN PELAKSANAAN","rph_variants":["lengkap"],
-                            "legacy_five_p_available":bool(release.released_groups().get("A",[])),
+                            "legacy_five_p_available":not account.get("native_verified_member") and bool(release.released_groups().get("A",[])),
                             "five_p_groups":{"A":[],"B":[]}})
         records=bm.approved_source()
-        released_groups=release.released_groups()
+        released_groups={} if account.get("native_verified_member") else release.released_groups()
         five_p_groups={"A":released_groups.get("A",[]),"B":[]}
         return jsonify({
             "groups":{"A":list(range(1,bm.COUNTS["A"]+1)),"B":[]},
@@ -136,6 +142,8 @@ def create_blueprint():
             return error("PdP yang dipilih belum tersedia.",404,"LESSON_NOT_AVAILABLE")
         config,account,denied=account_for_request()
         if denied is not None:return denied
+        if account.get("native_verified_member") and variant=="5p":
+            return error("Sumber RPH 5P belum disambungkan.",503,"NATIVE_FEATURE_NOT_READY")
         paid=has_active_paid_access(account)
         if not paid:
             remaining=account.get("free_remaining")

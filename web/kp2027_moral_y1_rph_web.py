@@ -168,6 +168,12 @@ def create_blueprint(*, sjkc=False, pj_sjkc=False, math_sjkc=False, alam_sjkc=Fa
         return jsonify({"error":message,"code":code}),status
 
     def account_for_request():
+        from native_original_access import native_account_for_endpoint
+        verified = native_account_for_endpoint()
+        if verified is not None:
+            if textbook_edition or not has_active_paid_access(verified):
+                return None,None,error("Akaun belum disahkan.",403,"ACCOUNT_NOT_VERIFIED")
+            return _config() or {},verified,None
         config=_config()
         if not config or config.get("account_backend")!="supabase":
             return None,None,error("Semakan akses Web belum tersedia.",503,"LOGIN_BACKEND_UNAVAILABLE")

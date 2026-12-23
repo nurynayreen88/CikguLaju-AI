@@ -771,6 +771,10 @@ def _teacher_context():
 
 
 def _fill_roster_count(teacher, account):
+    # Backup member identity is verified independently; do not query the legacy
+    # pupil roster through it. Teachers may provide the count themselves.
+    if account.get("native_verified_member") is True:
+        return
     if teacher["students"] or not teacher["class"]:
         return
     from datetime import datetime

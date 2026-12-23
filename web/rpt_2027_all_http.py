@@ -547,6 +547,76 @@ def catalog_data(*,root=ROOT, allowed=True, personalization_allowed=False):
         "note":"RPT PDF mengikut akses sedia ada. RPT Word hanya untuk Rakan Pembangun dan langganan aktif apabila fail Word disahkan tersedia.",
     }
 
+def _native_rpt_source(subject, year, root):
+    """Unpersonalized PDF from the approved source; no legacy profile access."""
+    if subject not in SUBJECTS or type(year) is not int or year not in SUBJECTS[subject][1] or year == 1:
+        return None
+    # Do not replace an already-selected modern Word-master release with
+    # an older PDF. Those transformations need their own separate verified path.
+    if _unified_entry(subject, year, root) is not None:
+        return None
+    integrated, digest = _integrated_english_file(subject, year, root)
+    if integrated is not None:
+        return (integrated, digest, "SEMAKAN GURU") if digest is not None else None
+    if subject == "matematik" and year in matematik_sk.DIGESTS:
+        path = matematik_sk.document_path(year, root=Path(root)/"matematik")
+        digest = matematik_sk.DIGESTS[year]
+        return (path, digest, "TERSEDIA") if path is not None else None
+    if subject == "sains" and year in native_word.APPROVED_SCIENCE_PINS:
+        path = _approved_sk_science_file(subject, year, root)
+        if path is None:
+            return None
+        # document_path validates the pinned source internally.
+        return path, hashlib.sha256(path.read_bytes()).hexdigest(), "TERSEDIA"
+    path = _staged_file(subject, year, root=root)
+    entry = _release_manifest(root).get(f"{subject}:{year}")
+    if path is None or not entry:
+        return None
+    return path, entry["sha256"], "DRAF"
+
+def _native_rpt_catalog(root):
+    from native_original_access import rpt_enabled_for_request
+    subjects = []
+    if rpt_enabled_for_request():
+        for code, spec in SUBJECTS.items():
+            entries = []
+            for year in spec[1]:
+                source = _native_rpt_source(code, year, root)
+                if source is None:
+                    continue
+                entry = {"year":year,"pdf_ready":True,"download_enabled":True,
+                         "docx_ready":False,"word_paid_only":True,"docx_url":None,
+                         "status":source[2],"is_draft":source[2]!="TERSEDIA",
+                         "note":"PDF sumber disahkan; profil sekolah belum disambungkan."}
+                if code=="english":
+                    entry["year_label"]=f"Year {year}"
+                entries.append(entry)
+            if entries:
+                subjects.append({"code":code,"label":spec[0],"years":entries})
+    count=sum(len(i["years"]) for i in subjects)
+    return {"year":2027,"format":"pdf","allowed":True,"personalization_allowed":False,
+            "subjects":subjects,"total_rpt":count,"available_rpt":count,
+            "total_display_choices":count,"year1_coming_soon":0,
+            "note":"RPT asal PDF yang disahkan sahaja; Word dan cetakan profil belum disambungkan."}
+
+def _native_rpt_download(subject, year, root):
+    source = _native_rpt_source(subject, year, root)
+    if source is None:
+        return jsonify({"error":"RPT ini belum tersedia melalui akses sandaran."}),503
+    path, digest, status = source
+    try:
+        content=path.read_bytes()
+        if path.is_symlink() or not 8000<=len(content)<=25*1024*1024 or not content.startswith(b"%PDF-") or not hmac.compare_digest(hashlib.sha256(content).hexdigest(),digest):
+            return jsonify({"error":"Sumber PDF tidak sepadan."}),503
+    except (OSError, ValueError, TypeError):
+        return jsonify({"error":"Sumber PDF belum dapat disahkan."}),503
+    response=send_file(BytesIO(content),mimetype="application/pdf",as_attachment=True,
+                       conditional=False,download_name=path.name)
+    response.headers["X-RPT-Source-SHA256"]=digest
+    response.headers["X-RPT-Personalization-Allowed"]="0"
+    response.headers["Cache-Control"]="private, no-store"
+    return response
+
 def create_all_rpt_blueprint(*,root=ROOT):
     bp=Blueprint("all_rpt_2027_pdf",__name__)
     from web.calendar_2027_download import install_routes
@@ -568,6 +638,9 @@ def create_all_rpt_blueprint(*,root=ROOT):
         account,error=_account()
         if error is not None:
             return error
+        from native_original_access import native_account_for_endpoint
+        if native_account_for_endpoint() is not None:
+            return jsonify(_native_rpt_catalog(root))
         paid = _has_paid_access(account)
         data = catalog_data(root=root, allowed=True, personalization_allowed=paid)
         # Extend only the live Web response; retain historical 56-source
@@ -1141,6 +1214,9 @@ def create_all_rpt_blueprint(*,root=ROOT):
 
     @bp.get("/api/rpt/2027/all/<subject>/<int:year>.pdf")
     def download(subject,year):
+        from native_original_access import native_account_for_endpoint
+        if native_account_for_endpoint() is not None:
+            return _native_rpt_download(subject,year,root)
         if subject in SCHOOL_ROUTE_BY_CODE:
             school, slug = SCHOOL_ROUTE_BY_CODE[subject]
             return download_sjk(slug, year, "pdf", school)
