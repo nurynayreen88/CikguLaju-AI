@@ -187,18 +187,25 @@ def options():
     """Read-only dropdowns for authenticated existing accounts only."""
     from web_v1_telegram_auth_routes import _config, COOKIE, _lookup
     from web_v1_sessions import verify_session_ticket
-    config = _config()
-    if config is None:
-        return jsonify({"error": "Login not configured", "code": "WEB_AUTH_CONFIG_MISSING"}), 503
-    uid = verify_session_ticket(request.cookies.get(COOKIE), config["CIKGULAJU_WEB_SESSION_SECRET"])
-    if uid is None:
-        return jsonify({"error": "Authentication required"}), 401
-    try:
-        account = _lookup(config, uid)
-    except Exception:
-        return jsonify({"error": "Account lookup unavailable", "code": "TELEGRAM_ACCOUNT_SOURCE_UNAVAILABLE"}), 503
-    if not account or account.get("telegram_user_id") != uid:
-        return jsonify({"error": "Existing account required"}), 403
+    from native_original_access import native_account_for_endpoint
+    native_account=native_account_for_endpoint()
+    if native_account is not None:
+        account=native_account
+        uid=account["telegram_user_id"]
+        config=_config() or {}
+    else:
+        config = _config()
+        if config is None:
+            return jsonify({"error": "Login not configured", "code": "WEB_AUTH_CONFIG_MISSING"}), 503
+        uid = verify_session_ticket(request.cookies.get(COOKIE), config["CIKGULAJU_WEB_SESSION_SECRET"])
+        if uid is None:
+            return jsonify({"error": "Authentication required"}), 401
+        try:
+            account = _lookup(config, uid)
+        except Exception:
+            return jsonify({"error": "Account lookup unavailable", "code": "TELEGRAM_ACCOUNT_SOURCE_UNAVAILABLE"}), 503
+        if not account or account.get("telegram_user_id") != uid:
+            return jsonify({"error": "Existing account required"}), 403
     if request.args.get("rph_today") == "1" and config.get("account_backend") == "supabase":
         from flask import after_this_request
         from web.rph_today_progress import lesson_number, lesson_signer
