@@ -1008,7 +1008,8 @@ def english_approved_rph():
 def preview_security_headers(response):
     response.headers["X-Content-Type-Options"] = "nosniff"
     from web_v1_backup_main_owner import preview_referrer_policy
-    response.headers["Referrer-Policy"] = preview_referrer_policy(request.blueprint)
+    from flask import g
+    response.headers["Referrer-Policy"] = "same-origin" if getattr(g, "cikgulaju_native_rakan_response", False) is True else preview_referrer_policy(request.blueprint)
     response.headers["X-Frame-Options"] = "DENY"
     response.headers["Cache-Control"] = "no-store, private"
     return response
