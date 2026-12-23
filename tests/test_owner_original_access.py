@@ -70,6 +70,20 @@ class TestOwnerOriginal(unittest.TestCase):
         self.flags["CIKGULAJU_D1_OWNER_ORIGINAL_SHELL_ENABLED"]="0"
         self.assertFalse(self.get("/api/auth/telegram/session").json["authenticated"])
 
+    def test_reuse_existing_owner_pilot_without_new_environment_slots(self):
+        for key in tuple(self.flags):
+            if key.startswith("CIKGULAJU_D1_OWNER_ORIGINAL_"):
+                del self.flags[key]
+        self.assertEqual(self.get("/api/auth/telegram/session").json["status"],"Pemilik CikguLaju")
+        self.assertEqual(self.get("/api/options").json["telegram_user_id"],123)
+        self.assertFalse(self.get("/api/rpt/2027/catalog").json["enabled"])
+        self.assertEqual(self.get("/api/admin/data").status_code,503)
+        self.assertEqual(self.client.post("/api/web/rph/word",base_url=MAIN,headers={"Origin":MAIN}).status_code,200)
+        self.subject="999"
+        self.assertEqual(self.get("/api/options").status_code,503)
+        self.flags["CIKGULAJU_D1_OWNER_PILOT"]="0"
+        self.assertFalse(self.get("/api/auth/telegram/session").json["authenticated"])
+
     def test_revocation(self):
         self.assertEqual(self.client.post("/api/auth/telegram/logout",base_url=MAIN,headers={"Origin":MAIN}).status_code,200)
         self.assertFalse(self.active)
