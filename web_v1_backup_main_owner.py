@@ -213,6 +213,8 @@ def preview_referrer_policy(blueprint):
 
 def install(app):
     from flask import jsonify, request, make_response, redirect, send_file, g
+    from owner_original_access import install_owner_original, owner_original_context, owner_original_enabled
+    install_owner_original(app)
 
     def private(response):
         response = app.make_response(response)
@@ -379,6 +381,21 @@ def install(app):
         if ok is True:
             csrf = secrets.token_urlsafe(32)
             if context is not None:
+                if owner_original_enabled(os.environ):
+                    try:
+                        verified=owner_original_context(request.cookies.get(COOKIE),os.environ)
+                    except Exception:
+                        return private(("Sesi pemilik belum dapat disahkan.",503))
+                    if verified is not None:
+                        from native_original_access import render_original_shell
+                        response.set_data(render_original_shell(page).replace(
+                            "Rakan Pembangun disahkan melalui akses sandaran.",
+                            "Sesi pemilik disahkan melalui akses sandaran.").replace(' <a href="https://cikgulaju-rakan-zip-pilot.nurynayreen88-44f.workers.dev/transisi/rakan">Muat turun ZIP sedia ada</a>.',''))
+                        response.headers.pop("ETag",None)
+                        response.headers.pop("Last-Modified",None)
+                        g.cikgulaju_native_rakan_response=True
+                        g.cikgulaju_verified_owner_forms=True
+                        return private(response)
                 try:
                     rph_query = None
                     if request.path.rstrip("/") == "/menu/sediakan-rph":

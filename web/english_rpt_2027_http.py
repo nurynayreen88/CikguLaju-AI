@@ -48,6 +48,10 @@ def _has_paid_access(account):
 
 
 def _account():
+    from native_original_access import native_account_for_endpoint
+    account=native_account_for_endpoint()
+    if account is not None:
+        return account, None
     from web_v1_telegram_auth_routes import _config, COOKIE, _lookup
     from web_v1_sessions import verify_session_ticket
     config = _config()
@@ -80,7 +84,7 @@ def create_english_rpt_blueprint(root=ROOT):
         if error is not None:
             return error
         return jsonify({"years": [2, 3, 4, 5, 6], "format": "pdf",
-                        "allowed": True, "personalization_allowed": _has_paid_access(account),
+                        "allowed": True, "personalization_allowed": _has_paid_access(account) and not account.get("native_verified_member",False),
                         "note": "RPT percuma untuk semua pengguna log masuk; cetakan nama dan logo memerlukan akses berbayar aktif."})
 
     @bp.get("/api/rpt/2027/english/<int:year>.pdf")
@@ -93,7 +97,7 @@ def create_english_rpt_blueprint(root=ROOT):
         path = integrated_pdf_path(root, year) or pdf_path(root, year)
         if not path.is_file():
             return jsonify({"error": "Verified RPT PDF not present on Web service"}), 503
-        paid_cover = _has_paid_access(account)
+        paid_cover = _has_paid_access(account) and not account.get("native_verified_member",False)
         if paid_cover:
             from web.rpt_school_cover import for_download
             from web.teacher_profile_store import ProfileUnavailable
