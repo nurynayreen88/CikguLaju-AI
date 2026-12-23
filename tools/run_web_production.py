@@ -109,6 +109,10 @@ app.register_blueprint(rakan_owner_telegram_pilot_bp)
 from web_v1_backup_main_owner import install as install_backup_main_owner
 install_backup_main_owner(app)
 
+# Separate, opt-in native Rakan session; never mints a legacy or ZIP session.
+from web_v1_native_rakan import install as install_native_rakan
+install_native_rakan(app)
+
 # Isolated KP2027 Year-1 Mathematics pilot; disabled by default and server-verified.
 from web.kp2027_math_canary_web import create_blueprint as create_kp2027_math_pilot
 app.register_blueprint(create_kp2027_math_pilot())
