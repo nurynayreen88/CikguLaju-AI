@@ -109,6 +109,8 @@ def private(body,status=200):
     return r
 
 def install(app):
+    from native_original_access import install as install_original_access
+    install_original_access(app,resolve_member,lambda ticket,env:bridge_call("revoke",{"ticket":ticket},env))
     @app.get(ROOT)
     def native_rakan_start():
         if not native_enabled(os.environ):return private("Laluan ini belum diaktifkan.",404)
@@ -168,11 +170,26 @@ def install(app):
         try:context=resolve_member(ticket,os.environ)
         except Exception:return private("Sesi Rakan belum dapat disemak. Cuba semula.",503)
         if context is None:return private(redirect(ROOT,303))
-        if request.path.rstrip("/") not in ("/","/menu/panduan","/menu/profil") or request.args:
+        from native_original_access import enabled as original_enabled,render_original_shell
+        original_mode=original_enabled(os.environ)
+        if not original_mode and (request.path.rstrip("/") not in ("/","/menu/panduan","/menu/profil") or request.args):
+            return private(redirect("/menu/panduan",303))
+        if original_mode and request.path.rstrip("/") in ("/menu/pusat-admin","/menu/affiliate"):
             return private(redirect("/menu/panduan",303))
         r=app.make_response(original(*args,**kwargs))
         if r.status_code!=200 or r.mimetype!="text/html":return r
         r.direct_passthrough=False
+        if original_mode:
+            # Original dashboard HTML and all pre-existing scripts are retained.
+            # APIs remain explicitly checked by native-only middleware.
+            try:r.set_data(render_original_shell(r.get_data(as_text=True)))
+            except (ValueError,KeyError,TypeError):return private("Dashboard asal belum tersedia.",503)
+            g.cikgulaju_native_rakan_response=True
+            r.headers["Cache-Control"]="private, no-store"
+            r.headers["X-Robots-Tag"]="noindex, nofollow"
+            r.headers.pop("ETag",None);r.headers.pop("Last-Modified",None)
+            r.vary.add("Cookie")
+            return r
         csrf=secrets.token_hex(32)
         try:r.set_data(render(r.get_data(as_text=True),context,request.path.rstrip("/"),csrf))
         except (ValueError,KeyError,TypeError):return private("Ruang Guru belum tersedia.",503)
