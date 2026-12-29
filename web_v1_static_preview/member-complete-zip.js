@@ -4,7 +4,7 @@
        list=document.getElementById('member-complete-zip-list'),status=document.getElementById('member-complete-zip-status');
  if(!view || !box || !list || !status)return;
  const api='/api/web/rph/member-complete-zip', opts={credentials:'same-origin',cache:'no-store',redirect:'error'};
- const aliases=new Set(['transisi-perdana-2027','transisi-ppki-2027','bright-minds-english-year1']);
+ const aliases=new Set(['transisi-perdana-2027','transisi-ppki-2027','bright-minds-english-year1','rph-terbeza-kssr-sk-draf']);
  const get=(tag,text)=>{const e=document.createElement(tag);e.textContent=text;return e;};
  let version=0;
  function clear(){box.hidden=true;list.replaceChildren();status.textContent='';}
@@ -17,7 +17,7 @@
        if(!aliases.has(row.alias)||typeof row.label!=='string'||typeof row.detail!=='string'||!Number.isSafeInteger(row.bytes)||row.bytes<=0)continue;
        const card=get('article','');card.className='teacher-timetable-section';
        card.append(get('h4',row.label),get('p',row.detail+' · '+(row.bytes/1000000).toFixed(1)+' MB'));
-       const button=get('button','Muat turun ZIP lengkap');button.type='button';
+       const button=get('button',row.alias==='rph-terbeza-kssr-sk-draf'?'Muat turun ZIP Draf Semakan Guru':'Muat turun ZIP lengkap');button.type='button';
        button.onclick=async()=>{
          button.disabled=true;status.textContent='Menyediakan pautan muat turun…';
          try{
