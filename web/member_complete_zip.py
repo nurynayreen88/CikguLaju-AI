@@ -18,8 +18,7 @@ FLAG = 'CIKGULAJU_MEMBER_COMPLETE_ZIP_ENABLED'
 MANIFEST_ENV = 'CIKGULAJU_MEMBER_COMPLETE_ZIP_MANIFEST'
 TAG_RE = re.compile(r'[a-f0-9]{32}(?:-[1-9][0-9]*)?\Z')
 TOKEN_RE = re.compile(r'(\d{10})\.([a-f0-9]{64})\Z')
-# Exact verified, owner-approved complete package pins only. PPKI is absent
-# until its exact current full archive can be verified without Cloudflare.
+# Exact verified, owner-approved complete package pins only.
 PINS = {
     'transisi-perdana-2027': {
         'label': 'Set Lengkap Transisi Tahun 1 Perdana 2027',
@@ -28,6 +27,14 @@ PINS = {
         'sha256': '6501ca5d40229d3dac76d8978f36eabcddf3d45230f0fac43a984cb0fb0a6586',
         'etag': '0af1d81d6e76e5aad42afd36f82173c4-9',
         'detail': 'RPH, modul, jadual dan bahan tambahan',
+    },
+    'transisi-ppki-2027': {
+        'label': 'Set Lengkap Transisi Tahun 1 PPKI 2027',
+        'filename': 'CikguLaju-Set-Lengkap-Transisi-PPKI-2027.zip',
+        'bytes': 57937296,
+        'sha256': '7cc92b8b72aab87812e515a6ba7e22a83ea80d670bf5618338bec7e0d1027662',
+        'etag': 'd6e6ae54149aed90e7489941affb3bc0-8',
+        'detail': '100 RPH Word, modul 100 aktiviti + 20 pengukuhan, BBM dan jadual',
     },
     'bright-minds-english-year1': {
         'label': 'Set Lengkap English Year 1 Bright Minds',
@@ -43,7 +50,7 @@ PINS = {
 def load_manifest(environ=os.environ):
     if environ.get(FLAG, '1') != '1':
         return {}
-    # Only the exact two owner-approved objects independently downloaded
+    # Only the exact owner-approved objects independently downloaded
     # and verified after upload; readiness still checks private bucket, name,
     # size and ETag before any catalogue card or signed URL is returned.
     if MANIFEST_ENV not in environ:
