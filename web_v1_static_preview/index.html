@@ -1296,6 +1296,7 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 <select id="zip-year" disabled><option value="">Pilih Subjek dahulu</option></select>
 <p class="notice" id="zip-catalog-status" role="status" aria-live="polite">Pilih aliran untuk melihat set dalam semakan.</p>
 <section class="rph-guide" id="zip-catalog-result" aria-label="Set RPH dipilih" hidden></section>
+<section class="rph-guide" id="terbeza-zip-packs" hidden aria-label="Set ZIP RPH Biasa dan Terbeza"></section>
 <p class="notice">RM5 satu set untuk pembelian berasingan. Tiada caj tambahan untuk Rakan Pembangun. Jangan bayar sebelum kod pesanan dan QR dipaparkan.</p>
 </section>
 <section id="view-rph" class="app-view" aria-labelledby="view-rph-heading" hidden>
@@ -2698,6 +2699,7 @@ function chosenTeacherClass(){
  return teacherClass.value==="__other__"?teacherClassOther.value.trim():teacherClass.value.trim();
 }
 let verifiedRphKey="", verifiedRphFormats=["word","pdf"];
+let terbezaRequest=0;
 function currentLessonSourceUnit(){
  // Grouped Mathematics Unit labels are display-only: source PdP may belong
  // to a second original Telegram Unit token; preserve that token on download.
@@ -3121,6 +3123,7 @@ function offerErphDownloadedWord(documentBlob,meta,status){
  status.insertAdjacentElement("afterend",btn);
 }
 function resetMaterials(){
+ terbezaRequest++;
  clearErphDownloadOffer();
  document.getElementById("show-materials").hidden=true;
  document.getElementById("show-materials").disabled=true;
@@ -4037,6 +4040,93 @@ function materialRow(title,{onDownload=null,url=null,ready=false,statusLabel="Be
  li.append(name,action);
  return li;
 }
+// Optional prebuilt, privately brokered RPH Terbeza. Existing ordinary and
+// Ringkas 5P routes are not changed and never serve as a fallback.
+function terbezaSelection(){
+ if(!lesson.value||!subject.value||!year.value)return null;
+ return {curriculum:curriculum.value,year:year.value,subject:subject.value,
+  unit:currentLessonSourceUnit(),lesson:lesson.value,
+  group:kp2027PilotGroup.hidden?"":kp2027PilotGroup.value,
+  component:component.hidden?"":component.value,theme:theme.hidden?"":theme.value,
+  topic:topic.hidden?"":topic.value,
+  variant:aquaticV2Eligible()?(aquaticV2Selected()?"V2_DARAT":"V1"):"",
+  school:piSchool.hidden?"":piSchool.value,duration:piMinutes.hidden?"":piMinutes.value,
+  catalog_mode:(curriculum.value==="kp2027"||isPkYearOne()||usesMathT4Bank()||usesPiT3Bank()||usesPiT4Bank())?String(kp2027PilotInventory?.catalogMode||""):""};
+}
+async function appendTerbezaRows(list){
+ const selected=terbezaSelection();
+ const seq=++terbezaRequest;
+ const key=JSON.stringify(selected);
+ const current=()=>seq===terbezaRequest&&!materialPanel.hidden&&
+    key===JSON.stringify(terbezaSelection())&&canGenerateRph();
+ if(!selected||!current())return;
+ // Require original material rows so Terbeza never substitutes for RPH Biasa.
+ const ordinary=Array.from(list.children).map(row=>row.querySelector(".material-download-name"))
+   .filter(name=>name&&["RPH Word","RPH PDF"].includes(name.textContent));
+ if(!ordinary.length)return;
+ try{
+  const resp=await fetch("/api/web/rph/terbeza/availability?"+new URLSearchParams(selected),
+    {credentials:"same-origin",cache:"no-store",redirect:"error"});
+  if(!current()||!ordinary.every(n=>list.contains(n))||!resp.ok)return;
+  const data=await resp.json();
+  if(!current()||!ordinary.every(n=>list.contains(n))||data.available!==true||data.status!=="READY"||
+     !/^[a-f0-9]{64}$/.test(data.release_id||"")||!Array.isArray(data.formats)||
+     data.formats.length!==2||!["word","pdf"].every(fmt=>data.formats.includes(fmt)))return;
+  for(const name of ordinary)name.textContent=name.textContent.replace(/^RPH /,"RPH Biasa ");
+  for(const fmt of ["word","pdf"]){
+   const row=materialRow("RPH Pembelajaran Terbeza "+(fmt==="word"?"Word":"PDF"),{
+      ready:true,rphPdf:fmt==="pdf",
+      onDownload:()=>{void downloadTerbezaDrive(selected,fmt,data.release_id,current);}
+   });
+   row.dataset.rphTerbeza="true";
+   row.querySelector(".material-download-name").title="Fail asal; maklumat kelas belum diisi.";
+   list.append(row);
+  }
+  const note=document.createElement("li");
+  note.className="notice";note.dataset.rphTerbeza="true";
+  note.textContent="RPH Pembelajaran Terbeza ialah fail asal. Maklumat kelas boleh diisi dalam Word.";
+  list.append(note);
+ }catch(_error){/* Ordinary RPH and other materials stay usable; no false-ready row. */}
+}
+async function downloadTerbezaDrive(selected,fmt,releaseId,current){
+ if(!current()||rphDownloadBusy||!canGenerateRph())return;
+ const status=document.getElementById("materials-status");
+ rphDownloadBusy=true;
+ status.textContent="Menyediakan RPH Pembelajaran Terbeza daripada storan bahan…";
+ try{
+  const resp=await fetch("/api/web/rph/terbeza/download",{
+   credentials:"same-origin",cache:"no-store",redirect:"error",method:"POST",
+   headers:{"Content-Type":"application/json"},
+   body:JSON.stringify({selection:selected,format:fmt,release_id:releaseId})
+  });
+  if(!resp.ok){
+   const data=await resp.json().catch(()=>({}));
+   updateRphTrialFromDenial(data);
+   throw Error(resp.status===401?"Sila log masuk semula.":"RPH Pembelajaran Terbeza belum dapat dimuat turun.");
+  }
+  if(resp.headers.get("X-RPH-QA-Status")!=="READY"||
+     resp.headers.get("X-RPH-Release")!==releaseId||
+     !(resp.headers.get("content-type")||"").includes(fmt==="pdf"?"application/pdf":"wordprocessingml"))
+   throw Error("Format RPH Pembelajaran Terbeza tidak sah.");
+  const blob=await resp.blob();
+  if(blob.size<1000||blob.size>15*1024*1024)throw Error("Saiz fail tidak sah.");
+  // Honor the original shared trial balance even when another lesson has been selected.
+  const remaining=resp.headers.get("X-RPH-Trial-Remaining");
+  const wasCurrent=current();
+  if(resp.headers.get("X-RPH-Access-Mode")==="trial"&&/^(?:[0-9]|10)$/.test(remaining||""))
+   applyRphAccount({rph_access_mode:Number(remaining)>0?"trial":"exhausted",rph_trial_remaining:Number(remaining)});
+  // Deliver the exact file clicked even if the lesson changed while it was
+  // being prepared; never discard an already completed shared-trial request.
+  const safe=value=>String(value).replace(/[^a-zA-Z0-9_-]/g,"_").slice(0,120);
+  const url=URL.createObjectURL(blob),link=document.createElement("a");
+  link.href=url;link.download="CikguLaju-RPH-Terbeza-T"+selected.year+"-"+safe(selected.subject)+"-"+safe(selected.lesson)+"."+(fmt==="pdf"?"pdf":"docx");
+  document.body.append(link);link.click();link.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),30000);
+  if(wasCurrent)status.textContent="RPH Pembelajaran Terbeza dimuat turun.";
+ }catch(error){if(current())status.textContent=error.message;}
+ finally{rphDownloadBusy=false;showRphAction();}
+}
+
 function populateKp2027MaterialList(){
  const status=document.getElementById("materials-status");
  const list=document.getElementById("materials-list");
@@ -4087,6 +4177,7 @@ function populateKp2027MaterialList(){
   );else list.append(materialRow("RPH Ringkas 5P",{ready:true,url:"/kp2027/tahun-1/alam-dan-manusia/5p",actionLabel:"Pilih PdP"}));
  }
  status.textContent="Pilih format RPH untuk Download. Maklumat kelas, tarikh, masa dan murid yang diisi akan dicetak dalam fail.";
+ void appendTerbezaRows(list);
 }
 // Science 5P remains hidden unless the authenticated publication endpoint
 // explicitly confirms the exact native lesson. The original RPH is independent.
@@ -4353,6 +4444,7 @@ async function populateMaterialList(){
  status.textContent=(found? "Hanya bahan yang tersedia dipaparkan. ":
    "Tiada bahan yang disahkan tersedia untuk Lesson/PdP ini. ")+
    (sourceError?"Semakan belum lengkap: "+sourceError:extraNotice);
+ if(sourceConfirmed)void appendTerbezaRows(list);
 }
 document.getElementById("show-materials").addEventListener("click",()=>{
  if(curriculum.value==="kp2027"||isPkYearOne()||usesMathT4Bank()||usesPiT3Bank()||usesPiT4Bank())populateKp2027MaterialList();
@@ -5098,6 +5190,46 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
   subject.addEventListener("change",changeSubject);
   year.addEventListener("change",showResults);
   changeStream();
+})();
+</script>
+<script id="terbeza-zip-ui">
+(()=>{
+ const view=document.getElementById("view-rph-zip"), section=document.getElementById("terbeza-zip-packs");
+ if(!view||!section)return;
+ let version=0,loading=false;
+ async function catalogue(){
+  if(view.hidden||loading)return;
+  loading=true;const id=++version;
+  section.hidden=true;section.replaceChildren();
+  try{
+   const r=await fetch("/api/web/rph/terbeza-zip/catalog",{credentials:"same-origin",cache:"no-store",redirect:"error"});
+   if(!r.ok||id!==version||view.hidden)return;
+   const j=await r.json();
+   if(!Array.isArray(j.entries)||!j.entries.length||id!==version||view.hidden)return;
+   const title=document.createElement("h3");title.textContent="Set Lengkap: RPH Biasa dan RPH Pembelajaran Terbeza";
+   section.append(title);
+   for(const entry of j.entries){
+    const card=document.createElement("article"),label=document.createElement("h4"),copy=document.createElement("p"),btn=document.createElement("button"),status=document.createElement("p");
+    label.textContent=entry.label;copy.textContent=entry.lesson_count+" RPH Biasa + "+entry.lesson_count+" RPH Pembelajaran Terbeza · Word";
+    btn.type="button";btn.textContent="Muat turun ZIP";status.setAttribute("role","status");status.setAttribute("aria-live","polite");
+    btn.addEventListener("click",async()=>{
+     btn.disabled=true;status.textContent="Sedang menyediakan ZIP...";
+     try{
+      const r=await fetch("/api/web/rph/terbeza-zip/download",{method:"POST",credentials:"same-origin",cache:"no-store",redirect:"error",headers:{"Content-Type":"application/json"},body:JSON.stringify({selection:entry.selection,release_id:entry.release_id})});
+      if(!r.ok)throw new Error(r.status===429?"Had muat turun ZIP hari ini sudah dicapai.":"ZIP belum dapat disediakan. Sila cuba semula.");
+      const blob=await r.blob(),url=URL.createObjectURL(blob),a=document.createElement("a");
+      a.href=url;a.download="CikguLaju-RPH-Biasa-dan-Terbeza-"+entry.selection.curriculum+"-T"+entry.selection.year+"-"+entry.selection.subject+".zip";
+      document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
+      status.textContent="ZIP telah disediakan.";
+     }catch(e){status.textContent=e.message;}finally{btn.disabled=false;}
+    });
+    card.append(label,copy,btn,status);section.append(card);
+   }
+   section.hidden=false;
+  }catch(_e){}finally{loading=false;if(view.hidden)section.hidden=true;}
+ }
+ new MutationObserver(()=>{if(view.hidden){version++;section.hidden=true;}else void catalogue();}).observe(view,{attributes:true,attributeFilter:["hidden"]});
+ if(!view.hidden)void catalogue();
 })();
 </script>
 </body>
