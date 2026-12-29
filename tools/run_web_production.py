@@ -52,6 +52,9 @@ from web.rph_hari_ini_web import bp as rph_hari_ini_bp
 app.register_blueprint(rph_hari_ini_bp)
 from web.rph_partner_zip import make_blueprint as make_partner_word_zip
 app.register_blueprint(make_partner_word_zip())
+# Private Drive RPH Terbeza; no release without dedicated relay key + READY manifest.
+from web.rph_terbeza_drive import make_blueprint as make_terbeza_drive
+app.register_blueprint(make_terbeza_drive())
 from web.erph_records_web import bp as erph_records_bp
 app.register_blueprint(erph_records_bp)
 from web.pbd_routes import bp as pbd_bp
