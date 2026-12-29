@@ -7,6 +7,7 @@ from web import member_complete_zip as m
 ALIAS='transisi-perdana-2027'
 OTHER='bright-minds-english-year1'
 PPKI='transisi-ppki-2027'
+DRAF='rph-terbeza-kssr-sk-draf'
 SECRET='a'*64
 FIXED_TIME=1798548000
 
@@ -16,7 +17,7 @@ def row(alias):return {'bytes':m.PINS[alias]['bytes'],'sha256':m.PINS[alias]['sh
 def fixture():
     app=Flask(__name__)
     state={'user':{'authenticated':True,'rakan_pembangun':True,'telegram_user_id':123},'backend':'supabase','now':FIXED_TIME,'ready':True,'flags':True,'signed':0}
-    manifest={a:row(a) for a in (ALIAS,PPKI,OTHER)}
+    manifest={a:row(a) for a in (ALIAS,PPKI,OTHER,DRAF)}
     def account():
         if state['user'] is None:return None,(jsonify(error='auth'),401)
         return state['user'],None
@@ -32,8 +33,8 @@ def issue(c,alias=ALIAS,origin=m.ORIGIN):return c.post(m.API,json={'alias':alias
 def path(c,alias=ALIAS):return issue(c,alias).get_json()['url']
 
 def test_catalogue_member_and_no_private_path(fixture):
-    c,s,ma=fixture;r=c.get(m.API);assert r.status_code==200 and len(r.get_json()['packs'])==3
-    assert {p['alias'] for p in r.get_json()['packs']}=={ALIAS,PPKI,OTHER}
+    c,s,ma=fixture;r=c.get(m.API);assert r.status_code==200 and len(r.get_json()['packs'])==4
+    assert {p['alias'] for p in r.get_json()['packs']}=={ALIAS,PPKI,OTHER,DRAF}
     assert 'rph-partner-word' not in r.text and 'sha256' not in r.text and 'etag' not in r.text
     assert r.headers['Cache-Control']=='private, no-store'
 
@@ -89,7 +90,7 @@ def test_manifest_fixed_pins_and_duplicates():
         env[m.MANIFEST_ENV]=json.dumps({OTHER:bad});assert m.load_manifest(environ=env)=={}
     env[m.MANIFEST_ENV]='{"'+OTHER+'":'+json.dumps(valid)+',"'+OTHER+'":'+json.dumps(valid)+'}';assert m.load_manifest(environ=env)=={}
     assert m.load_manifest(environ={m.FLAG:'0'})=={}
-    assert set(m.load_manifest(environ={}))=={ALIAS,PPKI,OTHER}
+    assert set(m.load_manifest(environ={}))=={ALIAS,PPKI,OTHER,DRAF}
     assert m.load_manifest(environ={m.FLAG:'garbage'})=={}
 
 
@@ -101,3 +102,16 @@ def test_ppki_exact_pin_and_protected_download(fixture):
     assert c.get(u.replace(PPKI,ALIAS)).status_code==403
     s['ready']=False;assert c.get(u).status_code==503
     s['user']['rakan_pembangun']=False;assert c.get(u).status_code==403
+
+def test_draf_exact_pin_label_and_private_gate(fixture):
+    c,s,_=fixture
+    p=next(p for p in c.get(m.API).get_json()['packs'] if p['alias']==DRAF)
+    assert 'Draf Semakan Guru' in p['label'] and '741 RPH Word' in p['detail']
+    assert 'bukan set lengkap' in p['detail']
+    assert m.storage_name(DRAF)=='member-complete-rph-terbeza-kssr-sk-draf-3c417bb33d580de6.zip'
+    assert m.PINS[DRAF]['bytes']==29201586
+    assert m.PINS[DRAF]['etag']=='532bee385a533a29596e2d17b2babc72-5'
+    u=path(c,DRAF)
+    r=c.get(u);assert r.status_code==302 and m.storage_name(DRAF) in r.location
+    s['ready']=False;assert c.get(u).status_code==503
+    s['user']['rakan_pembangun']=False;assert c.get(u).status_code==403 and issue(c,DRAF).status_code==403
