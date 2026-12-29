@@ -1296,6 +1296,7 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 <select id="zip-year" disabled><option value="">Pilih Subjek dahulu</option></select>
 <p class="notice" id="zip-catalog-status" role="status" aria-live="polite">Pilih aliran untuk melihat set dalam semakan.</p>
 <section class="rph-guide" id="zip-catalog-result" aria-label="Set RPH dipilih" hidden></section>
+<section class="rph-guide" id="member-complete-zip" aria-label="Set lengkap Rakan Pembangun" hidden><h3>Set Lengkap Rakan Pembangun</h3><p>Set lengkap termasuk bahan tambahan yang disahkan. Tiada caj tambahan.</p><div id="member-complete-zip-list"></div><p id="member-complete-zip-status" class="notice" role="status" aria-live="polite"></p></section>
 <p class="notice">RM5 satu set untuk pembelian berasingan. Tiada caj tambahan untuk Rakan Pembangun. Jangan bayar sebelum kod pesanan dan QR dipaparkan.</p>
 </section>
 <section id="view-rph" class="app-view" aria-labelledby="view-rph-heading" hidden>
@@ -4974,6 +4975,7 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
 <script src="/assets/special-activities.js?v=transisi-lembaran-20261213"></script>
 
 <script src="/assets/partner-word-zip.js" defer></script>
+<script src="/assets/member-complete-zip.js" defer></script>
 <script id="zip-catalog-filters">
 (() => {
   // Preview metadata only. No files, order creation, entitlements or payment URLs.
