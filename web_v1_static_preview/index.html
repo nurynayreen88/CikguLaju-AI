@@ -1296,6 +1296,7 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 <select id="zip-year" disabled><option value="">Pilih Subjek dahulu</option></select>
 <p class="notice" id="zip-catalog-status" role="status" aria-live="polite">Pilih aliran untuk melihat set dalam semakan.</p>
 <section class="rph-guide" id="zip-catalog-result" aria-label="Set RPH dipilih" hidden></section>
+<section class="rph-guide" id="terbeza-zip-packs" hidden aria-label="Set ZIP RPH Biasa dan Terbeza"></section>
 <p class="notice">RM5 satu set untuk pembelian berasingan. Tiada caj tambahan untuk Rakan Pembangun. Jangan bayar sebelum kod pesanan dan QR dipaparkan.</p>
 </section>
 <section id="view-rph" class="app-view" aria-labelledby="view-rph-heading" hidden>
@@ -5189,6 +5190,46 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
   subject.addEventListener("change",changeSubject);
   year.addEventListener("change",showResults);
   changeStream();
+})();
+</script>
+<script id="terbeza-zip-ui">
+(()=>{
+ const view=document.getElementById("view-rph-zip"), section=document.getElementById("terbeza-zip-packs");
+ if(!view||!section)return;
+ let version=0,loading=false;
+ async function catalogue(){
+  if(view.hidden||loading)return;
+  loading=true;const id=++version;
+  section.hidden=true;section.replaceChildren();
+  try{
+   const r=await fetch("/api/web/rph/terbeza-zip/catalog",{credentials:"same-origin",cache:"no-store",redirect:"error"});
+   if(!r.ok||id!==version||view.hidden)return;
+   const j=await r.json();
+   if(!Array.isArray(j.entries)||!j.entries.length||id!==version||view.hidden)return;
+   const title=document.createElement("h3");title.textContent="Set Lengkap: RPH Biasa dan RPH Pembelajaran Terbeza";
+   section.append(title);
+   for(const entry of j.entries){
+    const card=document.createElement("article"),label=document.createElement("h4"),copy=document.createElement("p"),btn=document.createElement("button"),status=document.createElement("p");
+    label.textContent=entry.label;copy.textContent=entry.lesson_count+" RPH Biasa + "+entry.lesson_count+" RPH Pembelajaran Terbeza · Word";
+    btn.type="button";btn.textContent="Muat turun ZIP";status.setAttribute("role","status");status.setAttribute("aria-live","polite");
+    btn.addEventListener("click",async()=>{
+     btn.disabled=true;status.textContent="Sedang menyediakan ZIP...";
+     try{
+      const r=await fetch("/api/web/rph/terbeza-zip/download",{method:"POST",credentials:"same-origin",cache:"no-store",redirect:"error",headers:{"Content-Type":"application/json"},body:JSON.stringify({selection:entry.selection,release_id:entry.release_id})});
+      if(!r.ok)throw new Error(r.status===429?"Had muat turun ZIP hari ini sudah dicapai.":"ZIP belum dapat disediakan. Sila cuba semula.");
+      const blob=await r.blob(),url=URL.createObjectURL(blob),a=document.createElement("a");
+      a.href=url;a.download="CikguLaju-RPH-Biasa-dan-Terbeza-"+entry.selection.curriculum+"-T"+entry.selection.year+"-"+entry.selection.subject+".zip";
+      document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
+      status.textContent="ZIP telah disediakan.";
+     }catch(e){status.textContent=e.message;}finally{btn.disabled=false;}
+    });
+    card.append(label,copy,btn,status);section.append(card);
+   }
+   section.hidden=false;
+  }catch(_e){}finally{loading=false;if(view.hidden)section.hidden=true;}
+ }
+ new MutationObserver(()=>{if(view.hidden){version++;section.hidden=true;}else void catalogue();}).observe(view,{attributes:true,attributeFilter:["hidden"]});
+ if(!view.hidden)void catalogue();
 })();
 </script>
 </body>

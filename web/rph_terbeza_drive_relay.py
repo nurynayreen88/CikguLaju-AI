@@ -5,6 +5,7 @@ import os
 from pathlib import Path
 from time import monotonic
 from flask import Blueprint, Response, jsonify, request
+from web.rph_terbeza_zip_contract import MIME as ZIP_MIME, checked_zip, load_zip_catalog, public_zip, zip_identity
 from web.rph_terbeza_contract import (
     FORMATS, HEX, checked_bytes, identity, key_bytes, load_catalog, public_entry, selection,
 )
@@ -70,7 +71,7 @@ class DriveReader:
                 raise ValueError("metadata bound")
             meta=json.loads(raw)
             if (not isinstance(meta,dict) or meta.get("id")!=pin["drive_id"]
-                    or meta.get("mimeType")!=FORMATS[fmt] or str(meta.get("size"))!=str(pin["size"])
+                    or meta.get("mimeType")!=(ZIP_MIME if fmt=="zip" else FORMATS[fmt]) or str(meta.get("size"))!=str(pin["size"])
                     or meta.get("sha256Checksum")!=pin["sha256"] or meta.get("trashed") is not False):
                 raise ValueError("Drive metadata mismatch")
         self.timeouts(7)
@@ -86,10 +87,10 @@ class DriveReader:
                 if len(output)+len(chunk)>pin["size"]:
                     raise ValueError("media bound")
                 output.extend(chunk)
-        return checked_bytes(bytes(output),fmt,pin)
+        return bytes(output) if fmt=="zip" else checked_bytes(bytes(output),fmt,pin)
 
 def make_relay(*, env=os.environ, load=lambda: load_catalog(MANIFEST),
-               key=key_bytes, reader=DriveReader):
+               key=key_bytes, reader=DriveReader, zip_load=load_zip_catalog):
     bp=Blueprint("private_rph_terbeza_drive",__name__)
     @bp.after_request
     def private(resp):
@@ -153,6 +154,47 @@ def make_relay(*, env=os.environ, load=lambda: load_catalog(MANIFEST),
             raw=checked_bytes(source.download(fmt,pin),fmt,pin)
             return Response(raw,mimetype=FORMATS[fmt],headers={"X-RPH-Release":entry["release_id"],
                             "X-RPH-SHA256":pin["sha256"]})
+        except Exception:
+            return Response(status=503)
+    @bp.post(ROOT+"/zip/catalog")
+    def zip_catalog():
+        if not admit():
+            return Response(status=404)
+        try:
+            if not request.is_json or request.content_length!=2 or request.get_json(silent=True)!={}:
+                return Response(status=400)
+            entries=zip_load()
+            # Manifest private; only release-ready metadata, never Drive IDs.
+            if len(entries)>4: raise ValueError("zip catalogue must be split before expansion")
+            if not entries: return jsonify(entries=[])
+            from concurrent.futures import ThreadPoolExecutor
+            def ready(entry):
+                try:
+                    reader(env).confirm("zip",entry["archive"])
+                    return public_zip(entry)
+                except Exception:
+                    return None
+            with ThreadPoolExecutor(max_workers=4) as pool:
+                result=[item for item in pool.map(ready,entries.values()) if item is not None]
+            return jsonify(entries=result)
+        except Exception:
+            return Response(status=503)
+
+    @bp.post(ROOT+"/zip/download")
+    def zip_download():
+        if not admit(): return Response(status=404)
+        try:
+            if not request.is_json or not 0<(request.content_length or 0)<=4096:
+                return Response(status=400)
+            j=request.get_json(silent=True)
+            if not isinstance(j,dict) or set(j)!={"selection","release_id"}:
+                return Response(status=400)
+            entry=zip_load().get(zip_identity(j["selection"]))
+            if not entry or entry["release_id"]!=j["release_id"]: return Response(status=404)
+            source=reader(env)
+            source.confirm("zip",entry["archive"])
+            data=checked_zip(source.download("zip",entry["archive"]),entry)
+            return Response(data,mimetype=ZIP_MIME,headers={"X-RPH-Release":entry["release_id"],"X-RPH-SHA256":entry["archive"]["sha256"]})
         except Exception:
             return Response(status=503)
     return bp
