@@ -9,7 +9,7 @@ OTHER='bright-minds-english-year1'
 SECRET='a'*64
 FIXED_TIME=1798548000
 
-def row(alias):return {'bytes':m.PINS[alias]['bytes'],'sha256':m.PINS[alias]['sha256'],'verified':True,'etag':'f'*32}
+def row(alias):return {'bytes':m.PINS[alias]['bytes'],'sha256':m.PINS[alias]['sha256'],'verified':True,'etag':m.PINS[alias]['etag']}
 
 @pytest.fixture
 def fixture():
@@ -87,3 +87,5 @@ def test_manifest_fixed_pins_and_duplicates():
         env[m.MANIFEST_ENV]=json.dumps({OTHER:bad});assert m.load_manifest(environ=env)=={}
     env[m.MANIFEST_ENV]='{"'+OTHER+'":'+json.dumps(valid)+',"'+OTHER+'":'+json.dumps(valid)+'}';assert m.load_manifest(environ=env)=={}
     assert m.load_manifest(environ={m.FLAG:'0'})=={}
+    assert set(m.load_manifest(environ={}))=={ALIAS,OTHER}
+    assert m.load_manifest(environ={m.FLAG:'garbage'})=={}

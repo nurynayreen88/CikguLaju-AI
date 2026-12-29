@@ -1,5 +1,5 @@
 """Rakan-only complete ZIPs: private Supabase Storage, no Cloudflare or quota writes.
-Existing Word banks and purchaser routes are not touched; OFF by default.
+Existing Word banks and purchaser routes are not touched. Exact private object pins fail closed, with an opt-out flag.
 """
 from hashlib import sha256
 import hmac
@@ -26,6 +26,7 @@ PINS = {
         'filename': 'CikguLaju-Set-Lengkap-Transisi-Perdana-2027.zip',
         'bytes': 83659465,
         'sha256': '6501ca5d40229d3dac76d8978f36eabcddf3d45230f0fac43a984cb0fb0a6586',
+        'etag': '0af1d81d6e76e5aad42afd36f82173c4-9',
         'detail': 'RPH, modul, jadual dan bahan tambahan',
     },
     'bright-minds-english-year1': {
@@ -33,14 +34,21 @@ PINS = {
         'filename': 'CikguLaju-Set-Lengkap-English-Year-1-Bright-Minds.zip',
         'bytes': 83036292,
         'sha256': '9a932e40d56a8b1579fe5e2f76f49fcc9bd5f9c2e35e78c6d4b4c801c9fdc53e',
+        'etag': '401dfd5685fda1ebeed8876f67efdd26-9',
         'detail': '150 RPH Word terbeza, panduan guru dan BBM',
     },
 }
 
 
 def load_manifest(environ=os.environ):
-    if environ.get(FLAG) != '1':
+    if environ.get(FLAG, '1') != '1':
         return {}
+    # Only the exact two owner-approved objects independently downloaded
+    # and verified after upload; readiness still checks private bucket, name,
+    # size and ETag before any catalogue card or signed URL is returned.
+    if MANIFEST_ENV not in environ:
+        return {a:{'etag':p['etag'],'sha256':p['sha256'],'bytes':p['bytes'],'verified':True}
+                for a,p in PINS.items()}
     try:
         raw = environ.get(MANIFEST_ENV, '').encode('utf-8')
         if not 1 <= len(raw) <= 8192:
@@ -59,7 +67,8 @@ def load_manifest(environ=os.environ):
             if (not isinstance(row, dict) or set(row) != {'etag','sha256','bytes','verified'}
                 or row['verified'] is not True or type(row['bytes']) is not int
                 or row['bytes'] != PINS[alias]['bytes'] or row['sha256'] != PINS[alias]['sha256']
-                or not isinstance(row['etag'],str) or not TAG_RE.fullmatch(row['etag'])):
+                or not isinstance(row['etag'],str) or not TAG_RE.fullmatch(row['etag'])
+                or row['etag'] != PINS[alias]['etag']):
                 return {}
         return data
     except (ValueError, TypeError):
