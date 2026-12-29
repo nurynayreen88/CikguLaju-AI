@@ -4114,13 +4114,14 @@ async function downloadTerbezaDrive(selected,fmt,releaseId,current){
   const wasCurrent=current();
   if(resp.headers.get("X-RPH-Access-Mode")==="trial"&&/^(?:[0-9]|10)$/.test(remaining||""))
    applyRphAccount({rph_access_mode:Number(remaining)>0?"trial":"exhausted",rph_trial_remaining:Number(remaining)});
-  if(!wasCurrent)return;
+  // Deliver the exact file clicked even if the lesson changed while it was
+  // being prepared; never discard an already completed shared-trial request.
   const safe=value=>String(value).replace(/[^a-zA-Z0-9_-]/g,"_").slice(0,120);
   const url=URL.createObjectURL(blob),link=document.createElement("a");
   link.href=url;link.download="CikguLaju-RPH-Terbeza-T"+selected.year+"-"+safe(selected.subject)+"-"+safe(selected.lesson)+"."+(fmt==="pdf"?"pdf":"docx");
   document.body.append(link);link.click();link.remove();
   setTimeout(()=>URL.revokeObjectURL(url),30000);
-  status.textContent="RPH Pembelajaran Terbeza dimuat turun.";
+  if(wasCurrent)status.textContent="RPH Pembelajaran Terbeza dimuat turun.";
  }catch(error){if(current())status.textContent=error.message;}
  finally{rphDownloadBusy=false;showRphAction();}
 }
