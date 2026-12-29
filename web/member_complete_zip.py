@@ -36,6 +36,14 @@ PINS = {
         'etag': 'd6e6ae54149aed90e7489941affb3bc0-8',
         'detail': '100 RPH Word, modul 100 aktiviti + 20 pengukuhan, BBM dan jadual',
     },
+    'rph-terbeza-kssr-sk-draf': {
+        'label': 'RPH Pembelajaran Terbeza KSSR SK – Draf Semakan Guru',
+        'filename': 'CikguLaju-RPH-Terbeza-Draf-Semakan-Guru-741-Word-KSSR-SK.zip',
+        'bytes': 29201586,
+        'sha256': '3c417bb33d580de63c77d2e2afd8508a71e0224f575d7938c126847507f13745',
+        'etag': '532bee385a533a29596e2d17b2babc72-5',
+        'detail': '741 RPH Word pilihan: BM (516), Matematik (154), PSV (71). Draf Semakan Guru – semak RPT dan tarikh sebelum digunakan; bukan set lengkap atau status READY.',
+    },
     'bright-minds-english-year1': {
         'label': 'Set Lengkap English Year 1 Bright Minds',
         'filename': 'CikguLaju-Set-Lengkap-English-Year-1-Bright-Minds.zip',
