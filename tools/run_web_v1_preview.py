@@ -621,3 +621,10 @@ if os.environ.get("RENDER_SERVICE_NAME") == "cikgulaju-web-v1-api-test" and os.e
 if os.environ.get("RENDER_SERVICE_NAME") == "cikgulaju-web-v1-api-test":
     from tools.bright_drive_broker import bp as _bright_drive_broker_bp
     app.register_blueprint(_bright_drive_broker_bp)
+
+# Separate opt-in private Drive delivery v1; Bright Minds is unchanged.
+if (os.environ.get("RENDER_SERVICE_NAME") == "cikgulaju-web-v1-api-test"
+        and os.environ.get("CIKGULAJU_DRIVE_DELIVERY_V1_ENABLED") == "1"):
+    from tools.drive_delivery_v1_broker import install as _install_drive_delivery_v1
+    _install_drive_delivery_v1(app)
+
