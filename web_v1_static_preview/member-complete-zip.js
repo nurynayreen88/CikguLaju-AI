@@ -4,7 +4,7 @@
        list=document.getElementById('member-complete-zip-list'),status=document.getElementById('member-complete-zip-status');
  if(!view || !box || !list || !status)return;
  const api='/api/web/rph/member-complete-zip', opts={credentials:'same-origin',cache:'no-store',redirect:'error'};
- const aliases=new Set(['transisi-perdana-2027','bright-minds-english-year1']);
+ const aliases=new Set(['transisi-perdana-2027','transisi-ppki-2027','bright-minds-english-year1']);
  const get=(tag,text)=>{const e=document.createElement(tag);e.textContent=text;return e;};
  let version=0;
  function clear(){box.hidden=true;list.replaceChildren();status.textContent='';}
