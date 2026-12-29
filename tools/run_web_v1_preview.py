@@ -621,3 +621,8 @@ if os.environ.get("RENDER_SERVICE_NAME") == "cikgulaju-web-v1-api-test" and os.e
 if os.environ.get("RENDER_SERVICE_NAME") == "cikgulaju-web-v1-api-test":
     from tools.bright_drive_broker import bp as _bright_drive_broker_bp
     app.register_blueprint(_bright_drive_broker_bp)
+
+# Opt-in private, source-pinned Drive relay; no live release without scoped key and manifest.
+if os.environ.get("RENDER_SERVICE_NAME") == "cikgulaju-web-v1-api-test":
+    from web.rph_terbeza_drive_relay import make_relay as _make_terbeza_relay
+    app.register_blueprint(_make_terbeza_relay())
