@@ -54,6 +54,8 @@ from web.rph_partner_zip import make_blueprint as make_partner_word_zip
 app.register_blueprint(make_partner_word_zip())
 from web.member_complete_zip import make_blueprint as make_member_complete_zip
 app.register_blueprint(make_member_complete_zip())
+from web.rph_member_individual import make_blueprint as make_member_individual
+app.register_blueprint(make_member_individual(pilot_default=True))
 from web.erph_records_web import bp as erph_records_bp
 app.register_blueprint(erph_records_bp)
 from web.pbd_routes import bp as pbd_bp
