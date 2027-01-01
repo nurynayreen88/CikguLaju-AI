@@ -1,0 +1,55 @@
+name: One-time CikguLaju closed pilot deploy
+on:
+  push:
+    branches: [cloudflare-private-pilot-20270101]
+    paths: ['.github/workflows/cikgulaju-private-pilot-deploy.yml']
+permissions:
+  contents: read
+concurrency:
+  group: cikgulaju-private-pilot-only
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: github.repository == 'nurynayreen88/CikguLaju-AI' && github.ref == 'refs/heads/cloudflare-private-pilot-20270101'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    environment: cikgulaju-private-pilot-deploy
+    steps:
+      - name: Checkout only audited generic app and original public static files
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: fa09f4ca871e3669a793913a6cae47087bee9281
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout: |
+            migration-pilot
+            web_v1_static_preview
+      - name: Verify exact approved files and disabled default
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "fa09f4ca871e3669a793913a6cae47087bee9281"
+          sha256sum -c <<'PINS'
+          bfc637d0118968f1c441a98874bbb1a356d35f6b5c0701f799958d3b78f6a234  migration-pilot/edge-client.mjs
+          5675d1d273ea2d4494fcfea631f3fb1117183ccccd261217dbadc9d987a8a7e8  migration-pilot/package-lock.json
+          14c45645c40f90895581bec69a6fb062229ea706809a78bed8c82762e48f8c7e  migration-pilot/package.json
+          ee69f502a81fc4f702e96059ca3464ebb6aaf1689ebd2b2ff6591ee8fd855d3b  migration-pilot/private-gate.mjs
+          24b0f40ae327911d21d427c9c41323cc278bb5d0af4639cf9406f3345759dfc7  migration-pilot/verify-telegram.mjs
+          396b5d1b6edc4ddfcb0f67c80a0928ce31ce3787b0cf414d3a812c3fa0d56200  migration-pilot/worker-runtime.mjs
+          ca1b168b000debe053ef4958403f0c6cf39b3b714f270730e0f503db694082f7  migration-pilot/wrangler.jsonc
+          PINS
+          node -e "const c=JSON.parse(require('fs').readFileSync('migration-pilot/wrangler.jsonc'));if(c.name!=='cikgulaju-main-private-pilot'||c.vars.PILOT_ENABLED!=='0'||c.assets.run_worker_first!==true)process.exit(1)"
+      - name: Install audited lockfile without credentials
+        working-directory: migration-pilot
+        run: npm ci --no-audit --no-fund
+      - name: Deploy only the disabled exact Worker
+        working-directory: migration-pilot
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CF_PRIVATE_PILOT_DEPLOY_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CF_PRIVATE_PILOT_ACCOUNT_ID }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -n "$CLOUDFLARE_API_TOKEN"
+          test -n "$CLOUDFLARE_ACCOUNT_ID"
+          npm run deploy
