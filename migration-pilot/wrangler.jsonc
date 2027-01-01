@@ -1,0 +1,33 @@
+{
+  "name": "cikgulaju-main-private-pilot",
+  "main": "worker-runtime.mjs",
+  "compatibility_date": "2026-12-31",
+  "assets": {
+    "directory": "../web_v1_static_preview",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "not_found_handling": "none"
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "PILOT_STATE",
+        "class_name": "PilotState"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1-pilot",
+      "new_sqlite_classes": [
+        "PilotState"
+      ]
+    }
+  ],
+  "vars": {
+    "PILOT_ENABLED": "0"
+  },
+  "observability": {
+    "enabled": false
+  }
+}
