@@ -20,7 +20,7 @@ export class GateStore {
  async get(k,now){const v=await this.storage.get(k);return v&&v.exp>now?v:null}
  async remove(k){await this.storage.delete(k)}
 }
-export function makeClosedWorker({owner,client,origin,store,keys,edge,assets,clock=()=>Math.floor(Date.now()/1000)}){
+export function makeClosedWorker({owner,client,origin,store,keys,edge,assets,individualEnabled=false,clock=()=>Math.floor(Date.now()/1000)}){
  if(!exactId(owner)||!exactId(client)||!Number.isSafeInteger(Number(client))||typeof origin!=='string'||!origin.startsWith('https://'))throw Error('missing owner configuration');
  return {async fetch(r){try{
   const u=new URL(r.url),p=u.pathname,method=r.method,now=clock();if(u.origin!==origin)return deny();
@@ -48,6 +48,25 @@ export function makeClosedWorker({owner,client,origin,store,keys,edge,assets,clo
   if(p==='/api/account/status'||p==='/api/auth/telegram/session'){if(method!=='GET'||u.search)return deny();const {uid,...account}=await edge('account',s.subject,{});if(uid!==s.subject||account.authenticated!==true)return deny();return json(account)}
   if(p==='/api/auth/capabilities'&&method==='GET'&&!u.search)return json({telegram_login_enabled:false,telegram_widget_enabled:false,bot_username:'',phone_qr_pairing_enabled:false,existing_account_lookup_enabled:true,session_cookie_enabled:true,status:'configured'});
   if(p==='/api/shared/status'&&method==='GET'&&!u.search)return json({shared_backend_connected:true,telegram_account_linked:true,generation_enabled:false,download_enabled:false});
+  const indiv='/api/web/rph/member-individual';
+  if(p===indiv||p===indiv+'/download'){
+   if(!individualEnabled)return json({error:'RPH individu belum tersedia.',unavailable:true},503);
+   if(r.headers.get('Range'))return deny(400);
+   if(p===indiv&&method==='GET'){
+    if(!u.search)return json(await edge('individual-catalogue',s.subject,{}));
+    if([...u.searchParams.keys()].join(',')!=='group')return deny(400);
+    const g=u.searchParams.get('group');if(!/^(?:kp2027-1-ENGLISH_BRIGHT|kssr-[2-6]-(?:BM|MATH|PSV))$/.test(g))return deny(400);
+    return json(await edge('individual-group',s.subject,{group:g}))
+   }
+   if(p===indiv+'/download'&&method==='POST'&&!u.search&&r.headers.get('Origin')===origin){
+    const b=await limitedJSON(r,160);if(!b||Object.keys(b).join(',')!=='id'||typeof b.id!=='string'||!/^(?:kp2027-1-ENGLISH_BRIGHT|kssr-[2-6]-(?:BM|MATH|PSV))-[0-9]{3}$/.test(b.id))return deny(400);
+    const res=await edge('individual-download',s.subject,{id:b.id}),mime='application/vnd.openxmlformats-officedocument.wordprocessingml.document',len=Number(res.headers.get('Content-Length'));
+    const fname='CikguLaju-RPH-'+b.id+(b.id.startsWith('kssr-')?'-DRAF-SEMAKAN-GURU':'-TERBEZA')+'.docx';
+    if(!(res instanceof Response)||res.status!==200||res.headers.get('Content-Type')!==mime||!Number.isInteger(len)||len<1||len>512*1024||res.headers.get('Content-Disposition')!=='attachment; filename="'+fname+'"'||!res.body)return deny(503);
+    return new Response(res.body,{headers:{...privateHeaders,'Content-Type':mime,'Content-Length':String(len),'Content-Disposition':'attachment; filename="'+fname+'"'}})
+   }
+   return deny(400)
+  }
   const api='/api/web/rph/member-complete-zip';
   if(p===api&&method==='GET'&&!u.search)return json(await edge('zip-catalogue',s.subject,{}));
   if(p===api&&method==='POST'&&!u.search&&r.headers.get('Origin')===origin){
